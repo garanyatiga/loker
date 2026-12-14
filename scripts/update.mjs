@@ -1,0 +1,252 @@
+// Ambil lowongan remote dari beberapa sumber, saring yang bisa dilamar dari Indonesia,
+// lalu simpan ke data/jobs.json. Dijalankan GitHub Actions tiap minggu. Node 20+, tanpa paket tambahan.
+import { readFile, writeFile } from 'node:fs/promises';
+import { fileURLToPath } from 'node:url';
+
+const UA = 'loker-remote-aman (+https://github.com/garanyatiga/loker)';
+const MAX_AGE_DAYS = 60;
+const sleep = ms => new Promise(r => setTimeout(r, ms));
+
+// ---------- aturan penyaringan ----------
+const RE_ID = /\b(indonesia|indonesian|jakarta|bali|bandung|surabaya|yogyakarta|medan)\b/i;
+const RE_APAC = /\b(apac|apj|asia[\s-]*pacific|asia pasifik|south[\s-]*east asia|southeast asia|asean|sea region)\b/i;
+const RE_ASIA = /\basia\b/i;
+const RE_WORLD = /\b(anywhere|worldwide|world-wide|global|globally|any location|all countries|international)\b/i;
+const RE_ONLY_ELSEWHERE = /\b(us|usa|u\.s\.|united states|uk|canada|europe|eu|emea|latam|india|philippines)[\s-]*only\b|must (be|reside|live)[^.]{0,30}\b(us|usa|united states|uk|canada|europe|india|philippines)\b/i;
+
+const RE_IT = /engineer|developer|devops|software|architect|data scien|machine learning|\bml\b|infrastructure|back[\s-]?end|front[\s-]?end|full[\s-]?stack|\bqa\b|\bsre\b|kubernetes|programmer|\bios\b|android|blockchain dev|smart contract|security analyst|penetration|cyber/i;
+const RE_EXEC = /\b(vice president|vp|svp|evp|chief|head of|director|general manager|country manager|principal)\b/i;
+const RE_FOREIGN_LANG = /\b(japanese|korean|mandarin|chinese|cantonese|german|french|spanish|portuguese|italian|dutch|arabic|persian|farsi|kurdish|georgian|burmese|karen|telugu|hindi|tamil|vietnamese|thai|turkish|russian|polish|ukrainian|hebrew|greek|swedish|norwegian|danish|finnish|czech|romanian|hungarian|bengali|urdu|malay|tagalog|filipino|kyrgyz|kazakh|uzbek|swahili|amharic|hausa|yoruba|zulu|afrikaans|estonian|latvian|lithuanian|slovak|slovenian|croatian|serbian|bulgarian|albanian|armenian|azerbaijani|mongolian|nepali|sinhala|khmer|lao|punjabi|gujarati|marathi|kannada|malayalam)\b/i;
+const RE_CJK = /[぀-ヿ㐀-鿿가-힯]/;
+// Judul yang menyebut negara/wilayah lain biasanya hanya untuk orang di sana.
+const RE_OTHER_PLACE = /\b(emea|latam|north america|na|americas|europe|european|uk|uki|us|usa|u\.s\.|canada|australia|anz|new zealand|nz|japan|korea|china|greater china|hong kong|taiwan|singapore|malaysia|philippines|thailand|vietnam|india|pakistan|bangladesh|brazil|mexico|germany|france|dach|nordics?|benelux|middle east|mena|africa|turkey|uae|dubai|saudi|israel|spain|italy|poland|netherlands)\b/i;
+const RE_LOCAL_LICENSE = /\b(lpc|lcsw|lcdc|lmft|rn|lpn|cpa|nmls|pennsylvania|california|texas|florida|new york|ohio|illinois|arizona|colorado|virginia|carolina|michigan|new jersey|massachusetts)\b/i;
+
+const RE_BEG_YES = /\b(junior|jr\.?|entry|graduate|grad|intern|internship|magang|trainee|apprentice|associate|assistant|representative|coordinator|specialist|agent|moderator|tutor|teacher|transcri\w*|annotat\w*|rater|evaluator|admin\w*|support|onboarding|ambassador|contributor|freelance|writer|copywriter)\b/i;
+const RE_BEG_NO = /\b(senior|sr\.?|lead|manager|head|director|principal|staff|expert|strategist|architect|consultant|counsel|executive(?! assistant)|ii|iii|iv)\b/i;
+
+const CATS = [
+  ['Penerjemah', /translat|interpret|locali[sz]|linguist|transcri|subtitl/i],
+  ['Mengajar', /teach|tutor|instructor|educator|curriculum|lecturer/i],
+  ['Desain', /design|graphic|video|creative|illustrat|motion|animator|\bux\b|\bui\b|photo/i],
+  ['Customer service', /support|customer|client experience|client success|success|help ?desk|service|community moderator|moderator|onboarding expert/i],
+  ['Admin & VA', /assistant|admin|onboarding|document|data entry|clerk|receptionist|virtual/i],
+  ['Marketing & konten', /marketing|content|social|seo|copy|writer|editor|community|brand|communications|media|growth|\bpr\b|influencer|ads|campaign|demand gen/i],
+  ['Sales & bisnis', /sales|account executive|business development|\bbdr\b|\bsdr\b|partnership|account manag|revenue|affiliate|relationship|channel|alliance/i],
+  ['Operasional', /operation|\bops\b|coordinator|project|program|analyst|\bhr\b|recruit|talent|people|payroll|legal|compliance|finance|accounting|bookkeep|kyc|procurement|planner|research/i],
+];
+
+export function geoLabel(text) {
+  const t = String(text || '');
+  if (RE_ONLY_ELSEWHERE.test(t) && !RE_ID.test(t)) return null;
+  if (RE_ID.test(t)) return 'Indonesia (remote)';
+  if (RE_APAC.test(t)) return 'Asia Pasifik (APAC)';
+  if (RE_ASIA.test(t)) return 'Asia';
+  if (RE_WORLD.test(t)) return 'Seluruh dunia';
+  return null;
+}
+
+export function category(title) {
+  for (const [name, re] of CATS) if (re.test(title)) return name;
+  return 'Lainnya';
+}
+
+export function isBeginner(title, level = '') {
+  if (/entry|junior|intern/i.test(level)) return true;
+  return RE_BEG_YES.test(title) && !RE_BEG_NO.test(title);
+}
+
+export function titleOk(title) {
+  const t = String(title || '');
+  if (!t || RE_CJK.test(t) || RE_IT.test(t) || RE_EXEC.test(t)) return false;
+  const indo = /indonesia|bahasa|\bsea\b|southeast asia|asean|apac|apj|asia|global|worldwide/i.test(t);
+  if (RE_FOREIGN_LANG.test(t) && !/indonesian|bahasa/i.test(t)) return false;
+  if (/english to (?!indonesian|bahasa)/i.test(t)) return false;
+  const hoursOnly = /\b(hours|time ?zone|shift|pst|est|cst)\b/i.test(t);
+  if (RE_OTHER_PLACE.test(t) && !indo && !hoursOnly) return false;
+  if (RE_LOCAL_LICENSE.test(t)) return false;
+  return true;
+}
+
+export function jobType(s) {
+  const t = String(s || '').toLowerCase();
+  if (/intern/.test(t)) return 'Magang';
+  if (/part/.test(t)) return 'Part time';
+  if (/contract|freelance|temporary|contractor/.test(t)) return 'Kontrak/Freelance';
+  if (/full/.test(t)) return 'Full time';
+  return '';
+}
+
+function money(min, max, cur = 'USD', per = 'tahun') {
+  const k = n => (n >= 1000 ? Math.round(n / 1000) + 'rb' : String(n));
+  if (!min && !max) return '';
+  const range = min && max && min !== max ? `${k(min)}–${k(max)}` : k(min || max);
+  return `${cur || 'USD'} ${range}/${per}`;
+}
+
+const isoDate = v => {
+  const d = typeof v === 'number' ? new Date(v < 1e12 ? v * 1000 : v) : new Date(v);
+  return isNaN(d) ? '' : d.toISOString().slice(0, 10);
+};
+
+// Satu pintu masuk: semua sumber lewat sini supaya aturannya sama.
+export function make({ title, company, geoText, type, level, date, salary, url, src }) {
+  const t = String(title || '').replace(/\s+/g, ' ').trim();
+  if (!titleOk(t) || !url) return null;
+  const geo = geoLabel(geoText);
+  if (!geo) return null;
+  const d = isoDate(date);
+  if (!d) return null;
+  if ((Date.now() - new Date(d)) / 864e5 > MAX_AGE_DAYS) return null;
+  return { t, c: String(company || '').trim(), geo, cat: category(t), type: jobType(type), beg: isBeginner(t, level), d, sal: salary || '', u: url, src };
+}
+
+// ---------- pengambil data ----------
+async function getJSON(url, tries = 2) {
+  for (let i = 0; i < tries; i++) {
+    try {
+      const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' }, signal: AbortSignal.timeout(30000) });
+      if (r.status === 404) return null;
+      if (r.status === 429) { await sleep(((+r.headers.get('retry-after')) || 20) * 1000); continue; }
+      if (!r.ok) throw new Error(r.status);
+      return await r.json();
+    } catch (e) {
+      if (i === tries - 1) { console.warn('  gagal', url, e.message); return null; }
+      await sleep(3000);
+    }
+  }
+  return null;
+}
+
+async function jobicy() {
+  const out = [], seen = new Set();
+  const inds = ['', 'supporting', 'marketing', 'copywriting', 'design-multimedia', 'admin', 'accounting-finance', 'hr', 'sales', 'education', 'seo', 'smm', 'business', 'management'];
+  for (const geo of ['apac', 'asia', 'anywhere', 'indonesia']) for (const ind of inds) {
+    const j = await getJSON(`https://jobicy.com/api/v2/remote-jobs?count=100&geo=${geo}${ind ? '&industry=' + ind : ''}`);
+    for (const x of j?.jobs || []) {
+      if (seen.has(x.id)) continue; seen.add(x.id);
+      out.push(make({
+        title: x.jobTitle, company: x.companyName, geoText: x.jobGeo, type: (x.jobType || []).join(' '), level: x.jobLevel,
+        date: x.pubDate, salary: money(x.annualSalaryMin, x.annualSalaryMax, x.salaryCurrency), url: x.url, src: 'Jobicy',
+      }));
+    }
+    await sleep(700);
+  }
+  return out;
+}
+
+async function remoteok() {
+  const out = [], seen = new Set();
+  const tags = ['', 'customer-support', 'support', 'marketing', 'writing', 'copywriting', 'design', 'sales', 'virtual-assistant', 'non-tech', 'content', 'social-media', 'admin', 'operations', 'teaching', 'translation', 'seo', 'video', 'customer-success', 'recruiter', 'hr', 'accounting'];
+  for (const tag of tags) {
+    const j = await getJSON('https://remoteok.com/api' + (tag ? '?tags=' + tag : ''));
+    for (const x of (j || []).slice(1)) {
+      if (!x?.id || seen.has(x.id)) continue; seen.add(x.id);
+      out.push(make({
+        title: x.position, company: x.company, geoText: x.location, type: '', date: x.date,
+        salary: money(x.salary_min, x.salary_max), url: x.url, src: 'Remote OK',
+      }));
+    }
+    await sleep(1500);
+  }
+  return out;
+}
+
+function rjGeo(x) {
+  const n = x.location_normalization || {};
+  const allowed = (n.allowed_countries || []).map(c => String(c).toUpperCase());
+  if (allowed.includes('ID') || allowed.includes('IDN')) return 'Indonesia';
+  if ((n.excluded_countries || []).map(c => String(c).toUpperCase()).includes('ID')) return '';
+  const regions = (n.regions || []).join(' ');
+  if (/asia|apac|pacific/i.test(regions)) return 'APAC ' + regions;
+  if (/worldwide|global|anywhere/i.test(String(n.scope || ''))) return 'worldwide';
+  if (allowed.length) return '';
+  return x.location || '';
+}
+
+async function remotejobsorg() {
+  const out = [];
+  const cats = ['customer-support', 'marketing', 'sales', 'writing', 'design', 'graphic-design', 'human-resources', 'finance', 'accounting', 'education', 'ai-training', 'general', 'legal', 'compliance', 'curriculum-development'];
+  for (const cat of cats) {
+    for (let off = 0; off < 500; off += 50) {
+      const j = await getJSON(`https://remotejobs.org/api/v1/jobs?category=${cat}&limit=50&offset=${off}`);
+      for (const x of j?.data || []) {
+        out.push(make({
+          title: x.title, company: x.company?.name, geoText: rjGeo(x), type: x.type || (x.employment_types || []).join(' '),
+          date: x.posted_at, salary: x.salary_text || '', url: x.apply_url || x.url, src: 'RemoteJobs.org',
+        }));
+      }
+      await sleep(1200);
+      if (!j?.pagination?.has_more) break;
+    }
+  }
+  return out;
+}
+
+async function greenhouse(slug, name) {
+  const j = await getJSON(`https://boards-api.greenhouse.io/v1/boards/${slug}/jobs`);
+  return (j?.jobs || []).map(x => {
+    const loc = x.location?.name || '';
+    if (!/remote|home[\s-]?based|work from home|anywhere|worldwide/i.test(loc + ' ' + x.title)) return null;
+    return make({ title: x.title, company: name, geoText: loc, date: x.first_published || x.updated_at, url: x.absolute_url, src: 'Karier resmi ' + name });
+  });
+}
+
+async function lever(slug, name) {
+  const j = await getJSON(`https://api.lever.co/v0/postings/${slug}?mode=json`);
+  return (Array.isArray(j) ? j : []).map(x => {
+    const c = x.categories || {};
+    const loc = [c.location, ...(c.allLocations || [])].filter(Boolean).join(' | ');
+    if (x.workplaceType !== 'remote' && !/remote/i.test(loc + ' ' + (c.commitment || ''))) return null;
+    const geo = x.country === 'ID' ? 'Indonesia ' + loc : loc;
+    return make({ title: x.text, company: name, geoText: geo, type: c.commitment, date: x.createdAt, url: x.hostedUrl, src: 'Karier resmi ' + name });
+  });
+}
+
+async function ashby(slug, name) {
+  const j = await getJSON(`https://api.ashbyhq.com/posting-api/job-board/${slug}`);
+  return (j?.jobs || []).map(x => {
+    if (!(x.isRemote || x.workplaceType === 'Remote')) return null;
+    const loc = [x.location, ...(x.secondaryLocations || []).map(l => l.location), x.address?.postalAddress?.addressCountry].filter(Boolean).join(' | ');
+    return make({ title: x.title, company: name, geoText: loc, type: x.employmentType, date: x.publishedAt, url: x.jobUrl, src: 'Karier resmi ' + name });
+  });
+}
+
+async function companies() {
+  const cfg = JSON.parse(await readFile(new URL('./companies.json', import.meta.url), 'utf8'));
+  const out = [];
+  for (const [ats, fn] of [['greenhouse', greenhouse], ['lever', lever], ['ashby', ashby]]) {
+    for (const [slug, name] of cfg[ats] || []) { out.push(...await fn(slug, name)); await sleep(300); }
+  }
+  return out;
+}
+
+// ---------- gabung & simpan ----------
+export function finalize(all) {
+  const key = j => (j.t + '|' + j.c).toLowerCase().replace(/[^a-z0-9|]+/g, '');
+  const pick = new Map();
+  for (const j of all.filter(Boolean)) {
+    const k = key(j), old = pick.get(k);
+    // Kalau dobel, utamakan link langsung dari perusahaan.
+    if (!old || (j.src.startsWith('Karier') && !old.src.startsWith('Karier'))) pick.set(k, j);
+  }
+  return [...pick.values()].sort((a, b) => b.d.localeCompare(a.d) || a.t.localeCompare(b.t));
+}
+
+async function main() {
+  const file = new URL('../data/jobs.json', import.meta.url);
+  const sources = { Jobicy: jobicy, 'Remote OK': remoteok, 'RemoteJobs.org': remotejobsorg, 'Karier resmi perusahaan': companies };
+  const all = [], counts = {};
+  for (const [name, fn] of Object.entries(sources)) {
+    console.log('Mengambil', name);
+    try { const r = (await fn()).filter(Boolean); counts[name] = r.length; all.push(...r); }
+    catch (e) { console.warn('Sumber gagal:', name, e.message); counts[name] = 0; }
+    console.log('  ', counts[name], 'lowongan lolos saringan');
+  }
+  const jobs = finalize(all);
+  console.log('Total setelah buang duplikat:', jobs.length, '| ramah pemula:', jobs.filter(j => j.beg).length);
+  if (jobs.length < 15) { console.error('Hasil terlalu sedikit, data lama tidak ditimpa.'); process.exit(1); }
+  await writeFile(file, JSON.stringify({ updated: new Date().toISOString(), counts, jobs }, null, 1) + '\n');
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) main();

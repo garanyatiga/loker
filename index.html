@@ -1,0 +1,159 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Loker remote aman</title>
+<meta name="claude:search" content="Papan lowongan kerja remote berbahasa Indonesia yang mengumpulkan lowongan dari situs lain dan menautkan ke halaman aslinya. Pengunjung bisa mencari, memfilter per bidang, dan memilih lowongan yang ramah pemula dan terbuka untuk Asia. Tampilan bersih putih dengan aksen kuning, mirip job board atau agregator lowongan.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#101418);--ink:light-dark(#101418,#eef1f4);--mute:light-dark(#5a6470,#9aa5b1);--line:light-dark(#e3e7eb,#262d35);--card:light-dark(#ffffff,#161b21);--y:#ffd84a;--yi:#3a2f00;--slate:light-dark(#f3f5f7,#1b2128)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1100px;margin:0 auto;padding:0 18px}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+</style>
+</head>
+<body>
+
+<style>
+header{border-bottom:1px solid var(--line)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding:14px 0}
+.brand{font-weight:800;font-size:18px;text-decoration:none}
+.brand span{background:var(--y);color:var(--yi);padding:0 6px;border-radius:4px}
+.top a.by{font-size:14px;color:var(--mute);text-decoration:none}
+.hero{display:grid;grid-template-columns:minmax(0,1.4fr) minmax(0,1fr);gap:28px;align-items:end;padding:34px 0 26px}
+h1{font-size:clamp(32px,6vw,50px);line-height:1.05;margin:0 0 12px;font-weight:800}
+.hero p{margin:0;color:var(--mute);max-width:56ch}
+.stat{background:var(--y);color:var(--yi);border-radius:14px;padding:18px 20px}
+.stat b{display:block;font-size:46px;line-height:1;font-weight:800}
+.stat small{font-size:14px}
+@media(max-width:720px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+<header>
+ <div class="w top">
+  <a class="brand" href="#"><span>Loker</span> remote aman</a>
+  <a class="by" href="https://www.threads.com/@garanyatiga">oleh @garanyatiga</a>
+ </div>
+ <div class="w hero">
+  <div>
+   <h1>Lowongan remote yang bisa kamu lamar dari Indonesia</h1>
+   <p>Dikumpulkan dari situs lowongan remote tepercaya. Klik lowongan, kamu langsung diarahkan ke halaman aslinya untuk melamar. Gratis, tanpa daftar.</p>
+  </div>
+  <div class="stat"><b id="cnt"></b><small id="cntl">lowongan ramah pemula sekarang</small></div>
+ </div>
+</header>
+
+<style>
+.bar{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0}
+.row{display:flex;flex-wrap:wrap;gap:10px;align-items:center}
+input[type=search]{flex:1 1 260px;font:inherit;font-size:16px;padding:11px 14px;border:1px solid var(--line);border-radius:10px;background:var(--card);color:var(--ink);min-height:44px}
+input:focus-visible,button:focus-visible,a:focus-visible{outline:3px solid var(--y);outline-offset:2px}
+.tog{display:flex;align-items:center;gap:8px;font-size:15px;font-weight:600;min-height:44px;cursor:pointer}
+.tog input{width:20px;height:20px;accent-color:#101418}
+.chips{display:flex;gap:8px;overflow-x:auto;padding-top:10px;scrollbar-width:none}
+.chips button{flex:none;font:inherit;font-size:14px;font-weight:600;padding:8px 14px;min-height:40px;border-radius:999px;border:1px solid var(--line);background:var(--card);color:var(--ink);cursor:pointer}
+.chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+</style>
+<div class="bar">
+ <div class="w">
+  <div class="row">
+   <input id="q" type="search" placeholder="Cari posisi atau perusahaan, misal: support" aria-label="Cari lowongan">
+   <label class="tog"><input id="beg" type="checkbox" checked> Ramah pemula saja</label>
+  </div>
+  <div class="chips" id="chips" role="group" aria-label="Bidang"></div>
+ </div>
+</div>
+
+<style>
+main{padding:18px 0 10px}
+.note{font-size:13px;color:var(--mute);margin:0 0 12px}
+.list{display:grid;gap:10px}
+.job{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:6px 16px;align-items:center;padding:16px 18px;border:1px solid var(--line);border-radius:14px;background:var(--card);text-decoration:none}
+.job:hover{border-color:var(--ink)}
+.job h3{margin:0;font-size:17px;line-height:1.3}
+.meta{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:14px;color:var(--mute)}
+.tags{display:flex;flex-wrap:wrap;gap:6px;margin-top:4px}
+.tag{font-size:12px;font-weight:700;padding:3px 9px;border-radius:999px;background:var(--slate)}
+.tag.b{background:var(--y);color:var(--yi)}
+.tag.o{background:light-dark(#dff3e4,#1d3a26);color:light-dark(#14532d,#bbf7d0)}
+.go{font-size:14px;font-weight:700;white-space:nowrap}
+.src{font-size:12px;color:var(--mute);font-weight:400;display:block;text-align:end}
+.empty{padding:30px;text-align:center;color:var(--mute);border:1px dashed var(--line);border-radius:14px}
+@media(max-width:600px){.job{grid-template-columns:minmax(0,1fr)}.go,.src{text-align:start}}
+</style>
+<main class="w">
+ <p class="note" id="upd">Memuat lowongan…</p>
+ <div class="list" id="list" aria-live="polite"></div>
+</main>
+
+<style>
+.more{padding:20px 0 6px}
+.more h2,.safe h2{font-size:22px;margin:0 0 10px}
+.links{display:flex;flex-wrap:wrap;gap:10px}
+.links a{padding:10px 14px;border:1px solid var(--line);border-radius:10px;text-decoration:none;font-weight:600;min-height:44px;display:inline-flex;align-items:center}
+.safe{margin:22px 0;background:var(--slate);border-radius:16px;padding:22px}
+.safe ul{margin:0;padding-left:20px}
+.safe li{margin:4px 0}
+footer{border-top:1px solid var(--line);padding:18px 0 30px;font-size:14px;color:var(--mute)}
+</style>
+<section class="w more">
+ <h2>Cari juga langsung di sini</h2>
+ <div class="links">
+  <a href="https://glints.com/id/opportunities/jobs/explore">Glints</a>
+  <a href="https://www.linkedin.com/jobs/">LinkedIn Jobs</a>
+  <a href="https://jobicy.com/job-region/apac">Jobicy (APAC)</a>
+  <a href="https://remoteok.com/">Remote OK</a>
+  <a href="https://remotejobs.org/">RemoteJobs.org</a>
+ </div>
+</section>
+<section class="w">
+ <div class="safe">
+  <h2>Sebelum melamar, cek dulu</h2>
+  <ul>
+   <li>Perusahaan beneran tidak minta uang dari pelamar: biaya pelatihan, seragam, atau MCU.</li>
+   <li>Hati-hati kalau interview cuma lewat chat Telegram atau WhatsApp, tanpa pernah ngobrol langsung.</li>
+   <li>Gaji terlalu besar untuk kerjaan yang terlalu gampang biasanya bohong.</li>
+   <li>Lamar lewat halaman resmi perusahaan atau situs lowongan yang jelas.</li>
+  </ul>
+ </div>
+</section>
+<footer>
+ <div class="w">Data lowongan dari <a href="https://jobicy.com">Jobicy</a>, <a href="https://remoteok.com">Remote OK</a>, <a href="https://remotejobs.org/">Powered by RemoteJobs.org</a>, dan halaman karier resmi perusahaan. Setiap lowongan ditautkan ke halaman aslinya. Situs ini hanya mengumpulkan info, bukan perekrut, dan tidak menjamin hasil lamaran. Dibuat oleh <a href="https://www.threads.com/@garanyatiga">@garanyatiga</a> · <a href="https://lynk.id/garanyatiga">lynk.id/garanyatiga</a></div>
+</footer>
+
+<script>
+{
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const $=id=>document.getElementById(id);
+const fmt=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('id-ID',{day:'numeric',month:'short'})};
+let J=[],cats=['Semua'],cat='Semua',fresh='';
+function chips(){$('chips').innerHTML=cats.map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===cat}">${esc(c)}</button>`).join('')}
+function draw(){
+ const q=$('q').value.trim().toLowerCase(),b=$('beg').checked;
+ const r=J.filter(j=>(!b||j.beg)&&(cat==='Semua'||j.cat===cat)&&(!q||(j.t+' '+j.c).toLowerCase().includes(q)));
+ $('cnt').textContent=J.filter(j=>j.beg).length;
+ $('list').innerHTML=r.length?r.map(j=>`<a class="job" href="${esc(j.u)}" target="_blank" rel="noopener">
+  <div><h3>${esc(j.t)}</h3>
+   <div class="meta"><span>${esc(j.c)}</span><span>${esc(j.geo)}</span>${j.type?`<span>${esc(j.type)}</span>`:''}${j.sal?`<span>${esc(j.sal)}</span>`:''}</div>
+   <div class="tags"><span class="tag">${esc(j.cat)}</span>${j.beg?'<span class="tag b">Ramah pemula</span>':''}${j.src.startsWith('Karier')?'<span class="tag o">Langsung dari perusahaan</span>':''}${j.d>=fresh?'<span class="tag b">Baru</span>':''}<span class="tag">${esc(fmt(j.d))}</span></div></div>
+  <div><span class="go">Lihat & lamar →</span><span class="src">via ${esc(j.src)}</span></div></a>`).join('')
+ :`<div class="empty">Belum ada lowongan yang cocok. Coba matikan "Ramah pemula saja" atau pilih bidang lain.</div>`;
+}
+chips();
+$('chips').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;cat=t.dataset.c;chips();draw()});
+$('q').addEventListener('input',draw);$('beg').addEventListener('change',draw);
+fetch('data/jobs.json?v='+Date.now()).then(r=>r.json()).then(d=>{
+ J=d.jobs||[];cats=['Semua',...new Set(J.map(j=>j.cat))];
+ const up=new Date(d.updated);fresh=new Date(up-7*864e5).toISOString().slice(0,10);
+ const n=new Set(J.map(j=>j.src)).size;
+ $('upd').textContent=`Diperbarui otomatis tiap minggu. Terakhir: ${up.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'})}. ${J.length} lowongan dari ${n} sumber.`;
+ chips();draw();
+}).catch(()=>{$('upd').textContent='Data lowongan gagal dimuat. Coba muat ulang halaman.';$('cnt').textContent='–'});
+}
+</script>
+</body>
+</html>
