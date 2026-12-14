@@ -14,23 +14,24 @@ const RE_ASIA = /\basia\b/i;
 const RE_WORLD = /\b(anywhere|worldwide|world-wide|global|globally|any location|all countries|international)\b/i;
 const RE_ONLY_ELSEWHERE = /\b(us|usa|u\.s\.|united states|uk|canada|europe|eu|emea|latam|india|philippines)[\s-]*only\b|must (be|reside|live)[^.]{0,30}\b(us|usa|united states|uk|canada|europe|india|philippines)\b/i;
 
-const RE_IT = /engineer|developer|devops|software|architect|data scien|machine learning|\bml\b|infrastructure|back[\s-]?end|front[\s-]?end|full[\s-]?stack|\bqa\b|\bsre\b|kubernetes|programmer|\bios\b|android|blockchain dev|smart contract|security analyst|penetration|cyber/i;
+const RE_IT = /engineer|developer|devops|software|architect|data scien|machine learning|\bml\b|infrastructure|back[\s-]?end|front[\s-]?end|full[\s-]?stack|\bqa\b|\bsre\b|kubernetes|programmer|\bios\b|android|blockchain dev|smart contract|security analyst|penetration|cyber|service desk|help ?desk analyst|vdi|netsuite|systems manager|\bsox\b|\biam\b|scientist|data center|it support|it associate|it specialist|technical account manager/i;
+const RE_RISKY = /\b(trader|trading|forex|funded account|firm capital|commission[\s-]only|mlm|crypto signals)\b/i;
 const RE_EXEC = /\b(vice president|vp|svp|evp|chief|head of|director|general manager|country manager|principal)\b/i;
 const RE_FOREIGN_LANG = /\b(japanese|korean|mandarin|chinese|cantonese|german|french|spanish|portuguese|italian|dutch|arabic|persian|farsi|kurdish|georgian|burmese|karen|telugu|hindi|tamil|vietnamese|thai|turkish|russian|polish|ukrainian|hebrew|greek|swedish|norwegian|danish|finnish|czech|romanian|hungarian|bengali|urdu|malay|tagalog|filipino|kyrgyz|kazakh|uzbek|swahili|amharic|hausa|yoruba|zulu|afrikaans|estonian|latvian|lithuanian|slovak|slovenian|croatian|serbian|bulgarian|albanian|armenian|azerbaijani|mongolian|nepali|sinhala|khmer|lao|punjabi|gujarati|marathi|kannada|malayalam)\b/i;
 const RE_CJK = /[぀-ヿ㐀-鿿가-힯]/;
 // Judul yang menyebut negara/wilayah lain biasanya hanya untuk orang di sana.
-const RE_OTHER_PLACE = /\b(emea|latam|north america|na|americas|europe|european|uk|uki|us|usa|u\.s\.|canada|australia|anz|new zealand|nz|japan|korea|china|greater china|hong kong|taiwan|singapore|malaysia|philippines|thailand|vietnam|india|pakistan|bangladesh|brazil|mexico|germany|france|dach|nordics?|benelux|middle east|mena|africa|turkey|uae|dubai|saudi|israel|spain|italy|poland|netherlands)\b/i;
-const RE_LOCAL_LICENSE = /\b(lpc|lcsw|lcdc|lmft|rn|lpn|cpa|nmls|pennsylvania|california|texas|florida|new york|ohio|illinois|arizona|colorado|virginia|carolina|michigan|new jersey|massachusetts)\b/i;
+const RE_OTHER_PLACE = /\b(emea|latam|north america|na|americas|europe|european|uk|uki|us|usa|u\.s\.|canada|australia|anz|new zealand|nz|japan|korea|china|greater china|hong kong|taiwan|singapore|malaysia|philippines|thailand|vietnam|india|pakistan|bangladesh|brazil|mexico|germany|france|dach|nordics?|benelux|middle east|mena|africa|turkey|uae|dubai|saudi|israel|spain|italy|poland|netherlands|united states|united kingdom|switzerland|austria|belgium|ireland|portugal|sweden|denmark|norway|finland|czech|romania|bulgaria|greece|argentina|chile|colombia|peru|el salvador|costa rica|south africa|nigeria|kenya|egypt|morocco|amer|san francisco|los angeles|new york|seattle|austin|chicago|boston|denver|atlanta|miami|dallas|houston|toronto|vancouver|london|berlin|paris|amsterdam|dublin|tallahassee|tennessee|maryland|arizona|az|nm|sled|pubsec|federal)\b/i;
+const RE_LOCAL_LICENSE = /\b(license|licensed|registered nurse|nurse|therapist|physician|lpc|lcsw|lcdc|lmft|rn|lpn|cpa|nmls|pennsylvania|california|texas|florida|new york|ohio|illinois|arizona|colorado|virginia|carolina|michigan|new jersey|massachusetts)\b/i;
 
 const RE_BEG_YES = /\b(junior|jr\.?|entry|graduate|grad|intern|internship|magang|trainee|apprentice|associate|assistant|representative|coordinator|specialist|agent|moderator|tutor|teacher|transcri\w*|annotat\w*|rater|evaluator|admin\w*|support|onboarding|ambassador|contributor|freelance|writer|copywriter)\b/i;
-const RE_BEG_NO = /\b(senior|sr\.?|lead|manager|head|director|principal|staff|expert|strategist|architect|consultant|counsel|executive(?! assistant)|ii|iii|iv)\b/i;
+const RE_BEG_NO = /\b(senior|sr\.?|lead|manager|head|director|principal|staff|expert|strategist|architect|consultant|counsel|attorney|lawyer|phd|physicist|chemist|expert|specialist ii|executive(?! assistant)|ii|iii|iv)\b/i;
 
 const CATS = [
-  ['Penerjemah', /translat|interpret|locali[sz]|linguist|transcri|subtitl/i],
+  ['Penerjemah', /language specialist|bahasa|translat|interpret|locali[sz]|linguist|transcri|subtitl/i],
   ['Mengajar', /teach|tutor|instructor|educator|curriculum|lecturer/i],
   ['Desain', /design|graphic|video|creative|illustrat|motion|animator|\bux\b|\bui\b|photo/i],
   ['Customer service', /support|customer|client experience|client success|success|help ?desk|service|community moderator|moderator|onboarding expert/i],
-  ['Admin & VA', /assistant|admin|onboarding|document|data entry|clerk|receptionist|virtual/i],
+  ['Admin & VA', /assistant|\badmin\b|administrator|administrative|onboarding|document|data entry|clerk|receptionist|virtual/i],
   ['Marketing & konten', /marketing|content|social|seo|copy|writer|editor|community|brand|communications|media|growth|\bpr\b|influencer|ads|campaign|demand gen/i],
   ['Sales & bisnis', /sales|account executive|business development|\bbdr\b|\bsdr\b|partnership|account manag|revenue|affiliate|relationship|channel|alliance/i],
   ['Operasional', /operation|\bops\b|coordinator|project|program|analyst|\bhr\b|recruit|talent|people|payroll|legal|compliance|finance|accounting|bookkeep|kyc|procurement|planner|research/i],
@@ -58,7 +59,7 @@ export function isBeginner(title, level = '') {
 
 export function titleOk(title) {
   const t = String(title || '');
-  if (!t || RE_CJK.test(t) || RE_IT.test(t) || RE_EXEC.test(t)) return false;
+  if (!t || RE_CJK.test(t) || RE_IT.test(t) || /\bIT\b/.test(t) || RE_EXEC.test(t) || RE_RISKY.test(t)) return false;
   const indo = /indonesia|bahasa|\bsea\b|southeast asia|asean|apac|apj|asia|global|worldwide/i.test(t);
   if (RE_FOREIGN_LANG.test(t) && !/indonesian|bahasa/i.test(t)) return false;
   if (/english to (?!indonesian|bahasa)/i.test(t)) return false;
@@ -154,14 +155,17 @@ async function remoteok() {
 
 function rjGeo(x) {
   const n = x.location_normalization || {};
-  const allowed = (n.allowed_countries || []).map(c => String(c).toUpperCase());
+  const up = a => (a || []).map(c => String(c).toUpperCase());
+  const allowed = up(n.allowed_countries), excluded = up(n.excluded_countries);
   if (allowed.includes('ID') || allowed.includes('IDN')) return 'Indonesia';
-  if ((n.excluded_countries || []).map(c => String(c).toUpperCase()).includes('ID')) return '';
-  const regions = (n.regions || []).join(' ');
-  if (/asia|apac|pacific/i.test(regions)) return 'APAC ' + regions;
-  if (/worldwide|global|anywhere/i.test(String(n.scope || ''))) return 'worldwide';
+  if (excluded.includes('ID') || excluded.includes('IDN')) return '';
   if (allowed.length) return '';
-  return x.location || '';
+  const loc = String(x.location || '');
+  const regions = (n.regions || []).join(' ');
+  if (/asia|apac|pacific/i.test(regions)) return 'APAC';
+  // Lokasi bebas hanya dipercaya kalau teks lokasinya sendiri bilang begitu, tanpa menyebut negara lain.
+  if (RE_OTHER_PLACE.test(loc) && !RE_ID.test(loc) && !RE_APAC.test(loc)) return '';
+  return loc;
 }
 
 async function remotejobsorg() {
