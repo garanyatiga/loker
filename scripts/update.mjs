@@ -20,7 +20,7 @@ const RE_EXEC = /\b(vice president|vp|svp|evp|chief|head of|director|general man
 const RE_FOREIGN_LANG = /\b(japanese|korean|mandarin|chinese|cantonese|german|french|spanish|portuguese|italian|dutch|arabic|persian|farsi|kurdish|georgian|burmese|karen|telugu|hindi|tamil|vietnamese|thai|turkish|russian|polish|ukrainian|hebrew|greek|swedish|norwegian|danish|finnish|czech|romanian|hungarian|bengali|urdu|malay|tagalog|filipino|kyrgyz|kazakh|uzbek|swahili|amharic|hausa|yoruba|zulu|afrikaans|estonian|latvian|lithuanian|slovak|slovenian|croatian|serbian|bulgarian|albanian|armenian|azerbaijani|mongolian|nepali|sinhala|khmer|lao|punjabi|gujarati|marathi|kannada|malayalam)\b/i;
 const RE_CJK = /[぀-ヿ㐀-鿿가-힯]/;
 // Judul yang menyebut negara/wilayah lain biasanya hanya untuk orang di sana.
-const RE_OTHER_PLACE = /\b(emea|latam|north america|na|americas|europe|european|uk|uki|us|usa|u\.s\.|canada|australia|anz|new zealand|nz|japan|korea|china|greater china|hong kong|taiwan|singapore|malaysia|philippines|thailand|vietnam|india|pakistan|bangladesh|brazil|mexico|germany|france|dach|nordics?|benelux|middle east|mena|africa|turkey|uae|dubai|saudi|israel|spain|italy|poland|netherlands|united states|united kingdom|switzerland|austria|belgium|ireland|portugal|sweden|denmark|norway|finland|czech|romania|bulgaria|greece|argentina|chile|colombia|peru|el salvador|costa rica|south africa|nigeria|kenya|egypt|morocco|amer|san francisco|los angeles|new york|seattle|austin|chicago|boston|denver|atlanta|miami|dallas|houston|toronto|vancouver|london|berlin|paris|amsterdam|dublin|tallahassee|tennessee|maryland|arizona|az|nm|sled|pubsec|federal)\b/i;
+const RE_OTHER_PLACE = /\b(northeast asia|north asia|east asia|emea|latam|north america|na|americas|europe|european|uk|uki|us|usa|u\.s\.|canada|australia|anz|new zealand|nz|japan|korea|china|greater china|hong kong|taiwan|singapore|malaysia|philippines|thailand|vietnam|india|pakistan|bangladesh|brazil|mexico|germany|france|dach|nordics?|benelux|middle east|mena|africa|turkey|uae|dubai|saudi|israel|spain|italy|poland|netherlands|united states|united kingdom|switzerland|austria|belgium|ireland|portugal|sweden|denmark|norway|finland|czech|romania|bulgaria|greece|argentina|chile|colombia|peru|el salvador|costa rica|south africa|nigeria|kenya|egypt|morocco|amer|san francisco|los angeles|new york|seattle|austin|chicago|boston|denver|atlanta|miami|dallas|houston|toronto|vancouver|london|berlin|paris|amsterdam|dublin|tallahassee|tennessee|maryland|arizona|az|nm|sled|pubsec|federal)\b/i;
 const RE_LOCAL_LICENSE = /\b(license|licensed|registered nurse|nurse|therapist|physician|lpc|lcsw|lcdc|lmft|rn|lpn|cpa|nmls|pennsylvania|california|texas|florida|new york|ohio|illinois|arizona|colorado|virginia|carolina|michigan|new jersey|massachusetts)\b/i;
 
 const RE_BEG_YES = /\b(junior|jr\.?|entry|graduate|grad|intern|internship|magang|trainee|apprentice|associate|assistant|representative|coordinator|specialist|agent|moderator|tutor|teacher|transcri\w*|annotat\w*|rater|evaluator|admin\w*|support|onboarding|ambassador|contributor|freelance|writer|copywriter)\b/i;
@@ -60,7 +60,7 @@ export function isBeginner(title, level = '') {
 export function titleOk(title) {
   const t = String(title || '');
   if (!t || RE_CJK.test(t) || RE_IT.test(t) || /\bIT\b/.test(t) || RE_EXEC.test(t) || RE_RISKY.test(t)) return false;
-  const indo = /indonesia|bahasa|\bsea\b|southeast asia|asean|apac|apj|asia|global|worldwide/i.test(t);
+  const indo = /indonesia|bahasa|\bsea\b|southeast asia|asean|apac|apj|asia[ -]?pacific|global|worldwide/i.test(t);
   if (RE_FOREIGN_LANG.test(t) && !/indonesian|bahasa/i.test(t)) return false;
   if (/english to (?!indonesian|bahasa)/i.test(t)) return false;
   const hoursOnly = /\b(hours|time ?zone|shift|pst|est|cst)\b/i.test(t);
@@ -91,11 +91,13 @@ const isoDate = v => {
 };
 
 // Satu pintu masuk: semua sumber lewat sini supaya aturannya sama.
-export function make({ title, company, geoText, type, level, date, salary, url, src }) {
+export function make({ title, company, geoText, type, level, date, salary, url, src, worldOk = false }) {
   const t = String(title || '').replace(/\s+/g, ' ').trim();
   if (!titleOk(t) || !url) return null;
   const geo = geoLabel(geoText);
   if (!geo) return null;
+  // "Seluruh dunia" dari situs pengumpul sering ternyata khusus AS/Eropa. Hanya dipercaya kalau ditulis perusahaannya sendiri.
+  if (geo === 'Seluruh dunia' && !worldOk) return null;
   const d = isoDate(date);
   if (!d) return null;
   if ((Date.now() - new Date(d)) / 864e5 > MAX_AGE_DAYS) return null;
@@ -154,18 +156,9 @@ async function remoteok() {
 }
 
 function rjGeo(x) {
-  const n = x.location_normalization || {};
-  const up = a => (a || []).map(c => String(c).toUpperCase());
-  const allowed = up(n.allowed_countries), excluded = up(n.excluded_countries);
-  if (allowed.includes('ID') || allowed.includes('IDN')) return 'Indonesia';
-  if (excluded.includes('ID') || excluded.includes('IDN')) return '';
-  if (allowed.length) return '';
-  const loc = String(x.location || '');
-  const regions = (n.regions || []).join(' ');
-  if (/asia|apac|pacific/i.test(regions)) return 'APAC';
-  // Lokasi bebas hanya dipercaya kalau teks lokasinya sendiri bilang begitu, tanpa menyebut negara lain.
-  if (RE_OTHER_PLACE.test(loc) && !RE_ID.test(loc) && !RE_APAC.test(loc)) return '';
-  return loc;
+  // RemoteJobs.org: hanya yang daftar negaranya jelas memuat Indonesia.
+  const allowed = (x.location_normalization?.allowed_countries || []).map(c => String(c).toUpperCase());
+  return allowed.includes('ID') || allowed.includes('IDN') ? 'Indonesia' : '';
 }
 
 async function remotejobsorg() {
@@ -192,7 +185,7 @@ async function greenhouse(slug, name) {
   return (j?.jobs || []).map(x => {
     const loc = x.location?.name || '';
     if (!/remote|home[\s-]?based|work from home|anywhere|worldwide/i.test(loc + ' ' + x.title)) return null;
-    return make({ title: x.title, company: name, geoText: loc, date: x.first_published || x.updated_at, url: x.absolute_url, src: 'Karier resmi ' + name });
+    return make({ title: x.title, company: name, geoText: loc, date: x.first_published || x.updated_at, url: x.absolute_url, src: 'Karier resmi ' + name, worldOk: true });
   });
 }
 
@@ -203,7 +196,7 @@ async function lever(slug, name) {
     const loc = [c.location, ...(c.allLocations || [])].filter(Boolean).join(' | ');
     if (x.workplaceType !== 'remote' && !/remote/i.test(loc + ' ' + (c.commitment || ''))) return null;
     const geo = x.country === 'ID' ? 'Indonesia ' + loc : loc;
-    return make({ title: x.text, company: name, geoText: geo, type: c.commitment, date: x.createdAt, url: x.hostedUrl, src: 'Karier resmi ' + name });
+    return make({ title: x.text, company: name, geoText: geo, type: c.commitment, date: x.createdAt, url: x.hostedUrl, src: 'Karier resmi ' + name, worldOk: true });
   });
 }
 
@@ -212,7 +205,7 @@ async function ashby(slug, name) {
   return (j?.jobs || []).map(x => {
     if (!(x.isRemote || x.workplaceType === 'Remote')) return null;
     const loc = [x.location, ...(x.secondaryLocations || []).map(l => l.location), x.address?.postalAddress?.addressCountry].filter(Boolean).join(' | ');
-    return make({ title: x.title, company: name, geoText: loc, type: x.employmentType, date: x.publishedAt, url: x.jobUrl, src: 'Karier resmi ' + name });
+    return make({ title: x.title, company: name, geoText: loc, type: x.employmentType, date: x.publishedAt, url: x.jobUrl, src: 'Karier resmi ' + name, worldOk: true });
   });
 }
 
