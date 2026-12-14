@@ -245,6 +245,23 @@ async function main() {
   console.log('Total setelah buang duplikat:', jobs.length, '| ramah pemula:', jobs.filter(j => j.beg).length);
   if (jobs.length < 15) { console.error('Hasil terlalu sedikit, data lama tidak ditimpa.'); process.exit(1); }
   await writeFile(file, JSON.stringify({ updated: new Date().toISOString(), counts, jobs }, null, 1) + '\n');
+  await render();
 }
 
-if (process.argv[1] === fileURLToPath(import.meta.url)) main();
+// Tulis daftar lowongan langsung ke HTML dan sitemap, supaya Google bisa membaca isinya tanpa menjalankan JavaScript.
+const SITE = 'https://garanyatiga.github.io/loker/';
+const escH = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
+export async function render() {
+  const d = JSON.parse(await readFile(new URL('../data/jobs.json', import.meta.url), 'utf8'));
+  const beg = d.jobs.filter(j => j.beg).sort((a, b) => b.d.localeCompare(a.d));
+  const list = beg.map(j => `<a class="job" href="${escH(j.u)}" target="_blank" rel="noopener"><span></span><div><h3>${escH(j.t)}</h3><div class="meta"><span class="co">${escH(j.c)}</span><span>${escH(j.geo)}</span>${j.type ? `<span>${escH(j.type)}</span>` : ''}</div><div class="tags"><span class="tag">${escH(j.cat)}</span><span class="d">${escH(j.d)}</span></div></div><div class="act"><span class="go">Lamar di situs asli</span><span class="src">via ${escH(j.src)}</span></div></a>`).join('\n');
+  const idx = new URL('../index.html', import.meta.url);
+  const html = await readFile(idx, 'utf8');
+  const out = html.replace(/<!--LIST-->[\s\S]*?<!--\/LIST-->/, () => `<!--LIST-->\n${list}\n<!--/LIST-->`);
+  await writeFile(idx, out);
+  const day = d.updated.slice(0, 10);
+  await writeFile(new URL('../sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n <url><loc>${SITE}</loc><lastmod>${day}</lastmod><changefreq>weekly</changefreq></url>\n</urlset>\n`);
+  console.log('HTML & sitemap diperbarui:', beg.length, 'lowongan pemula');
+}
+
+if (process.argv[1] === fileURLToPath(import.meta.url)) (process.argv.includes('--render-only') ? render() : main());
