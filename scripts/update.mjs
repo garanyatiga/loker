@@ -16,7 +16,7 @@ const RE_ONLY_ELSEWHERE = /\b(us|usa|u\.s\.|united states|uk|canada|europe|eu|em
 
 const RE_IT = /engineer|developer|devops|software|architect|data scien|machine learning|\bml\b|infrastructure|back[\s-]?end|front[\s-]?end|full[\s-]?stack|\bqa\b|\bsre\b|kubernetes|programmer|\bios\b|android|blockchain dev|smart contract|security analyst|penetration|cyber|service desk|help ?desk analyst|vdi|netsuite|systems manager|\bsox\b|\biam\b|scientist|data center|it support|it associate|it specialist|technical account manager/i;
 const RE_RISKY = /\b(trader|trading|forex|funded account|firm capital|commission[\s-]only|mlm|crypto signals)\b/i;
-const RE_EXEC = /\b(vice president|vp|svp|evp|chief|head of|director|general manager|country manager|principal)\b/i;
+const RE_EXEC = /\b(region head|regional head|vice president|vp|svp|evp|chief|head of|director|general manager|country manager|principal)\b/i;
 const RE_FOREIGN_LANG = /\b(japanese|korean|mandarin|chinese|cantonese|german|french|spanish|portuguese|italian|dutch|arabic|persian|farsi|kurdish|georgian|burmese|karen|telugu|hindi|tamil|vietnamese|thai|turkish|russian|polish|ukrainian|hebrew|greek|swedish|norwegian|danish|finnish|czech|romanian|hungarian|bengali|urdu|malay|tagalog|filipino|kyrgyz|kazakh|uzbek|swahili|amharic|hausa|yoruba|zulu|afrikaans|estonian|latvian|lithuanian|slovak|slovenian|croatian|serbian|bulgarian|albanian|armenian|azerbaijani|mongolian|nepali|sinhala|khmer|lao|punjabi|gujarati|marathi|kannada|malayalam)\b/i;
 const RE_CJK = /[぀-ヿ㐀-鿿가-힯]/;
 // Judul yang menyebut negara/wilayah lain biasanya hanya untuk orang di sana.
@@ -27,6 +27,7 @@ const RE_BEG_YES = /\b(junior|jr\.?|entry|graduate|grad|intern|internship|magang
 const RE_BEG_NO = /\b(senior|sr\.?|lead|manager|head|director|principal|staff|expert|strategist|architect|consultant|counsel|attorney|lawyer|phd|physicist|chemist|expert|specialist ii|executive(?! assistant)|ii|iii|iv)\b/i;
 
 const CATS = [
+  ['Proyek AI (freelance)', /ai trainer|ai training|data contributor|evaluator|annotat|\brater\b|task creator|problem writer|ai data/i],
   ['Penerjemah', /language specialist|bahasa|translat|interpret|locali[sz]|linguist|transcri|subtitl/i],
   ['Mengajar', /teach|tutor|instructor|educator|curriculum|lecturer/i],
   ['Desain', /design|graphic|video|creative|illustrat|motion|animator|\bux\b|\bui\b|photo/i],
