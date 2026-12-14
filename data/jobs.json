@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-14T01:44:00.247Z",
+ "updated": "2026-12-14T01:49:38.509Z",
  "counts": {
-  "Jobicy": 30,
+  "Jobicy": 28,
   "Remote OK": 9,
-  "RemoteJobs.org": 247,
+  "RemoteJobs.org": 217,
   "Karier resmi perusahaan": 16
  },
  "jobs": [
@@ -102,18 +102,6 @@
    "sal": "",
    "u": "https://remotejobs.org/remote-jobs/health-lab-report-documents-freelance-ai-data-contributor-mindrift",
    "src": "RemoteJobs.org"
-  },
-  {
-   "t": "IT Associate",
-   "c": "Softgic",
-   "geo": "Seluruh dunia",
-   "cat": "Lainnya",
-   "type": "Full time",
-   "beg": true,
-   "d": "2026-12-13",
-   "sal": "",
-   "u": "https://jobicy.com/jobs/145745-it-associate",
-   "src": "Jobicy"
   },
   {
    "t": "Junior Client Accounting Manager",
@@ -308,18 +296,6 @@
    "src": "Jobicy"
   },
   {
-   "t": "Data Center Design Lead, APAC",
-   "c": "Nebius",
-   "geo": "Asia Pasifik (APAC)",
-   "cat": "Desain",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-12",
-   "sal": "",
-   "u": "https://jobicy.com/jobs/168698-data-center-design-lead-apac",
-   "src": "Jobicy"
-  },
-  {
    "t": "Enterprise Customer Success Manager",
    "c": "Samsara",
    "geo": "Seluruh dunia",
@@ -488,18 +464,6 @@
    "src": "Jobicy"
   },
   {
-   "t": "Field Marketing Manager",
-   "c": "Alan",
-   "geo": "Seluruh dunia",
-   "cat": "Marketing & konten",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-10",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/field-marketing-manager-alan",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "VIP Lead, Northeast Asia",
    "c": "OKX",
    "geo": "Asia",
@@ -608,18 +572,6 @@
    "src": "RemoteJobs.org"
   },
   {
-   "t": "Account Executive, SLED (AZ/NM)",
-   "c": "Everpure",
-   "geo": "Seluruh dunia",
-   "cat": "Sales & bisnis",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-08",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/account-executive-sled-aznm-everpure",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "Associate, Regulatory Reporting & Data Specialist",
    "c": "Upstart",
    "geo": "Seluruh dunia",
@@ -668,18 +620,6 @@
    "src": "RemoteJobs.org"
   },
   {
-   "t": "DeFi Trader",
-   "c": "Acera",
-   "geo": "Seluruh dunia",
-   "cat": "Lainnya",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-08",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/defi-trader-acera",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "HR & Compliance Specialist",
    "c": "Alina Telehealth",
    "geo": "Seluruh dunia",
@@ -689,18 +629,6 @@
    "d": "2026-12-08",
    "sal": "",
    "u": "https://remotejobs.org/remote-jobs/hr-compliance-specialist-alina-telehealth",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "IAM Analyst Lead",
-   "c": "Upstart",
-   "geo": "Seluruh dunia",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-08",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/iam-analyst-lead-upstart",
    "src": "RemoteJobs.org"
   },
   {
@@ -764,54 +692,6 @@
    "src": "RemoteJobs.org"
   },
   {
-   "t": "Registered Nurse (Alerts)",
-   "c": "Cadence Health",
-   "geo": "Seluruh dunia",
-   "cat": "Lainnya",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-08",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/registered-nurse-alerts-cadence-health",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Remote Forex & Crypto Trader: Firm Capital + 1:1 Coaching (Profit Share)",
-   "c": "Maverick Currencies",
-   "geo": "Seluruh dunia",
-   "cat": "Lainnya",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-08",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/remote-forex-crypto-trader-firm-capital-11-coaching-profit-share-maverick-currencies",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Remote Stock & Options Trader: Firm-Funded Account + Coaching (Profit Share)",
-   "c": "Maverick Trading",
-   "geo": "Seluruh dunia",
-   "cat": "Lainnya",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-08",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/remote-stock-options-trader-firm-funded-account-coaching-profit-share-maverick-trading",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Sales Operations Manager | United States | Remote",
-   "c": "Grafana Labs",
-   "geo": "Seluruh dunia",
-   "cat": "Sales & bisnis",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-08",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/sales-operations-manager-united-states-remote-grafana-labs-5188822c65314ca5a1ddf45178163e07",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "Senior Accountant",
    "c": "Coinbase",
    "geo": "Seluruh dunia",
@@ -857,18 +737,6 @@
    "d": "2026-12-08",
    "sal": "",
    "u": "https://remotejobs.org/remote-jobs/staff-motion-designer-design-innovation-pinterest",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Telehealth Therapist (Remote, Maryland license)",
-   "c": "Folio",
-   "geo": "Seluruh dunia",
-   "cat": "Lainnya",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-08",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/telehealth-therapist-remote-maryland-license-folio",
    "src": "RemoteJobs.org"
   },
   {
@@ -1208,42 +1076,6 @@
    "src": "RemoteJobs.org"
   },
   {
-   "t": "Regional Sales Manager, Switzerland / Austria Territory (Enterprise)",
-   "c": "Cribl",
-   "geo": "Seluruh dunia",
-   "cat": "Sales & bisnis",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-06",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/regional-sales-manager-switzerland-austria-territory-enterprise-cribl",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Regional Sales Manager, Tallahassee (PubSec)",
-   "c": "Cribl",
-   "geo": "Seluruh dunia",
-   "cat": "Sales & bisnis",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-06",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/regional-sales-manager-tallahassee-pubsec-cribl",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Regional Sales Manager, Tennessee (Enterprise)",
-   "c": "Cribl",
-   "geo": "Seluruh dunia",
-   "cat": "Sales & bisnis",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-06",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/regional-sales-manager-tennessee-enterprise-cribl",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "Sales Associate",
    "c": "Instacart",
    "geo": "Seluruh dunia",
@@ -1253,18 +1085,6 @@
    "d": "2026-12-06",
    "sal": "",
    "u": "https://remotejobs.org/remote-jobs/sales-associate-instacart-ffb604b63cbc4d3babe2d31564565332",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Sales Associate - San Francisco/Los Angeles",
-   "c": "Instacart",
-   "geo": "Seluruh dunia",
-   "cat": "Sales & bisnis",
-   "type": "Full time",
-   "beg": true,
-   "d": "2026-12-06",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/sales-associate-san-franciscolos-angeles-instacart-da2d2dbfa8c442b89cbcdf993156f82b",
    "src": "RemoteJobs.org"
   },
   {
@@ -1316,18 +1136,6 @@
    "src": "RemoteJobs.org"
   },
   {
-   "t": "Strategic Account Executive (Belgium)",
-   "c": "Ping Identity",
-   "geo": "Seluruh dunia",
-   "cat": "Sales & bisnis",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-06",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/strategic-account-executive-belgium-ping-identity-b8e83d2dc9bd447fbb1ad76a430d01fa",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "Digital Recruitment Associate",
    "c": "Spiralyze",
    "geo": "Asia Pasifik (APAC)",
@@ -1352,18 +1160,6 @@
    "src": "RemoteJobs.org"
   },
   {
-   "t": "IT Support Specialist",
-   "c": "Carrot",
-   "geo": "Seluruh dunia",
-   "cat": "Customer service",
-   "type": "Full time",
-   "beg": true,
-   "d": "2026-12-05",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/it-support-specialist-carrot",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "Junior Talent Specialist",
    "c": "Spiralyze",
    "geo": "Asia Pasifik (APAC)",
@@ -1385,18 +1181,6 @@
    "d": "2026-12-05",
    "sal": "",
    "u": "https://remotejobs.org/remote-jobs/manager-customer-experience-operations-tailscale",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Marketing Operations Manager, AMER Events",
-   "c": "Stripe",
-   "geo": "Seluruh dunia",
-   "cat": "Marketing & konten",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-05",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/marketing-operations-manager-amer-events-stripe",
    "src": "RemoteJobs.org"
   },
   {
@@ -1640,18 +1424,6 @@
    "src": "Karier resmi Supabase"
   },
   {
-   "t": "HR Operations Manager & Austria Trade Law Representative",
-   "c": "Justworks",
-   "geo": "Seluruh dunia",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-03",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/hr-operations-manager-austria-trade-law-representative-justworks",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "Korean to Indonesian Lyrics Evaluator/Annotator",
    "c": "Welocalize",
    "geo": "Seluruh dunia",
@@ -1709,18 +1481,6 @@
    "d": "2026-12-03",
    "sal": "",
    "u": "https://remotejobs.org/remote-jobs/senior-legal-counsel-capital-markets-upstart",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Service Desk Analyst, I",
-   "c": "Netrix Global",
-   "geo": "Asia Pasifik (APAC)",
-   "cat": "Customer service",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-03",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/service-desk-analyst-i-netrix-global",
    "src": "RemoteJobs.org"
   },
   {
@@ -1940,18 +1700,6 @@
    "src": "Remote OK"
   },
   {
-   "t": "Senior Legal VDI Support",
-   "c": "Netrix Global",
-   "geo": "Asia Pasifik (APAC)",
-   "cat": "Customer service",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-02",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/senior-legal-vdi-support-netrix-global",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "Sr. Product Designer - Measurement, Data, & AI",
    "c": "Pinterest",
    "geo": "Seluruh dunia",
@@ -2005,7 +1753,7 @@
    "geo": "Indonesia (remote)",
    "cat": "Operasional",
    "type": "Kontrak/Freelance",
-   "beg": true,
+   "beg": false,
    "d": "2026-12-01",
    "sal": "USD 80–110/hour",
    "u": "https://remotejobs.org/remote-jobs/amo-physicist-research-specialist-ai-trainer-mercor",
@@ -2089,7 +1837,7 @@
    "geo": "Indonesia (remote)",
    "cat": "Lainnya",
    "type": "Kontrak/Freelance",
-   "beg": true,
+   "beg": false,
    "d": "2026-12-01",
    "sal": "USD 50/hour",
    "u": "https://remotejobs.org/remote-jobs/corporate-lawyer-survey-specialist-mercor",
@@ -2177,30 +1925,6 @@
    "d": "2026-12-01",
    "sal": "USD 45–55/hour",
    "u": "https://remotejobs.org/remote-jobs/inventor-professional-expert-mechanical-ai-trainer-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Netsuite Systems Manager | EST Canada | Remote",
-   "c": "Grafana Labs",
-   "geo": "Seluruh dunia",
-   "cat": "Lainnya",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/netsuite-systems-manager-est-canada-remote-grafana-labs-63a969c93140477799945172a4f6127e",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Netsuite Systems Manager | EST United States | Remote",
-   "c": "Grafana Labs",
-   "geo": "Seluruh dunia",
-   "cat": "Lainnya",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/netsuite-systems-manager-est-united-states-remote-grafana-labs-1a6729690cc94e539b640915df491d93",
    "src": "RemoteJobs.org"
   },
   {
@@ -2312,18 +2036,6 @@
    "src": "RemoteJobs.org"
   },
   {
-   "t": "Technical Account Manager",
-   "c": "BeyondTrust",
-   "geo": "Seluruh dunia",
-   "cat": "Sales & bisnis",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/technical-account-manager-beyondtrust",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "TradFi Solutions Expert",
    "c": "Bybit",
    "geo": "Asia Pasifik (APAC)",
@@ -2411,7 +2123,7 @@
    "t": "Bahasa Indonesia Language Specialist JD",
    "c": "Perle",
    "geo": "Indonesia (remote)",
-   "cat": "Lainnya",
+   "cat": "Penerjemah",
    "type": "Full time",
    "beg": true,
    "d": "2026-11-29",
@@ -2516,18 +2228,6 @@
    "src": "RemoteJobs.org"
   },
   {
-   "t": "Business SOX Compliance Manager",
-   "c": "Samsara",
-   "geo": "Seluruh dunia",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-11-27",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/business-sox-compliance-manager-samsara",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "Content Designer II",
    "c": "Affirm",
    "geo": "Seluruh dunia",
@@ -2624,18 +2324,6 @@
    "src": "RemoteJobs.org"
   },
   {
-   "t": "Product & privacy legal counsel",
-   "c": "Alan",
-   "geo": "Seluruh dunia",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-11-24",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/product-privacy-legal-counsel-alan",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "Region Head, Asia",
    "c": "Dropbox",
    "geo": "Asia",
@@ -2705,18 +2393,6 @@
    "d": "2026-11-22",
    "sal": "",
    "u": "https://remotejobs.org/remote-jobs/associate-general-counsel-okx",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Compliance Manager (MLRO), El Salvador",
-   "c": "OKX",
-   "geo": "Seluruh dunia",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-11-22",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/compliance-manager-mlro-el-salvador-okx",
    "src": "RemoteJobs.org"
   },
   {
@@ -2828,18 +2504,6 @@
    "src": "RemoteJobs.org"
   },
   {
-   "t": "Applied Scientist II - Advertiser Optimization",
-   "c": "Instacart",
-   "geo": "Seluruh dunia",
-   "cat": "Lainnya",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-11-20",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/applied-scientist-ii-advertiser-optimization-instacart",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "Compliance Officer/MLRO",
    "c": "Bybit",
    "geo": "Seluruh dunia",
@@ -2945,30 +2609,6 @@
    "d": "2026-11-18",
    "sal": "",
    "u": "https://remotejobs.org/remote-jobs/graphic-design-intern-remote-shirvano",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Growth Marketer",
-   "c": "Alan",
-   "geo": "Seluruh dunia",
-   "cat": "Marketing & konten",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-11-18",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/growth-marketer-alan-e1d5b57e75dd4205acb9d76027c65639",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Senior Brand Manager",
-   "c": "Alan",
-   "geo": "Seluruh dunia",
-   "cat": "Marketing & konten",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-11-18",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/senior-brand-manager-alan",
    "src": "RemoteJobs.org"
   },
   {
@@ -3179,7 +2819,7 @@
    "t": "Product Manager - Administration & Governance",
    "c": "Supabase",
    "geo": "Seluruh dunia",
-   "cat": "Admin & VA",
+   "cat": "Lainnya",
    "type": "Full time",
    "beg": false,
    "d": "2026-10-31",
@@ -3221,18 +2861,6 @@
    "d": "2026-10-29",
    "sal": "",
    "u": "https://remotejobs.org/remote-jobs/hr-enablement-lead-salesloft",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Legal & Compliance Ops",
-   "c": "Alan",
-   "geo": "Seluruh dunia",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-10-29",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/legal-compliance-ops-alan-ac7abf640fa647179a3da270441fcd11",
    "src": "RemoteJobs.org"
   },
   {
