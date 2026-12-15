@@ -296,7 +296,8 @@ $('q').addEventListener('input',draw);
 fetch('data/jobs.json?v='+Date.now()).then(r=>r.json()).then(d=>{
  J=(d.jobs||[]).filter(j=>j.beg).map(j=>({...j,lv:j.lv||lvOf(j.t)})).sort((a,b)=>a.d<b.d?1:-1);
  upd=new Date(d.updated);
- cats=['Semua',...new Set(J.map(j=>j.cat))];
+ const ORD=['Customer service','Admin & VA','Marketing & konten','Desain','Penerjemah','Mengajar','Sales & bisnis','Operasional','Proyek AI (freelance)','Lainnya'];
+ cats=['Semua',...[...new Set(J.map(j=>j.cat))].sort((a,b)=>(ORD.indexOf(a)+99)%99-(ORD.indexOf(b)+99)%99)];
  $('upd').textContent='Diperbarui otomatis tiap Senin · terakhir '+upd.toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'});
  clip();chips();draw();
 }).catch(()=>{$('upd').textContent='Lowongan gagal dimuat. Coba muat ulang halaman.';$('clip').hidden=true});
