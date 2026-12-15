@@ -1,0 +1,533 @@
+{
+ "counts": {
+  "Jobicy": 15,
+  "Remote OK": 4,
+  "RemoteJobs.org": 40,
+  "Himalayas": 521,
+  "Remotive": 0,
+  "Working Nomads": 0,
+  "We Work Remotely": 19,
+  "Karier resmi perusahaan": 18
+ },
+ "companies": {
+  "raw:remotive": [
+   11,
+   [
+    "Worldwide",
+    "USA",
+    "Europe, EMEA, Germany, European timezones",
+    "Americas, LATAM, Canada, USA timezones"
+   ]
+  ],
+  "raw:workingnomads": [
+   39,
+   [
+    "Europe, Latin America & the Caribbean, Asia-Pacific, the Middle East, the U.S., Canada, Morocco, and South Africa",
+    "Spain",
+    "USA",
+    "Time zone: CET (+/- 3 hours)",
+    "CET (+/- 3 hours)",
+    "Japan - Remote",
+    "Canada",
+    "North America",
+    "Italy",
+    "Europe, LATAM, APAC, the U.S., Canada",
+    "Germany",
+    "EU, India, Singapore, US, Canada, Mexico, Australia, Norway, Switzerland, Iceland, Monaco, UK",
+    "Global",
+    "Europe, Latin America, Canada",
+    "Philippines",
+    "USA only",
+    "USA, Canada, Ireland and UK ONLY"
+   ]
+  ],
+  "greenhouse:canonical": [
+   320,
+   0
+  ],
+  "greenhouse:binance": [
+   239,
+   0
+  ],
+  "greenhouse:okx": [
+   402,
+   1
+  ],
+  "greenhouse:bybit": [
+   168,
+   3
+  ],
+  "greenhouse:consensys": [
+   9,
+   1
+  ],
+  "greenhouse:wikimedia": [
+   16,
+   0
+  ],
+  "greenhouse:elastic": [
+   298,
+   0
+  ],
+  "greenhouse:gitlab": [
+   231,
+   0
+  ],
+  "greenhouse:layerzerolabs": [
+   0,
+   0
+  ],
+  "greenhouse:datadog": [
+   398,
+   0
+  ],
+  "greenhouse:roblox": [
+   249,
+   0
+  ],
+  "greenhouse:duolingo": [
+   61,
+   0
+  ],
+  "greenhouse:scaleai": [
+   165,
+   0
+  ],
+  "greenhouse:smartling": [
+   11,
+   0
+  ],
+  "greenhouse:lokalise": [
+   2,
+   0
+  ],
+  "greenhouse:speechmatics": [
+   8,
+   0
+  ],
+  "greenhouse:3playmedia": [
+   2,
+   0
+  ],
+  "greenhouse:coursera": [
+   39,
+   0
+  ],
+  "greenhouse:khanacademy": [
+   5,
+   0
+  ],
+  "greenhouse:airbnb": [
+   176,
+   0
+  ],
+  "greenhouse:figma": [
+   154,
+   0
+  ],
+  "greenhouse:intercom": [
+   151,
+   0
+  ],
+  "greenhouse:twitch": [
+   50,
+   0
+  ],
+  "greenhouse:discord": [
+   27,
+   0
+  ],
+  "greenhouse:reddit": [
+   179,
+   0
+  ],
+  "greenhouse:scopely": [
+   155,
+   0
+  ],
+  "greenhouse:krafton": [
+   67,
+   0
+  ],
+  "greenhouse:payoneer": [
+   93,
+   0
+  ],
+  "greenhouse:wise": [
+   18,
+   0
+  ],
+  "greenhouse:remote": [
+   2,
+   0
+  ],
+  "greenhouse:xendit": [
+   18,
+   0
+  ],
+  "greenhouse:agoda": [
+   310,
+   0
+  ],
+  "greenhouse:mixpanel": [
+   42,
+   0
+  ],
+  "greenhouse:careem": [
+   7,
+   0
+  ],
+  "greenhouse:tamara": [
+   39,
+   0
+  ],
+  "greenhouse:bitpanda": [
+   26,
+   0
+  ],
+  "greenhouse:doitintl": [
+   41,
+   0
+  ],
+  "greenhouse:enveritas": [
+   4,
+   1
+  ],
+  "greenhouse:mozilla": [
+   130,
+   0
+  ],
+  "greenhouse:grafanalabs": [
+   119,
+   0
+  ],
+  "greenhouse:vercel": [
+   76,
+   0
+  ],
+  "greenhouse:coinbase": [
+   229,
+   0
+  ],
+  "greenhouse:prolific": [
+   37,
+   0
+  ],
+  "greenhouse:appen": [
+   19,
+   0
+  ],
+  "greenhouse:invisibletech": [
+   18,
+   0
+  ],
+  "greenhouse:turing": [
+   30,
+   0
+  ],
+  "lever:binance": [
+   4,
+   0
+  ],
+  "lever:gate": [
+   24,
+   0
+  ],
+  "lever:crypto": [
+   99,
+   0
+  ],
+  "lever:coinmarketcap": [
+   8,
+   0
+  ],
+  "lever:coingecko": [
+   8,
+   0
+  ],
+  "lever:animocabrands": [
+   15,
+   0
+  ],
+  "lever:toptal": [
+   22,
+   0
+  ],
+  "lever:ninjavan": [
+   120,
+   0
+  ],
+  "lever:lalamove": [
+   130,
+   0
+  ],
+  "ashby:supabase": [
+   82,
+   8
+  ],
+  "ashby:zapier": [
+   5,
+   0
+  ],
+  "ashby:clipboard": [
+   32,
+   2
+  ],
+  "ashby:skymavis": [
+   5,
+   0
+  ],
+  "ashby:ashby": [
+   64,
+   0
+  ],
+  "ashby:tilla": [
+   0,
+   0
+  ],
+  "ashby:oyster": [
+   16,
+   1
+  ],
+  "ashby:linear": [
+   31,
+   0
+  ],
+  "ashby:replit": [
+   34,
+   0
+  ],
+  "ashby:notion": [
+   171,
+   0
+  ],
+  "ashby:perplexity": [
+   147,
+   0
+  ],
+  "ashby:posthog": [
+   11,
+   0
+  ],
+  "ashby:miro": [
+   11,
+   0
+  ],
+  "ashby:synthesia": [
+   17,
+   0
+  ],
+  "ashby:webflow": [
+   22,
+   0
+  ],
+  "ashby:elevenlabs": [
+   89,
+   0
+  ],
+  "ashby:clickup": [
+   50,
+   0
+  ],
+  "ashby:ramp": [
+   185,
+   0
+  ],
+  "ashby:paddle": [
+   11,
+   0
+  ],
+  "ashby:alchemy": [
+   14,
+   0
+  ],
+  "ashby:airwallex": [
+   530,
+   0
+  ],
+  "ashby:plaid": [
+   134,
+   0
+  ],
+  "ashby:uniswap": [
+   7,
+   0
+  ],
+  "ashby:ledger": [
+   15,
+   0
+  ],
+  "ashby:phantom": [
+   18,
+   0
+  ],
+  "ashby:circle": [
+   4,
+   1
+  ],
+  "ashby:paxos": [
+   24,
+   0
+  ],
+  "ashby:dapper": [
+   16,
+   0
+  ],
+  "ashby:ava-labs": [
+   10,
+   0
+  ],
+  "ashby:gitbook": [
+   0,
+   0
+  ],
+  "ashby:buffer": [
+   2,
+   0
+  ],
+  "ashby:braintrust": [
+   40,
+   0
+  ],
+  "ashby:mercor": [
+   100,
+   0
+  ],
+  "ashby:cambly": [
+   8,
+   0
+  ],
+  "ashby:preply": [
+   122,
+   0
+  ],
+  "ashby:babbel": [
+   8,
+   0
+  ],
+  "ashby:substack": [
+   19,
+   0
+  ],
+  "ashby:gorgias": [
+   12,
+   0
+  ],
+  "ashby:thinkific": [
+   4,
+   0
+  ],
+  "ashby:kit": [
+   8,
+   0
+  ],
+  "ashby:crisp": [
+   17,
+   0
+  ],
+  "ashby:apollo": [
+   28,
+   0
+  ],
+  "ashby:helpscout": [
+   8,
+   0
+  ],
+  "ashby:gamma": [
+   18,
+   0
+  ],
+  "ashby:lemlist": [
+   22,
+   0
+  ],
+  "ashby:writer": [
+   49,
+   0
+  ],
+  "ashby:hostinger": [
+   30,
+   0
+  ],
+  "ashby:railway": [
+   7,
+   0
+  ],
+  "ashby:render": [
+   40,
+   0
+  ],
+  "ashby:sanity": [
+   34,
+   0
+  ],
+  "ashby:ghost": [
+   4,
+   0
+  ],
+  "ashby:gelato": [
+   3,
+   0
+  ],
+  "ashby:flip": [
+   10,
+   0
+  ],
+  "ashby:ziina": [
+   10,
+   0
+  ],
+  "ashby:rain": [
+   46,
+   0
+  ],
+  "ashby:leantech": [
+   6,
+   0
+  ],
+  "ashby:thndr": [
+   19,
+   0
+  ],
+  "ashby:kraken.com": [
+   45,
+   0
+  ],
+  "ashby:handshake": [
+   65,
+   0
+  ],
+  "smartrecruiters:Canva": [
+   42,
+   0
+  ],
+  "smartrecruiters:TransPerfect": [
+   18,
+   0
+  ],
+  "smartrecruiters:Appen": [
+   10,
+   0
+  ],
+  "smartrecruiters:Wise": [
+   100,
+   0
+  ]
+ },
+ "perSrc": {
+  "Himalayas": 493,
+  "Karier resmi Supabase": 8,
+  "Jobicy": 15,
+  "Remote OK": 4,
+  "We Work Remotely": 17,
+  "Karier resmi Circle": 1,
+  "Karier resmi Bybit": 3,
+  "RemoteJobs.org": 40,
+  "Karier resmi OKX": 1,
+  "Karier resmi Enveritas": 1,
+  "Karier resmi Clipboard": 2,
+  "Karier resmi Consensys": 1,
+  "Karier resmi Oyster": 1
+ },
+ "beg": 188
+}
