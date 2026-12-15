@@ -186,6 +186,108 @@ async function remotejobsorg() {
   return out;
 }
 
+// Himalayas: cari per negara (Indonesia), tanpa lowongan "seluruh dunia". Wajib kredit ke Himalayas (tampil "via Himalayas").
+async function himalayas() {
+  const out = [], seen = new Set();
+  const per = { annual: 'tahun', yearly: 'tahun', monthly: 'bulan', weekly: 'minggu', hourly: 'jam' };
+  for (let page = 1; page <= 40; page++) {
+    const j = await getJSON(`https://himalayas.app/jobs/api/search?country=Indonesia&exclude_worldwide=true&sort=recent&page=${page}`, 3);
+    const jobs = j?.jobs || [];
+    if (!jobs.length) break;
+    let old = 0;
+    for (const x of jobs) {
+      if (seen.has(x.guid)) continue; seen.add(x.guid);
+      const geo = (x.locationRestrictions || []).join(' | ');
+      const o = make({
+        title: x.title, company: x.companyName, geoText: geo, type: x.employmentType, level: (x.seniority || []).join(' '),
+        date: x.pubDate, salary: money(x.minSalary, x.maxSalary, x.currency, per[x.salaryPeriod] || 'tahun'), url: x.applicationLink || x.guid, src: 'Himalayas',
+      });
+      if (isoDate(x.pubDate) && (Date.now() - new Date(isoDate(x.pubDate))) / 864e5 > MAX_AGE_DAYS) old++;
+      out.push(o);
+    }
+    if (old === jobs.length) break; // sudah lewat 60 hari
+    await sleep(1500);
+  }
+  return out;
+}
+
+// Remotive: satu permintaan saja (batas mereka maks 4x sehari). Wajib menautkan ke halaman Remotive dan menyebut sumbernya.
+async function remotive() {
+  const j = await getJSON('https://remotive.com/api/remote-jobs');
+  return (j?.jobs || []).map(x => make({
+    title: x.title, company: x.company_name, geoText: x.candidate_required_location, type: x.job_type,
+    date: x.publication_date, salary: x.salary || '', url: x.url, src: 'Remotive',
+  }));
+}
+
+// Working Nomads: daftar lowongan terbaru dalam satu JSON.
+async function workingnomads() {
+  const j = await getJSON('https://www.workingnomads.com/api/exposed_jobs/');
+  return (Array.isArray(j) ? j : []).map(x => make({
+    title: x.title, company: x.company_name, geoText: x.location, type: x.tags,
+    date: x.pub_date, url: x.url, src: 'Working Nomads',
+  }));
+}
+
+// We Work Remotely: RSS per kategori. Kolom <region> berisi "Asia Only", "Anywhere in the World", dst.
+async function getText(url) {
+  try {
+    const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
+    return r.ok ? await r.text() : '';
+  } catch (e) { console.warn('  gagal', url, e.message); return ''; }
+}
+const xmlTag = (s, tag) => {
+  const m = s.match(new RegExp(`<${tag}>(?:<!\\[CDATA\\[)?([\\s\\S]*?)(?:\\]\\]>)?</${tag}>`));
+  return m ? m[1].replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').trim() : '';
+};
+async function wwr() {
+  const out = [], seen = new Set();
+  const cats = ['remote-customer-support-jobs', 'remote-sales-and-marketing-jobs', 'remote-design-jobs', 'remote-copywriting-jobs', 'remote-management-and-finance-jobs', 'all-other-remote-jobs'];
+  for (const c of cats) {
+    const xml = await getText(`https://weworkremotely.com/categories/${c}.rss`);
+    for (const it of xml.split('<item>').slice(1)) {
+      const link = xmlTag(it, 'link'); if (!link || seen.has(link)) continue; seen.add(link);
+      const full = xmlTag(it, 'title'); const i = full.indexOf(':');
+      out.push(make({
+        title: i > 0 ? full.slice(i + 1) : full, company: i > 0 ? full.slice(0, i) : '', geoText: xmlTag(it, 'region'),
+        type: xmlTag(it, 'type'), date: xmlTag(it, 'pubDate'), url: link, src: 'We Work Remotely',
+      }));
+    }
+    await sleep(1000);
+  }
+  return out;
+}
+
+// Sistem rekrutmen lain yang dipakai banyak perusahaan remote: Workable, SmartRecruiters, Recruitee.
+async function workable(slug, name) {
+  const j = await getJSON(`https://apply.workable.com/api/v1/widget/accounts/${slug}`);
+  return (j?.jobs || []).map(x => {
+    const locs = (x.locations || []).map(l => [l.city, l.region, l.country].filter(Boolean).join(', '));
+    const loc = [x.country, ...locs].filter(Boolean).join(' | ');
+    if (!x.telecommuting && !/remote|anywhere|worldwide/i.test(loc + ' ' + x.title)) return null;
+    return make({ title: x.title, company: name || j.name, geoText: loc, type: x.employment_type, date: x.published_on || x.created_at, url: x.url || x.shortlink, src: 'Karier resmi ' + (name || j.name), worldOk: true });
+  });
+}
+
+async function smartrecruiters(id, name) {
+  const j = await getJSON(`https://api.smartrecruiters.com/v1/companies/${id}/postings?limit=100`);
+  return (j?.content || []).map(x => {
+    const l = x.location || {};
+    if (!(l.remote || l.fullyRemote || /remote/i.test(x.name))) return null;
+    const loc = [l.city, l.region, l.country === 'id' ? 'Indonesia' : l.country, l.fullLocation].filter(Boolean).join(' | ');
+    return make({ title: x.name, company: name, geoText: loc, type: x.typeOfEmployment?.label, level: x.experienceLevel?.label, date: x.releasedDate, url: `https://jobs.smartrecruiters.com/${id}/${x.id}`, src: 'Karier resmi ' + name, worldOk: true });
+  });
+}
+
+async function recruitee(slug, name) {
+  const j = await getJSON(`https://${slug}.recruitee.com/api/offers/`);
+  return (j?.offers || []).map(x => {
+    if (!(x.remote || /remote/i.test(x.location + ' ' + x.title))) return null;
+    const loc = [x.location, x.country, x.country_code === 'ID' ? 'Indonesia' : ''].filter(Boolean).join(' | ');
+    return make({ title: x.title, company: name, geoText: loc, type: x.employment_type_code, level: x.experience_code, date: x.published_at || x.created_at, url: x.careers_url, src: 'Karier resmi ' + name, worldOk: true });
+  });
+}
+
 async function greenhouse(slug, name) {
   const j = await getJSON(`https://boards-api.greenhouse.io/v1/boards/${slug}/jobs`);
   return (j?.jobs || []).map(x => {
@@ -215,11 +317,16 @@ async function ashby(slug, name) {
   });
 }
 
+const DEBUG = {};
 async function companies() {
   const cfg = JSON.parse(await readFile(new URL('./companies.json', import.meta.url), 'utf8'));
   const out = [];
-  for (const [ats, fn] of [['greenhouse', greenhouse], ['lever', lever], ['ashby', ashby]]) {
-    for (const [slug, name] of cfg[ats] || []) { out.push(...await fn(slug, name)); await sleep(300); }
+  for (const [ats, fn] of [['greenhouse', greenhouse], ['lever', lever], ['ashby', ashby], ['workable', workable], ['smartrecruiters', smartrecruiters], ['recruitee', recruitee]]) {
+    for (const [slug, name] of cfg[ats] || []) {
+      const r = await fn(slug, name);
+      if (process.env.SUMBER_DEBUG) DEBUG[ats + ':' + slug] = [r.length, r.filter(Boolean).length];
+      out.push(...r); await sleep(300);
+    }
   }
   return out;
 }
@@ -238,7 +345,7 @@ export function finalize(all) {
 
 async function main() {
   const file = new URL('../data/jobs.json', import.meta.url);
-  const sources = { Jobicy: jobicy, 'Remote OK': remoteok, 'RemoteJobs.org': remotejobsorg, 'Karier resmi perusahaan': companies };
+  const sources = { Jobicy: jobicy, 'Remote OK': remoteok, 'RemoteJobs.org': remotejobsorg, Himalayas: himalayas, Remotive: remotive, 'Working Nomads': workingnomads, 'We Work Remotely': wwr, 'Karier resmi perusahaan': companies };
   const all = [], counts = {};
   for (const [name, fn] of Object.entries(sources)) {
     console.log('Mengambil', name);
@@ -250,6 +357,7 @@ async function main() {
   console.log('Total setelah buang duplikat:', jobs.length, '| ramah pemula:', jobs.filter(j => j.beg).length);
   if (jobs.length < 15) { console.error('Hasil terlalu sedikit, data lama tidak ditimpa.'); process.exit(1); }
   await writeFile(file, JSON.stringify({ updated: new Date().toISOString(), counts, jobs }, null, 1) + '\n');
+  if (process.env.SUMBER_DEBUG) await writeFile(new URL('../data/debug.json', import.meta.url), JSON.stringify({ counts, companies: DEBUG, perSrc: jobs.reduce((m, j) => (m[j.src] = (m[j.src] || 0) + 1, m), {}), beg: jobs.filter(j => j.beg).length }, null, 1));
   await render();
 }
 
