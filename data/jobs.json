@@ -1,9 +1,9 @@
 {
- "updated": "2026-12-15T06:37:27.423Z",
+ "updated": "2026-12-15T10:55:52.627Z",
  "counts": {
   "Jobicy": 15,
-  "Remote OK": 2,
-  "RemoteJobs.org": 44,
+  "Remote OK": 4,
+  "RemoteJobs.org": 46,
   "Karier resmi perusahaan": 16
  },
  "jobs": [
@@ -42,6 +42,30 @@
    "sal": "",
    "u": "https://jobicy.com/jobs/153018-binance-accelerator-program-brand-partnerships",
    "src": "Jobicy"
+  },
+  {
+   "t": "Customer Success Account Manager",
+   "c": "Adobe",
+   "geo": "Asia",
+   "cat": "Customer service",
+   "type": "",
+   "beg": false,
+   "d": "2026-12-14",
+   "sal": "",
+   "u": "https://remoteOK.com/remote-jobs/remote-customer-success-account-manager-adobe-1138918",
+   "src": "Remote OK"
+  },
+  {
+   "t": "Employee Wellness Specialist",
+   "c": "Syneos Health",
+   "geo": "Asia",
+   "cat": "Lainnya",
+   "type": "",
+   "beg": true,
+   "d": "2026-12-14",
+   "sal": "",
+   "u": "https://remoteOK.com/remote-jobs/remote-employee-wellness-specialist-syneos-health-1138921",
+   "src": "Remote OK"
   },
   {
    "t": "Senior Events Manager",
@@ -210,6 +234,30 @@
    "sal": "",
    "u": "https://jobicy.com/jobs/160710-customer-experience-specialist-8",
    "src": "Jobicy"
+  },
+  {
+   "t": "Bellatrix: English > Indonesian Lyric Translation Reviewer",
+   "c": "Welocalize",
+   "geo": "Indonesia (remote)",
+   "cat": "Penerjemah",
+   "type": "",
+   "beg": true,
+   "d": "2026-12-09",
+   "sal": "",
+   "u": "https://remotejobs.org/remote-jobs/bellatrix-english-indonesian-lyric-translation-reviewer-welocalize",
+   "src": "RemoteJobs.org"
+  },
+  {
+   "t": "Bellatrix: Korean > Indonesian Lyric Translation Reviewer",
+   "c": "Welocalize",
+   "geo": "Indonesia (remote)",
+   "cat": "Penerjemah",
+   "type": "",
+   "beg": true,
+   "d": "2026-12-09",
+   "sal": "",
+   "u": "https://remotejobs.org/remote-jobs/bellatrix-korean-indonesian-lyric-translation-reviewer-welocalize",
+   "src": "RemoteJobs.org"
   },
   {
    "t": "Client Account Manager – Marketing Agency",
