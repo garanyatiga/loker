@@ -162,10 +162,6 @@
       "Grafana Labs"
     ],
     [
-      "hotjar",
-      "Hotjar"
-    ],
-    [
       "vercel",
       "Vercel"
     ],
@@ -174,20 +170,8 @@
       "Coinbase"
     ],
     [
-      "chainalysis",
-      "Chainalysis"
-    ],
-    [
-      "grammarly",
-      "Grammarly"
-    ],
-    [
       "prolific",
       "Prolific"
-    ],
-    [
-      "welocalize",
-      "Welocalize"
     ],
     [
       "appen",
@@ -200,38 +184,6 @@
     [
       "turing",
       "Turing"
-    ],
-    [
-      "deel",
-      "Deel"
-    ],
-    [
-      "doist",
-      "Doist"
-    ],
-    [
-      "hubstaff",
-      "Hubstaff"
-    ],
-    [
-      "automattic",
-      "Automattic"
-    ],
-    [
-      "kucoin",
-      "KuCoin"
-    ],
-    [
-      "tether",
-      "Tether"
-    ],
-    [
-      "crossover",
-      "Crossover"
-    ],
-    [
-      "canva",
-      "Canva"
     ]
   ],
   "lever": [
@@ -270,58 +222,6 @@
     [
       "lalamove",
       "Lalamove"
-    ],
-    [
-      "canva",
-      "Canva"
-    ],
-    [
-      "welocalize",
-      "Welocalize"
-    ],
-    [
-      "turing",
-      "Turing"
-    ],
-    [
-      "kucoin",
-      "KuCoin"
-    ],
-    [
-      "pintu",
-      "Pintu"
-    ],
-    [
-      "pluang",
-      "Pluang"
-    ],
-    [
-      "ajaib",
-      "Ajaib"
-    ],
-    [
-      "hubstaff",
-      "Hubstaff"
-    ],
-    [
-      "invisible",
-      "Invisible Technologies"
-    ],
-    [
-      "outlier",
-      "Outlier"
-    ],
-    [
-      "shopback",
-      "ShopBack"
-    ],
-    [
-      "crossover",
-      "Crossover"
-    ],
-    [
-      "appen",
-      "Appen"
     ]
   ],
   "ashby": [
@@ -554,138 +454,12 @@
       "Thndr"
     ],
     [
-      "deel",
-      "Deel"
-    ],
-    [
       "kraken.com",
       "Kraken"
     ],
     [
-      "invisible",
-      "Invisible Technologies"
-    ],
-    [
-      "micro1",
-      "micro1"
-    ],
-    [
       "handshake",
       "Handshake"
-    ],
-    [
-      "labelbox",
-      "Labelbox"
-    ],
-    [
-      "alignerr",
-      "Alignerr"
-    ],
-    [
-      "prolific",
-      "Prolific"
-    ],
-    [
-      "doist",
-      "Doist"
-    ],
-    [
-      "hubstaff",
-      "Hubstaff"
-    ],
-    [
-      "automattic",
-      "Automattic"
-    ],
-    [
-      "outlier",
-      "Outlier"
-    ],
-    [
-      "turing",
-      "Turing"
-    ]
-  ],
-  "workable": [
-    [
-      "toggl",
-      "Toggl"
-    ],
-    [
-      "hubstaff",
-      "Hubstaff"
-    ],
-    [
-      "welocalize",
-      "Welocalize"
-    ],
-    [
-      "verbit",
-      "Verbit"
-    ],
-    [
-      "unbabel",
-      "Unbabel"
-    ],
-    [
-      "gengo",
-      "Gengo"
-    ],
-    [
-      "lionbridge",
-      "Lionbridge"
-    ],
-    [
-      "oneforma",
-      "OneForma"
-    ],
-    [
-      "appen",
-      "Appen"
-    ],
-    [
-      "supportninja",
-      "SupportNinja"
-    ],
-    [
-      "helpware",
-      "Helpware"
-    ],
-    [
-      "boldly",
-      "Boldly"
-    ],
-    [
-      "wing-assistant",
-      "Wing Assistant"
-    ],
-    [
-      "athena",
-      "Athena"
-    ],
-    [
-      "prialto",
-      "Prialto"
-    ],
-    [
-      "time-etc",
-      "Time etc"
-    ],
-    [
-      "remotasks",
-      "Remotasks"
-    ],
-    [
-      "pangea",
-      "Pangea"
-    ],
-    [
-      "doist",
-      "Doist"
-    ],
-    [
-      "crossover",
-      "Crossover"
     ]
   ],
   "smartrecruiters": [
@@ -694,66 +468,16 @@
       "Canva"
     ],
     [
-      "TELUSDigital",
-      "TELUS Digital"
-    ],
-    [
-      "TELUSInternational",
-      "TELUS International"
-    ],
-    [
-      "Welocalize",
-      "Welocalize"
-    ],
-    [
-      "Teleperformance",
-      "Teleperformance"
-    ],
-    [
       "TransPerfect",
       "TransPerfect"
-    ],
-    [
-      "Lionbridge",
-      "Lionbridge"
-    ],
-    [
-      "RWS",
-      "RWS"
     ],
     [
       "Appen",
       "Appen"
     ],
     [
-      "Concentrix",
-      "Concentrix"
-    ],
-    [
       "Wise",
       "Wise"
-    ]
-  ],
-  "recruitee": [
-    [
-      "toggl",
-      "Toggl"
-    ],
-    [
-      "gelato",
-      "Gelato"
-    ],
-    [
-      "printful",
-      "Printful"
-    ],
-    [
-      "hotjar",
-      "Hotjar"
-    ],
-    [
-      "verbit",
-      "Verbit"
     ]
   ]
 }

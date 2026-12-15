@@ -5,6 +5,7 @@ import { fileURLToPath } from 'node:url';
 
 const UA = 'loker-remote-aman (+https://github.com/garanyatiga/loker)';
 const MAX_AGE_DAYS = 60;
+const DEBUG = {};
 const sleep = ms => new Promise(r => setTimeout(r, ms));
 
 // ---------- aturan penyaringan ----------
@@ -214,6 +215,7 @@ async function himalayas() {
 // Remotive: satu permintaan saja (batas mereka maks 4x sehari). Wajib menautkan ke halaman Remotive dan menyebut sumbernya.
 async function remotive() {
   const j = await getJSON('https://remotive.com/api/remote-jobs');
+  DEBUG['raw:remotive'] = [j?.jobs?.length ?? -1, [...new Set((j?.jobs || []).map(x => x.candidate_required_location))].slice(0, 40)];
   return (j?.jobs || []).map(x => make({
     title: x.title, company: x.company_name, geoText: x.candidate_required_location, type: x.job_type,
     date: x.publication_date, salary: x.salary || '', url: x.url, src: 'Remotive',
@@ -223,6 +225,7 @@ async function remotive() {
 // Working Nomads: daftar lowongan terbaru dalam satu JSON.
 async function workingnomads() {
   const j = await getJSON('https://www.workingnomads.com/api/exposed_jobs/');
+  DEBUG['raw:workingnomads'] = [Array.isArray(j) ? j.length : -1, [...new Set((Array.isArray(j) ? j : []).map(x => x.location))].slice(0, 40)];
   return (Array.isArray(j) ? j : []).map(x => make({
     title: x.title, company: x.company_name, geoText: x.location, type: x.tags,
     date: x.pub_date, url: x.url, src: 'Working Nomads',
@@ -317,7 +320,6 @@ async function ashby(slug, name) {
   });
 }
 
-const DEBUG = {};
 async function companies() {
   const cfg = JSON.parse(await readFile(new URL('./companies.json', import.meta.url), 'utf8'));
   const out = [];
