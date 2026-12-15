@@ -6,7 +6,7 @@ on:
     - cron: '23 23 * * 0'
   workflow_dispatch:
   push:
-    branches: [main]
+    branches: [main, uji-sumber]
     paths: ['scripts/**', '.github/workflows/**']
 
 permissions:
@@ -27,11 +27,13 @@ jobs:
           node-version: '20'
       - name: Ambil lowongan terbaru
         run: node scripts/update.mjs
+        env:
+          SUMBER_DEBUG: '1'
       - name: Simpan kalau ada perubahan
         run: |
           git config user.name "loker-bot"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/jobs.json index.html sitemap.xml
+          git add data/jobs.json index.html sitemap.xml data/debug.json
           if git diff --cached --quiet; then
             echo "Tidak ada perubahan."
           else
