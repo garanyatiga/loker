@@ -1,23 +1,71 @@
 {
- "updated": "2026-12-14T02:10:44.381Z",
+ "updated": "2026-12-15T06:28:47.228Z",
  "counts": {
   "Jobicy": 15,
   "Remote OK": 2,
-  "RemoteJobs.org": 37,
-  "Karier resmi perusahaan": 14
+  "RemoteJobs.org": 8,
+  "Karier resmi perusahaan": 16
  },
  "jobs": [
   {
-   "t": "Adult with Own Lab Test Results - Freelance AI Data Contributor",
-   "c": "Mindrift",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
+   "t": "Sales Assist Representative",
+   "c": "Zapier",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Sales & bisnis",
+   "type": "Full time",
    "beg": true,
-   "d": "2026-12-13",
+   "d": "2026-12-15",
    "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-mindrift",
-   "src": "RemoteJobs.org"
+   "u": "https://jobicy.com/jobs/153087-sales-assist-representative",
+   "src": "Jobicy"
+  },
+  {
+   "t": "Binance Accelerator Program - Brand KOL",
+   "c": "Binance",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Marketing & konten",
+   "type": "Magang",
+   "beg": false,
+   "d": "2026-12-14",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/153016-binance-accelerator-program-brand-kol",
+   "src": "Jobicy"
+  },
+  {
+   "t": "Binance Accelerator Program - Brand Partnerships",
+   "c": "Binance",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Marketing & konten",
+   "type": "Magang",
+   "beg": false,
+   "d": "2026-12-14",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/153018-binance-accelerator-program-brand-partnerships",
+   "src": "Jobicy"
+  },
+  {
+   "t": "Senior Events Manager",
+   "c": "Circle",
+   "geo": "Seluruh dunia",
+   "cat": "Lainnya",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-12-14",
+   "sal": "",
+   "u": "https://jobs.ashbyhq.com/circle/e6884bd5-e1a3-4772-bd86-f6b878c18bbc",
+   "src": "Karier resmi Circle"
+  },
+  {
+   "t": "Wallet and Custody Expert",
+   "c": "Bybit",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Lainnya",
+   "type": "",
+   "beg": false,
+   "d": "2026-12-14",
+   "sal": "",
+   "u": "https://job-boards.eu.greenhouse.io/bybit/jobs/5077650101",
+   "src": "Karier resmi Bybit"
   },
   {
    "t": "Affiliate Manager",
@@ -54,18 +102,6 @@
    "sal": "",
    "u": "https://jobicy.com/jobs/150371-graduate-hr-generalist-apac",
    "src": "Jobicy"
-  },
-  {
-   "t": "Health Lab Report Documents - Freelance AI Data Contributor",
-   "c": "Mindrift",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": true,
-   "d": "2026-12-13",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/health-lab-report-documents-freelance-ai-data-contributor-mindrift",
-   "src": "RemoteJobs.org"
   },
   {
    "t": "Junior Project Manager",
@@ -152,30 +188,6 @@
    "src": "Jobicy"
   },
   {
-   "t": "Associate Program Manager, Technical Outreach",
-   "c": "Motive",
-   "geo": "Asia Pasifik (APAC)",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-12",
-   "sal": "",
-   "u": "https://jobicy.com/jobs/161326-associate-program-manager-technical-outreach",
-   "src": "Jobicy"
-  },
-  {
-   "t": "Compliance Analyst / Senior Compliance Analyst (Special Investigations)",
-   "c": "OKX",
-   "geo": "Asia Pasifik (APAC)",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-12",
-   "sal": "",
-   "u": "https://jobicy.com/jobs/155031-compliance-analyst-senior-compliance-analyst-special-investigations",
-   "src": "Jobicy"
-  },
-  {
    "t": "Alliances & Channels Leader",
    "c": "Canonical",
    "geo": "Asia Pasifik (APAC)",
@@ -198,30 +210,6 @@
    "sal": "",
    "u": "https://jobicy.com/jobs/160710-customer-experience-specialist-8",
    "src": "Jobicy"
-  },
-  {
-   "t": "Bellatrix: English > Indonesian Lyric Translation Reviewer",
-   "c": "Welocalize",
-   "geo": "Indonesia (remote)",
-   "cat": "Penerjemah",
-   "type": "",
-   "beg": false,
-   "d": "2026-12-09",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/bellatrix-english-indonesian-lyric-translation-reviewer-welocalize",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Bellatrix: Korean > Indonesian Lyric Translation Reviewer",
-   "c": "Welocalize",
-   "geo": "Indonesia (remote)",
-   "cat": "Penerjemah",
-   "type": "",
-   "beg": false,
-   "d": "2026-12-09",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/bellatrix-korean-indonesian-lyric-translation-reviewer-welocalize",
-   "src": "RemoteJobs.org"
   },
   {
    "t": "Client Account Manager – Marketing Agency",
@@ -308,6 +296,18 @@
    "src": "RemoteJobs.org"
   },
   {
+   "t": "Image Caption Reviewer - Expert",
+   "c": "mercor",
+   "geo": "Indonesia (remote)",
+   "cat": "Lainnya",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-05",
+   "sal": "USD 30/hour",
+   "u": "https://remotejobs.org/remote-jobs/image-caption-reviewer-expert-mercor",
+   "src": "RemoteJobs.org"
+  },
+  {
    "t": "Product Discovery Manager",
    "c": "WRS Health",
    "geo": "Indonesia (remote)",
@@ -356,30 +356,6 @@
    "src": "Karier resmi Supabase"
   },
   {
-   "t": "Clinical Evaluator - Domain Expert - AI Trainer",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-02",
-   "sal": "USD 80–120/hour",
-   "u": "https://remotejobs.org/remote-jobs/clinical-evaluator-domain-expert-ai-trainer-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Convection Stability Physicist - PhD - AI Trainer",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-02",
-   "sal": "USD 80–110/hour",
-   "u": "https://remotejobs.org/remote-jobs/convection-stability-physicist-phd-ai-trainer-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "Engagement Manager - APJ",
    "c": "ClickHouse",
    "geo": "Asia",
@@ -392,210 +368,6 @@
    "src": "Remote OK"
   },
   {
-   "t": "Finance Expert - Hedge Fund Specialist",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Operasional",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-02",
-   "sal": "USD 80/hour",
-   "u": "https://remotejobs.org/remote-jobs/finance-expert-hedge-fund-specialist-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Graphic Designer - Fully Remote | Upto $40/hr",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Desain",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-02",
-   "sal": "USD 30–40/hour",
-   "u": "https://remotejobs.org/remote-jobs/graphic-designer-fully-remote-upto-40hr-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "IMO Math Problem Writer",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": true,
-   "d": "2026-12-02",
-   "sal": "USD 54–93/hour",
-   "u": "https://remotejobs.org/remote-jobs/imo-math-problem-writer-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Access to Justice Expert - AI Trainer",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 170/hour",
-   "u": "https://remotejobs.org/remote-jobs/access-to-justice-expert-ai-trainer-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "AI Coding Session Contributor - AI Trainer",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": true,
-   "d": "2026-12-01",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/ai-coding-session-contributor-ai-trainer-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "AI Safety Expert - Bilingual",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Lainnya",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 16–22/hour",
-   "u": "https://remotejobs.org/remote-jobs/ai-safety-expert-bilingual-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "AMO Physicist - Research Specialist - AI Trainer",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 80–110/hour",
-   "u": "https://remotejobs.org/remote-jobs/amo-physicist-research-specialist-ai-trainer-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Bilingual Evaluator - Internet Culture Expert",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 25/hour",
-   "u": "https://remotejobs.org/remote-jobs/bilingual-evaluator-internet-culture-expert-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Chemistry PhD - AI Trainer",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 19–23/hour",
-   "u": "https://remotejobs.org/remote-jobs/chemistry-phd-ai-trainer-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Corporate Lawyer - Survey Specialist",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Lainnya",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 50/hour",
-   "u": "https://remotejobs.org/remote-jobs/corporate-lawyer-survey-specialist-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "ESG Strategy Expert - Legal Focus",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 80–160/hour",
-   "u": "https://remotejobs.org/remote-jobs/esg-strategy-expert-legal-focus-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Finance Expert - Document Specialist",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Admin & VA",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 80–160/hour",
-   "u": "https://remotejobs.org/remote-jobs/finance-expert-document-specialist-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Healthcare Evaluator - Clinical Expert - AI Trainer",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 80–120/hour",
-   "u": "https://remotejobs.org/remote-jobs/healthcare-evaluator-clinical-expert-ai-trainer-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "High Energy Physics PhD Expert - AI Trainer",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 80–110/hour",
-   "u": "https://remotejobs.org/remote-jobs/high-energy-physics-phd-expert-ai-trainer-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Image Quality Analyst - Expert - AI Trainer",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 30/hour",
-   "u": "https://remotejobs.org/remote-jobs/image-quality-analyst-expert-ai-trainer-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Inventor Professional Expert - Mechanical - AI Trainer",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 45–55/hour",
-   "u": "https://remotejobs.org/remote-jobs/inventor-professional-expert-mechanical-ai-trainer-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Physics PhD - Scientific Computing Expert - AI Trainer",
-   "c": "mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 70/hour",
-   "u": "https://remotejobs.org/remote-jobs/physics-phd-scientific-computing-expert-ai-trainer-mercor",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "TradFi Solutions Expert",
    "c": "Bybit",
    "geo": "Asia Pasifik (APAC)",
@@ -606,42 +378,6 @@
    "sal": "",
    "u": "https://job-boards.eu.greenhouse.io/bybit/jobs/5007982101",
    "src": "Karier resmi Bybit"
-  },
-  {
-   "t": "AI Model Training Expert: Face Motion Data Contributor",
-   "c": "Perle",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-11-29",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/ai-model-training-expert-face-motion-data-contributor-perle",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Bahasa Indonesia Language Specialist JD",
-   "c": "Perle",
-   "geo": "Indonesia (remote)",
-   "cat": "Penerjemah",
-   "type": "Full time",
-   "beg": true,
-   "d": "2026-11-29",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/bahasa-indonesia-language-specialist-jd-perle",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Egocentric Video Data Contributor",
-   "c": "Perle",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": true,
-   "d": "2026-11-29",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/egocentric-video-data-contributor-perle-fe3a7f2a58394a989fd6591df76e4151",
-   "src": "RemoteJobs.org"
   },
   {
    "t": "Workforce Management - Real Time Analyst",
@@ -680,18 +416,6 @@
    "src": "Karier resmi Clipboard"
   },
   {
-   "t": "SME Task Creator - Human Resources and Organization – Indonesia",
-   "c": "TransPerfect",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-11-13",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/sme-task-creator-human-resources-and-organization-indonesia-transperfect",
-   "src": "RemoteJobs.org"
-  },
-  {
    "t": "Account Executive (ASEAN)",
    "c": "Supabase",
    "geo": "Seluruh dunia",
@@ -726,42 +450,6 @@
    "sal": "",
    "u": "https://jobs.ashbyhq.com/supabase/da036d07-6ca2-436b-8ebd-7105d1f8f5b2",
    "src": "Karier resmi Supabase"
-  },
-  {
-   "t": "Multimedia Designer (contract)",
-   "c": "Curio Group",
-   "geo": "Indonesia (remote)",
-   "cat": "Desain",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-11-08",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/multimedia-designer-contract-curio-group",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Freelance Graphic Designer - AI Training",
-   "c": "HumanSignal",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "",
-   "beg": true,
-   "d": "2026-11-05",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/freelance-graphic-designer-ai-training-humansignal-349e926c185b4f91b73b3d51246ce9a6",
-   "src": "RemoteJobs.org"
-  },
-  {
-   "t": "Senior Motion Designer",
-   "c": "Pitchday",
-   "geo": "Indonesia (remote)",
-   "cat": "Desain",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-11-02",
-   "sal": "",
-   "u": "https://remotejobs.org/remote-jobs/senior-motion-designer-pitchday",
-   "src": "RemoteJobs.org"
   },
   {
    "t": "Product Manager - Administration & Governance",
