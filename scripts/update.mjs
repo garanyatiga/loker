@@ -23,7 +23,7 @@ const RE_CJK = /[぀-ヿ㐀-鿿가-힯]/;
 const RE_OTHER_PLACE = /\b(northeast asia|north asia|east asia|emea|latam|north america|na|americas|europe|european|uk|uki|us|usa|u\.s\.|canada|australia|anz|new zealand|nz|japan|korea|china|greater china|hong kong|taiwan|singapore|malaysia|philippines|thailand|vietnam|india|pakistan|bangladesh|brazil|mexico|germany|france|dach|nordics?|benelux|middle east|mena|africa|turkey|uae|dubai|saudi|israel|spain|italy|poland|netherlands|united states|united kingdom|switzerland|austria|belgium|ireland|portugal|sweden|denmark|norway|finland|czech|romania|bulgaria|greece|argentina|chile|colombia|peru|el salvador|costa rica|south africa|nigeria|kenya|egypt|morocco|amer|san francisco|los angeles|new york|seattle|austin|chicago|boston|denver|atlanta|miami|dallas|houston|toronto|vancouver|london|berlin|paris|amsterdam|dublin|tallahassee|tennessee|maryland|arizona|az|nm|sled|pubsec|federal)\b/i;
 const RE_LOCAL_LICENSE = /\b(license|licensed|registered nurse|nurse|therapist|physician|lpc|lcsw|lcdc|lmft|rn|lpn|cpa|nmls|pennsylvania|california|texas|florida|new york|ohio|illinois|arizona|colorado|virginia|carolina|michigan|new jersey|massachusetts)\b/i;
 
-const RE_BEG_YES = /\b(junior|jr\.?|entry|graduate|grad|intern|internship|magang|trainee|apprentice|associate|assistant|representative|coordinator|specialist|agent|moderator|tutor|teacher|transcri\w*|annotat\w*|rater|evaluator|admin\w*|support|onboarding|ambassador|contributor|freelance|writer|copywriter)\b/i;
+const RE_BEG_YES = /\b(junior|jr\.?|entry|graduate|grad|intern|internship|magang|trainee|apprentice|associate|assistant|representative|coordinator|specialist|agent|moderator|tutor|teacher|transcri\w*|annotat\w*|rater|evaluator|admin\w*|support|onboarding|ambassador|contributor|freelance|writer|copywriter|reviewer|translator|transcriber|designer)\b/i;
 const RE_BEG_NO = /\b(senior|sr\.?|lead|manager|head|director|principal|staff|expert|strategist|architect|consultant|counsel|attorney|lawyer|phd|physicist|chemist|expert|specialist ii|executive(?! assistant)|ii|iii|iv)\b/i;
 
 const CATS = [
@@ -55,6 +55,8 @@ export function category(title) {
 
 export function isBeginner(title, level = '') {
   if (/entry|junior|intern/i.test(level)) return true;
+  // Pengumpulan data AI (rekam video, foto, dsb.) tidak butuh pengalaman, walau judulnya memakai kata "Expert".
+  if (/data contributor|video data|face motion|voice data|photo data/i.test(title) && !/phd|doctor|clinical|lawyer/i.test(title)) return true;
   return RE_BEG_YES.test(title) && !RE_BEG_NO.test(title);
 }
 
@@ -163,20 +165,19 @@ function rjGeo(x) {
 }
 
 async function remotejobsorg() {
-  const out = [];
-  const cats = ['customer-support', 'marketing', 'sales', 'writing', 'design', 'graphic-design', 'human-resources', 'finance', 'accounting', 'education', 'ai-training', 'general', 'legal', 'compliance', 'curriculum-development'];
-  for (const cat of cats) {
-    for (let off = 0; off < 500; off += 50) {
-      const j = await getJSON(`https://remotejobs.org/api/v1/jobs?category=${cat}&limit=50&offset=${off}`);
-      for (const x of j?.data || []) {
-        out.push(make({
-          title: x.title, company: x.company?.name, geoText: rjGeo(x), type: x.type || (x.employment_types || []).join(' '),
-          date: x.posted_at, salary: x.salary_text || '', url: x.apply_url || x.url, src: 'RemoteJobs.org',
-        }));
-      }
-      await sleep(1200);
-      if (!j?.pagination?.has_more) break;
+  // Ambil seluruh katalog (sekitar 800 lowongan), lalu saring yang daftar negaranya memuat Indonesia.
+  const out = [], seen = new Set();
+  for (let off = 0; off < 3000; off += 50) {
+    const j = await getJSON(`https://remotejobs.org/api/v1/jobs?limit=50&offset=${off}`);
+    for (const x of j?.data || []) {
+      if (seen.has(x.id)) continue; seen.add(x.id);
+      out.push(make({
+        title: x.title, company: x.company?.name, geoText: rjGeo(x), type: x.type || (x.employment_types || []).join(' '),
+        date: x.posted_at, salary: x.salary_text || '', url: x.apply_url || x.url, src: 'RemoteJobs.org',
+      }));
     }
+    await sleep(1200);
+    if (!j?.pagination?.has_more && !((j?.data || []).length === 50)) break;
   }
   return out;
 }
