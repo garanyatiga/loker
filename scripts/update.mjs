@@ -165,19 +165,23 @@ function rjGeo(x) {
 }
 
 async function remotejobsorg() {
-  // Ambil seluruh katalog (sekitar 800 lowongan), lalu saring yang daftar negaranya memuat Indonesia.
+  // Per kategori lalu seluruh katalog, supaya tidak ada yang terlewat. Saring yang daftar negaranya memuat Indonesia.
   const out = [], seen = new Set();
-  for (let off = 0; off < 3000; off += 50) {
-    const j = await getJSON(`https://remotejobs.org/api/v1/jobs?limit=50&offset=${off}`);
-    for (const x of j?.data || []) {
-      if (seen.has(x.id)) continue; seen.add(x.id);
-      out.push(make({
-        title: x.title, company: x.company?.name, geoText: rjGeo(x), type: x.type || (x.employment_types || []).join(' '),
-        date: x.posted_at, salary: x.salary_text || '', url: x.apply_url || x.url, src: 'RemoteJobs.org',
-      }));
+  const take = j => { for (const x of j?.data || []) {
+    if (seen.has(x.id)) continue; seen.add(x.id);
+    out.push(make({
+      title: x.title, company: x.company?.name, geoText: rjGeo(x), type: x.type || (x.employment_types || []).join(' '),
+      date: x.posted_at, salary: x.salary_text || '', url: x.apply_url || x.url, src: 'RemoteJobs.org',
+    }));
+  } };
+  const cats = ['ai-training', 'customer-support', 'customer-service', 'marketing', 'sales', 'writing', 'design', 'graphic-design', 'human-resources', 'finance', 'accounting', 'education', 'teaching', 'translation', 'data-entry', 'virtual-assistant', 'general', 'legal', 'compliance', 'operations', 'project-management', 'product', 'healthcare', 'curriculum-development', ''];
+  for (const cat of cats) {
+    for (let off = 0; off < 1000; off += 50) {
+      const j = await getJSON(`https://remotejobs.org/api/v1/jobs?limit=50&offset=${off}${cat ? '&category=' + cat : ''}`, 3);
+      take(j);
+      await sleep(1500);
+      if (!j || !j.pagination?.has_more) break;
     }
-    await sleep(1200);
-    if (!j?.pagination?.has_more && !((j?.data || []).length === 50)) break;
   }
   return out;
 }
