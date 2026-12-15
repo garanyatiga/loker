@@ -258,7 +258,7 @@ const SITE = 'https://garanyatiga.github.io/loker/';
 const escH = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export async function render() {
   const d = JSON.parse(await readFile(new URL('../data/jobs.json', import.meta.url), 'utf8'));
-  const beg = d.jobs.filter(j => j.beg).sort((a, b) => b.d.localeCompare(a.d));
+  const beg = [...d.jobs].sort((a, b) => (b.beg - a.beg) || b.d.localeCompare(a.d));
   const list = beg.map(j => `<a class="job" href="${escH(j.u)}" target="_blank" rel="noopener"><span></span><div><h3>${escH(j.t)}</h3><div class="meta"><span class="co">${escH(j.c)}</span><span>${escH(j.geo)}</span>${j.type ? `<span>${escH(j.type)}</span>` : ''}</div><div class="tags"><span class="tag">${escH(j.cat)}</span><span class="d">${escH(j.d)}</span></div></div><div class="act"><span class="go">Lamar di situs asli</span><span class="src">via ${escH(j.src)}</span></div></a>`).join('\n');
   const idx = new URL('../index.html', import.meta.url);
   const html = await readFile(idx, 'utf8');
@@ -266,7 +266,7 @@ export async function render() {
   await writeFile(idx, out);
   const day = d.updated.slice(0, 10);
   await writeFile(new URL('../sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n <url><loc>${SITE}</loc><lastmod>${day}</lastmod><changefreq>weekly</changefreq></url>\n</urlset>\n`);
-  console.log('HTML & sitemap diperbarui:', beg.length, 'lowongan pemula');
+  console.log('HTML & sitemap diperbarui:', beg.length, 'lowongan');
 }
 
 if (process.argv[1] === fileURLToPath(import.meta.url)) (process.argv.includes('--render-only') ? render() : main());
