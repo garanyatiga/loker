@@ -212,20 +212,9 @@ async function himalayas() {
   return out;
 }
 
-// Remotive: satu permintaan saja (batas mereka maks 4x sehari). Wajib menautkan ke halaman Remotive dan menyebut sumbernya.
-async function remotive() {
-  const j = await getJSON('https://remotive.com/api/remote-jobs');
-  DEBUG['raw:remotive'] = [j?.jobs?.length ?? -1, [...new Set((j?.jobs || []).map(x => x.candidate_required_location))].slice(0, 40)];
-  return (j?.jobs || []).map(x => make({
-    title: x.title, company: x.company_name, geoText: x.candidate_required_location, type: x.job_type,
-    date: x.publication_date, salary: x.salary || '', url: x.url, src: 'Remotive',
-  }));
-}
-
 // Working Nomads: daftar lowongan terbaru dalam satu JSON.
 async function workingnomads() {
   const j = await getJSON('https://www.workingnomads.com/api/exposed_jobs/');
-  DEBUG['raw:workingnomads'] = [Array.isArray(j) ? j.length : -1, [...new Set((Array.isArray(j) ? j : []).map(x => x.location))].slice(0, 40)];
   return (Array.isArray(j) ? j : []).map(x => make({
     title: x.title, company: x.company_name, geoText: x.location, type: x.tags,
     date: x.pub_date, url: x.url, src: 'Working Nomads',
@@ -347,7 +336,7 @@ export function finalize(all) {
 
 async function main() {
   const file = new URL('../data/jobs.json', import.meta.url);
-  const sources = { Jobicy: jobicy, 'Remote OK': remoteok, 'RemoteJobs.org': remotejobsorg, Himalayas: himalayas, Remotive: remotive, 'Working Nomads': workingnomads, 'We Work Remotely': wwr, 'Karier resmi perusahaan': companies };
+  const sources = { Jobicy: jobicy, 'Remote OK': remoteok, 'RemoteJobs.org': remotejobsorg, Himalayas: himalayas, 'Working Nomads': workingnomads, 'We Work Remotely': wwr, 'Karier resmi perusahaan': companies };
   const all = [], counts = {};
   for (const [name, fn] of Object.entries(sources)) {
     console.log('Mengambil', name);
