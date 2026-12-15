@@ -97,7 +97,8 @@ input[type=search]{width:100%;font:inherit;font-size:16px;padding:10px 16px 10px
 input[type=search]:hover{border-color:var(--mute)}
 input:focus-visible,button:focus-visible,a:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
 .cl{flex:none;align-self:center;font-size:13px;color:var(--mute);padding-right:4px}
-.chips{display:flex;gap:8px;overflow-x:auto;padding-top:12px;scrollbar-width:none}
+.chips{display:flex;flex-wrap:wrap;gap:8px;padding-top:12px}
+@media(max-width:600px){.chips{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;-webkit-mask-image:linear-gradient(to right,#000 85%,transparent);mask-image:linear-gradient(to right,#000 85%,transparent);padding-right:24px}}
 .chips button{flex:none;display:inline-flex;align-items:center;gap:8px;font:inherit;font-size:14px;font-weight:500;padding:0 16px;height:36px;border-radius:18px;border:1px solid var(--line);background:var(--card);color:var(--sub);cursor:pointer;transition:background-color .15s var(--ease),color .15s var(--ease),border-color .15s var(--ease)}
 .chips button:hover{color:var(--ink);border-color:var(--mute)}
 .chips button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
