@@ -361,7 +361,7 @@ async function main() {
 
 // Tulis daftar lowongan langsung ke HTML dan sitemap, supaya Google bisa membaca isinya tanpa menjalankan JavaScript.
 const SITE = 'https://garanyatiga.github.io/loker/';
-// Halaman lain yang masuk sitemap. Rilis proyek latihan 23 Des: tambahkan 'latihan/'.
+// Halaman lain yang masuk sitemap. Rilis proyek latihan 23 Des: tambahkan 'latihan/'. Rilis cek CV 28 Des: tambahkan 'cek-cv/'.
 const PAGES = [];
 const escH = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export async function render() {

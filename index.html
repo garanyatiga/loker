@@ -779,6 +779,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-
  <h2>Profesi remote yang bisa kamu mulai</h2>
  <p class="pan-p">Pilih satu skill dulu, terus belajar pakai AI di skill itu. Ini gambaran singkat tiap profesi.</p>
  <p class="pan-p" id="pan-l" hidden>Belum punya pengalaman? Ada <a href="latihan/">proyek latihan</a> buat tiap profesi, lengkap sama bahan dan cara pajang di CV.</p>
+ <p class="pan-p" id="pan-cv" hidden>Udah punya CV? <a href="cek-cv/">Cek CV-mu dulu</a> sebelum melamar. Gratis, langsung kelihatan apa yang masih kurang, dan CV-mu ga dikirim ke mana-mana.</p>
  <div class="pan-g" id="pang"></div>
 </section>
 <section class="w more">
@@ -1036,6 +1037,9 @@ const PAN=[
 const LATIHAN=false;
 const LT={'Customer service':'cs','Admin & VA':'admin','Desain':'desain','Penerjemah':'penerjemah','Proyek AI (freelance)':'ai'};
 if(LATIHAN)$('pan-l').hidden=false;
+// Cek CV dasar (halaman cek-cv/). false = tautannya disembunyikan. Rilis 28 Des: ganti jadi true.
+const CEKCV=false;
+if(CEKCV)$('pan-cv').hidden=false;
 function pan(){$('pang').innerHTML=PAN.map(p=>{const x=ILL[p.c]||ILL['Lainnya'];const n=A.filter(j=>j.cat===p.c).length;return `<article class="pc"><div class="pc-h"><span class="av" style="--a:#${x[0]};--b:#${x[1]}" aria-hidden="true"><svg viewBox="0 0 24 24">${x[2]}</svg></span><h3>${esc(p.c)}</h3></div><p>${esc(p.k)}</p><dl><div><dt>Skill dasar</dt><dd>${esc(p.s)}</dd></div><div><dt>Pakai AI buat</dt><dd>${esc(p.ai)}</dd></div><div><dt>Mulai dari</dt><dd>${esc(p.m)}</dd></div></dl><div class="pc-a">${n?`<button type="button" class="pc-b" data-go="${esc(p.c)}">Lihat ${n} lowongan${ic('down')}</button>`:''}${LATIHAN&&LT[p.c]?`<a class="pc-b" href="latihan/#${LT[p.c]}">Coba proyek latihan</a>`:''}</div></article>`}).join('')}
 $('pang').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;fid=false;$('f-id').setAttribute('aria-pressed','false');$('q').value='';setMode('all');cat=b.dataset.go;chips();draw();$('daftar').scrollIntoView({behavior:'smooth'})});
 // Penghitung pengunjung GoatCounter (tanpa cookie). Isi GC dengan kode akun, misalnya 'remotepertama'. Kosong = mati.
