@@ -1,15 +1,41 @@
 {
- "updated": "2026-12-16T01:33:58.340Z",
+ "updated": "2026-12-16T06:23:19.824Z",
  "counts": {
-  "Jobicy": 14,
+  "Jobicy": 12,
   "Remote OK": 6,
-  "RemoteJobs.org": 39,
-  "Himalayas": 517,
+  "RemoteJobs.org": 41,
+  "Himalayas": 520,
   "Working Nomads": 0,
   "We Work Remotely": 19,
   "Karier resmi perusahaan": 18
  },
  "jobs": [
+  {
+   "t": "Administrative Officer / Legal Administrative Officer - Financial Services",
+   "c": "Axiom",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Customer service",
+   "type": "Full time",
+   "beg": true,
+   "d": "2026-12-16",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/149129-administrative-officer-legal-administrative-officer-financial-services-2",
+   "src": "Jobicy",
+   "f": "2026-12-16"
+  },
+  {
+   "t": "Code Editor Specialist - Fully Remote | Upto $65/hr",
+   "c": "Mercor",
+   "geo": "Indonesia (remote)",
+   "cat": "Marketing & konten",
+   "type": "Full time",
+   "beg": true,
+   "d": "2026-12-16",
+   "sal": "USD 55–65/jam",
+   "u": "https://himalayas.app/companies/mercor/jobs/code-editor-specialist-fully-remote-upto-65-hr-4855439439?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-16"
+  },
   {
    "t": "Cosmology Specialist - Fully Remote | Upto $100/hr",
    "c": "Mercor",
@@ -24,6 +50,58 @@
    "f": "2026-12-16"
   },
   {
+   "t": "Energetic Materials Chemist - Specialist",
+   "c": "Mercor",
+   "geo": "Indonesia (remote)",
+   "cat": "Lainnya",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-16",
+   "sal": "USD 65–75/jam",
+   "u": "https://himalayas.app/companies/mercor/jobs/energetic-materials-chemist-specialist?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-16"
+  },
+  {
+   "t": "Executive Assistant to the CEO",
+   "c": "Supabase",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Admin & VA",
+   "type": "Full time",
+   "beg": true,
+   "d": "2026-12-16",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/155393-executive-assistant-to-the-ceo-3",
+   "src": "Jobicy",
+   "f": "2026-12-16"
+  },
+  {
+   "t": "Figma Designer - UX Specialist",
+   "c": "Mercor",
+   "geo": "Indonesia (remote)",
+   "cat": "Desain",
+   "type": "Kontrak/Freelance",
+   "beg": true,
+   "d": "2026-12-16",
+   "sal": "USD 75–85/jam",
+   "u": "https://himalayas.app/companies/mercor/jobs/figma-designer-ux-specialist?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-16"
+  },
+  {
+   "t": "Indonesia Corporate & Regulatory Legal Specialist (SME) - AI Evaluator",
+   "c": "Volga Partners",
+   "geo": "Indonesia (remote)",
+   "cat": "Proyek AI (freelance)",
+   "type": "Kontrak/Freelance",
+   "beg": true,
+   "d": "2026-12-16",
+   "sal": "USD 18–28/jam",
+   "u": "https://himalayas.app/companies/volga-partners/jobs/indonesia-corporate-regulatory-legal-specialist-sme-ai-evaluator?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-16"
+  },
+  {
    "t": "Indonesia marketing executive/junior media buyer",
    "c": "Alpha Iota BPO",
    "geo": "Indonesia (remote)",
@@ -33,6 +111,32 @@
    "d": "2026-12-16",
    "sal": "",
    "u": "https://himalayas.app/companies/alpha-iota-bpo/jobs/indonesia-marketing-executive-junior-media-buyer?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-16"
+  },
+  {
+   "t": "Language Lead - Indonesian (Indonesia)",
+   "c": "Perle",
+   "geo": "Indonesia (remote)",
+   "cat": "Lainnya",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-16",
+   "sal": "",
+   "u": "https://himalayas.app/companies/perle/jobs/language-lead-indonesian-indonesia?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-16"
+  },
+  {
+   "t": "Performance Marketer (Mainstream) – Consumer Subscription App",
+   "c": "RMG Talent",
+   "geo": "Indonesia (remote)",
+   "cat": "Lainnya",
+   "type": "Kontrak/Freelance",
+   "beg": true,
+   "d": "2026-12-16",
+   "sal": "",
+   "u": "https://himalayas.app/companies/rmg-talent/jobs/performance-marketer-mainstream-consumer-subscription-app?utm_source=api",
    "src": "Himalayas",
    "f": "2026-12-16"
   },
@@ -344,9 +448,9 @@
    "beg": true,
    "d": "2026-12-13",
    "sal": "",
-   "u": "https://himalayas.app/companies/mindrift/jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-9030592616?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-13"
+   "u": "https://remotejobs.org/remote-jobs/adult-with-own-lab-test-results-freelance-ai-data-contributor-mindrift",
+   "src": "RemoteJobs.org",
+   "f": "2026-12-16"
   },
   {
    "t": "Affiliate Business Development Manager, Southeast Asia",
@@ -448,9 +552,9 @@
    "beg": true,
    "d": "2026-12-13",
    "sal": "",
-   "u": "https://himalayas.app/companies/mindrift/jobs/health-lab-report-documents-freelance-ai-data-contributor-1586372839?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-13"
+   "u": "https://remotejobs.org/remote-jobs/health-lab-report-documents-freelance-ai-data-contributor-mindrift",
+   "src": "RemoteJobs.org",
+   "f": "2026-12-16"
   },
   {
    "t": "Health Lab Test Results - Freelance Document Data Contributor",
@@ -505,45 +609,6 @@
    "f": "2026-12-13"
   },
   {
-   "t": "Legal Consultant - Commercial Contract, Fortune 500",
-   "c": "Axiom",
-   "geo": "Asia Pasifik (APAC)",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-13",
-   "sal": "",
-   "u": "https://jobicy.com/jobs/150353-legal-consultant-commercial-contract-fortune-500",
-   "src": "Jobicy",
-   "f": "2026-12-13"
-  },
-  {
-   "t": "Legal Consultant - M&A",
-   "c": "Axiom",
-   "geo": "Asia Pasifik (APAC)",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-13",
-   "sal": "",
-   "u": "https://jobicy.com/jobs/150385-legal-consultant-ma",
-   "src": "Jobicy",
-   "f": "2026-12-13"
-  },
-  {
-   "t": "Legal Consultant / Negotiator - UMR (Derivatives)",
-   "c": "Axiom",
-   "geo": "Asia Pasifik (APAC)",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-13",
-   "sal": "",
-   "u": "https://jobicy.com/jobs/150379-legal-consultant-negotiator-umr-derivatives",
-   "src": "Jobicy",
-   "f": "2026-12-13"
-  },
-  {
    "t": "Medical Lab Report Holder - Freelance AI Data Contributor",
    "c": "Mindrift",
    "geo": "Indonesia (remote)",
@@ -580,19 +645,6 @@
    "sal": "USD 96rb–149rb/tahun",
    "u": "https://himalayas.app/companies/wikimedia-foundation/jobs/product-marketing-designer-contract?utm_source=api",
    "src": "Himalayas",
-   "f": "2026-12-13"
-  },
-  {
-   "t": "Project Manager - Ubuntu Embedded Systems",
-   "c": "Canonical",
-   "geo": "Asia Pasifik (APAC)",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-13",
-   "sal": "",
-   "u": "https://jobicy.com/jobs/150373-project-manager-ubuntu-embedded-systems",
-   "src": "Jobicy",
    "f": "2026-12-13"
   },
   {
@@ -7549,32 +7601,6 @@
    "u": "https://remotejobs.org/remote-jobs/campaign-planning-manager-talent-insider",
    "src": "RemoteJobs.org",
    "f": "2026-10-25"
-  },
-  {
-   "t": "Internal Trainer",
-   "c": "Talent Insider",
-   "geo": "Indonesia (remote)",
-   "cat": "Lainnya",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-10-25",
-   "sal": "",
-   "u": "https://himalayas.app/companies/talent-insider/jobs/internal-trainer?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-16"
-  },
-  {
-   "t": "Marketing & Sales at Tiktok Trainer (Freelance)",
-   "c": "Talent Insider",
-   "geo": "Indonesia (remote)",
-   "cat": "Marketing & konten",
-   "type": "Kontrak/Freelance",
-   "beg": true,
-   "d": "2026-10-25",
-   "sal": "",
-   "u": "https://himalayas.app/companies/talent-insider/jobs/marketing-sales-at-tiktok-trainer-freelance?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-16"
   },
   {
    "t": "Senior Brand Manager",
