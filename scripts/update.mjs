@@ -345,6 +345,13 @@ async function main() {
     console.log('  ', counts[name], 'lowongan lolos saringan');
   }
   const jobs = finalize(all);
+  // Catat kapan lowongan pertama kali muncul di situs (f), untuk label "Baru minggu ini".
+  // Lowongan lama yang belum punya catatan memakai tanggal posting-nya.
+  const today = new Date().toISOString().slice(0, 10);
+  let prev = {};
+  try { prev = Object.fromEntries((JSON.parse(await readFile(file, 'utf8')).jobs || []).map(j => [j.u, j.f || j.d])); } catch {}
+  const hadPrev = Object.keys(prev).length > 0;
+  for (const j of jobs) j.f = prev[j.u] || (hadPrev ? today : j.d);
   console.log('Total setelah buang duplikat:', jobs.length, '| ramah pemula:', jobs.filter(j => j.beg).length);
   if (jobs.length < 15) { console.error('Hasil terlalu sedikit, data lama tidak ditimpa.'); process.exit(1); }
   await writeFile(file, JSON.stringify({ updated: new Date().toISOString(), counts, jobs }, null, 1) + '\n');

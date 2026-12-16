@@ -890,14 +890,24 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-
 .morebtn span{color:var(--mute);font-weight:500}
 .morebtn:hover{background:var(--ink);color:var(--card)}.morebtn:hover span{color:inherit}
 .jw .job h3{padding-right:44px}
+.jw .job>div:not(.act){padding-right:44px}
 .sv{position:absolute;top:16px;right:16px;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--mute);cursor:pointer;transition:transform .18s var(--ease),color .15s var(--ease),background-color .15s var(--ease)}
 .sv:hover{color:var(--ink);border-color:var(--mute)}
 .sv .i{width:18px;height:18px}
 .sv[aria-pressed=true]{background:#5436c4;border-color:#5436c4;color:#fff}
 .sv[aria-pressed=true] .i{fill:currentColor}
+.sh{position:absolute;top:64px;right:16px;display:grid;place-items:center;width:40px;height:40px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--mute);cursor:pointer;transition:transform .18s var(--ease),color .15s var(--ease)}
+.sh:hover,.sh[aria-expanded=true]{color:var(--ink);border-color:var(--mute)}
+.sh[aria-expanded=true]{background:#5436c4;border-color:#5436c4;color:#fff}
+.sh .i{width:18px;height:18px}
+.jw:hover .sh{transform:translateY(-3px)}
+.shm{position:absolute;top:110px;right:16px;z-index:5;display:grid;min-width:168px;padding:6px;border:1px solid var(--line);border-radius:12px;background:var(--card);box-shadow:0 14px 30px -14px rgb(20 23 26/.35)}
+.shm a,.shm button{display:flex;align-items:center;gap:10px;height:40px;padding:0 12px;border:0;border-radius:8px;background:none;color:var(--ink);font:500 14px/1 Manrope,system-ui,sans-serif;text-decoration:none;cursor:pointer;text-align:start}
+.shm a:hover,.shm button:hover{background:var(--slate)}
+.shm .i{width:18px;height:18px;color:#5436c4}
 .jw:hover .sv{transform:translateY(-3px)}
 @media(max-width:860px){.list{grid-template-columns:minmax(0,1fr)}}
-@media(max-width:600px){.sv{top:12px;right:12px}.seg{flex:1 1 100%;overflow-x:auto}.seg button{flex:1 0 auto;padding:0 10px}}
+@media(max-width:600px){.sv{top:12px;right:12px}.sh{top:58px;right:12px}.shm{top:104px;right:12px}.seg{flex:1 1 100%;overflow-x:auto}.seg button{flex:1 0 auto;padding:0 10px}}
 @media(max-width:600px){.job{padding:16px}.job .act{flex-direction:column;align-items:stretch}.job .act .src{order:1}.cta{padding:20px}}
 </style>
 <footer>
@@ -942,7 +952,11 @@ chat:'<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>',
 alert:'<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/>',
 link:'<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>',
 down:'<path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>',
-bm:'<path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>'};
+bm:'<path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>',
+wa:'<path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3.2 3.2z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z"/>',
+th:'<path d="M16.5 11.2c-.6-2.6-2.4-3.7-4.4-3.7-2.6 0-4.1 2-4.1 4.5s1.5 4.5 4.2 4.5c2.1 0 3.6-1.2 3.6-3 0-1.9-1.8-2.8-4-2.6-1.5.2-2.4 1-2.4 2 0 1.1 1 1.8 2.3 1.7 2.4-.2 3.1-2.3 3.1-4.6"/><path d="M20 12c0 5-3 8.5-8 8.5S4 17 4 12s3-8.5 8-8.5c3.4 0 5.8 1.6 7 4.3"/>',
+share:'<circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/>',
+link:'<path d="M10 13a5 5 0 0 0 7.5.5l3-3a5 5 0 0 0-7-7l-1.7 1.7"/><path d="M14 11a5 5 0 0 0-7.5-.5l-3 3a5 5 0 0 0 7 7l1.7-1.7"/>'};
 const ic=n=>`<svg class="i" viewBox="0 0 24 24" aria-hidden="true">${I[n]||I.more}</svg>`;
 const CI={'Semua':'grid','Customer service':'headset','Marketing & konten':'mega','Desain':'palette','Penerjemah':'lang','Mengajar':'cap','Admin & VA':'clip','Operasional':'brief','Sales & bisnis':'trend','Proyek AI (freelance)':'spark','Lainnya':'more'};
 const ILL={
@@ -966,13 +980,28 @@ function draw(more){
  const q=$('q').value.trim().toLowerCase();
  const r=J.filter(j=>(cat==='Semua'||j.cat===cat)&&(!fid||j.id)&&(!q||(j.t+' '+j.c).toLowerCase().includes(q)));
  $('res').textContent=r.length?`${r.length} lowongan ${mode==='beg'?'untuk pemula':mode==='sav'?'yang kamu simpan':'remote, semua level'}${cat!=='Semua'?' · '+cat:''}${fid?' · bahasa Indonesia':''}`:(mode==='sav'?'Belum ada yang disimpan':'Tidak ada hasil');
- $('list').innerHTML=r.length?r.slice(0,lim).map(j=>`<div class="jw"><a class="job" href="${esc(j.u)}" target="_blank" rel="noopener">${av(j)}
+ $('list').innerHTML=r.length?r.slice(0,lim).map(j=>`<div class="jw"><a class="job" href="${esc(j.u)}" target="_blank" rel="noopener" data-goatcounter-click="lamar-${esc(j.src.replace(/\W+/g,'-').toLowerCase())}">${av(j)}
   <div><h3>${esc(j.t)}</h3>
    <div class="meta"><span class="co">${esc(j.c)}</span><span title="Bisa dilamar dari">${ic('globe')}${esc(j.geo)}</span>${j.type?`<span>${ic('clock')}${esc(TY[j.type]||j.type)}</span>`:''}${j.sal||j.rp?`<span title="Perkiraan dalam Rupiah, kurs ±Rp18.400 per dolar AS (11 Des 2026)">${ic('wallet')}${esc([j.sal,j.rp].filter(Boolean).join(' · '))}</span>`:''}</div>
-   <div class="tags">${j.lv?`<span class="tag b">${ic('sprout')}${esc(j.lv)}</span>`:''}${j.id?`<span class="tag">${ic('lang')}Bahasa Indonesia</span>`:''}${fresh&&j.d>=fresh?'<span class="tag nw">Baru</span>':''}<span class="tag">${ic(CI[j.cat])}${esc(j.cat)}</span><span class="d">${esc(fmt(j.d))}</span></div></div>
-  <div class="act"><span class="go">Lamar di situs asli${ic('ext')}</span><span class="src">via ${esc(j.src)}</span></div></a><button type="button" class="sv" data-u="${esc(j.u)}" aria-pressed="${S.has(j.u)}" aria-label="Simpan lowongan ${esc(j.t)}" title="Simpan">${ic('bm')}</button></div>`).join('')+(r.length>lim?`<button type="button" class="morebtn" id="more">Tampilkan ${Math.min(40,r.length-lim)} lowongan lagi <span>(${r.length-lim} belum tampil)</span></button>`:'')
+   <div class="tags">${j.lv?`<span class="tag b">${ic('sprout')}${esc(j.lv)}</span>`:''}${j.id?`<span class="tag">${ic('lang')}Bahasa Indonesia</span>`:''}${fresh&&(j.f||j.d)>=fresh?'<span class="tag nw">Baru minggu ini</span>':''}<span class="tag">${ic(CI[j.cat])}${esc(j.cat)}</span><span class="d">${esc(fmt(j.d))}</span></div></div>
+  <div class="act"><span class="go">Lamar di situs asli${ic('ext')}</span><span class="src">via ${esc(j.src)}</span></div></a><button type="button" class="sv" data-u="${esc(j.u)}" aria-pressed="${S.has(j.u)}" aria-label="Simpan lowongan ${esc(j.t)}" title="Simpan">${ic('bm')}</button><button type="button" class="sh" data-k="${esc(j.u)}" aria-expanded="false" aria-label="Bagikan lowongan ${esc(j.t)}" title="Bagikan">${ic('share')}</button></div>`).join('')+(r.length>lim?`<button type="button" class="morebtn" id="more">Tampilkan ${Math.min(40,r.length-lim)} lowongan lagi <span>(${r.length-lim} belum tampil)</span></button>`:'')
  :`<div class="empty">${mode==='sav'&&!J.length?'Tekan ikon simpan di kartu lowongan, nanti muncul di sini. Tersimpan di browser ini aja, tanpa daftar.':'Belum ada lowongan yang cocok. Coba kata lain atau pilih bidang lain.'}</div>`;
 }
+const SITE='https://garanyatiga.github.io/loker/';
+function shareText(j){return `${j.t} di ${j.c}. Kerja remote, terbuka untuk: ${j.geo}.\nLamar: ${j.u}\n\nLowongan remote lain untuk pemula: ${SITE}`}
+function closeShare(){document.querySelectorAll('.shm').forEach(m=>m.remove());document.querySelectorAll('.sh[aria-expanded=true]').forEach(b=>b.setAttribute('aria-expanded','false'))}
+function shareMenu(b){
+ const open=b.getAttribute('aria-expanded')==='true';closeShare();if(open)return;
+ const j=A.find(x=>x.u===b.dataset.k);if(!j)return;
+ const t=encodeURIComponent(shareText(j));
+ b.setAttribute('aria-expanded','true');
+ b.insertAdjacentHTML('afterend',`<div class="shm" role="menu"><a role="menuitem" href="https://wa.me/?text=${t}" target="_blank" rel="noopener" data-goatcounter-click="bagikan-wa">${ic('wa')}WhatsApp</a><a role="menuitem" href="https://www.threads.com/intent/post?text=${t}" target="_blank" rel="noopener" data-goatcounter-click="bagikan-threads">${ic('th')}Threads</a><button type="button" role="menuitem" class="cp">${ic('link')}Salin link</button></div>`);
+ const m=b.nextElementSibling;
+ m.querySelector('.cp').addEventListener('click',()=>{navigator.clipboard?.writeText(shareText(j)).then(()=>{m.querySelector('.cp').lastChild.textContent='Tersalin';setTimeout(closeShare,900)},()=>{})});
+ m.querySelectorAll('a').forEach(a=>a.addEventListener('click',()=>setTimeout(closeShare,50)));
+}
+document.addEventListener('click',e=>{if(!e.target.closest('.sh,.shm'))closeShare()});
+document.addEventListener('keydown',e=>{if(e.key==='Escape')closeShare()});
 function clip(){
  const r=[...B.filter(j=>j.lv),...B.filter(j=>!j.lv)].slice(0,3);
  const tgl=upd?upd.toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'}):'';
@@ -985,7 +1014,7 @@ $('chips').addEventListener('click',e=>{const t=e.target.closest('button');if(!t
 $('q').addEventListener('input',()=>draw());
 $('m-beg').addEventListener('click',()=>setMode('beg'));$('m-all').addEventListener('click',()=>setMode('all'));$('m-sav').addEventListener('click',()=>setMode('sav'));
 const svCount=()=>{$('n-sav').textContent=A.filter(j=>S.has(j.u)).length};
-$('list').addEventListener('click',e=>{if(e.target.closest('#more')){lim+=40;draw(true);return}const b=e.target.closest('.sv');if(!b)return;e.preventDefault();const u=b.dataset.u;if(S.has(u))S.delete(u);else S.add(u);saveS();svCount();if(mode==='sav')setMode('sav');else b.setAttribute('aria-pressed',S.has(u))});
+$('list').addEventListener('click',e=>{if(e.target.closest('#more')){lim+=40;draw(true);return}const h=e.target.closest('.sh');if(h){e.preventDefault();shareMenu(h);return}if(e.target.closest('.shm'))return;const b=e.target.closest('.sv');if(!b)return;e.preventDefault();const u=b.dataset.u;if(S.has(u))S.delete(u);else S.add(u);saveS();svCount();if(mode==='sav')setMode('sav');else b.setAttribute('aria-pressed',S.has(u))});
 $('cekf').addEventListener('change',()=>{const f=new FormData($('cekf'));const a=[1,2,3,4,5].map(i=>f.get('q'+i));const n=a.filter(v=>v!==null).length;const y=a.filter(v=>v==='1').length;const r=$('cekr');let c,h;
  if(a[0]==='1'||a[1]==='1'){c='bad';h='<b>Ini hampir pasti penipuan</b>Perusahaan beneran ga pernah minta uang atau kode OTP dari pelamar. Jangan bayar dan jangan kirim apa pun lagi.'}
  else if(y>=2){c='bad';h='<b>Banyak tanda bahaya</b>Kemungkinan besar ini penipuan. Mending tinggalin dan cari lowongan lain.'}
@@ -1003,6 +1032,9 @@ const PAN=[
  {c:'Proyek AI (freelance)',k:'Bantu melatih AI: menilai jawaban, nulis contoh soal, atau rekam data. Biasanya freelance dan dibayar per jam.',s:'Teliti, bisa ikut instruksi yang detail. Sebagian proyek butuh keahlian atau gelar tertentu.',ai:'Biasain nyobain banyak tool AI, biar paham cara kerjanya.',m:'Pilih proyek yang sesuai bidangmu, dan baca syaratnya sampai habis sebelum daftar.'}];
 function pan(){$('pang').innerHTML=PAN.map(p=>{const x=ILL[p.c]||ILL['Lainnya'];const n=A.filter(j=>j.cat===p.c).length;return `<article class="pc"><div class="pc-h"><span class="av" style="--a:#${x[0]};--b:#${x[1]}" aria-hidden="true"><svg viewBox="0 0 24 24">${x[2]}</svg></span><h3>${esc(p.c)}</h3></div><p>${esc(p.k)}</p><dl><div><dt>Skill dasar</dt><dd>${esc(p.s)}</dd></div><div><dt>Pakai AI buat</dt><dd>${esc(p.ai)}</dd></div><div><dt>Mulai dari</dt><dd>${esc(p.m)}</dd></div></dl>${n?`<button type="button" class="pc-b" data-go="${esc(p.c)}">Lihat ${n} lowongan${ic('down')}</button>`:''}</article>`}).join('')}
 $('pang').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;fid=false;$('f-id').setAttribute('aria-pressed','false');$('q').value='';setMode('all');cat=b.dataset.go;chips();draw();$('daftar').scrollIntoView({behavior:'smooth'})});
+// Penghitung pengunjung GoatCounter (tanpa cookie). Isi GC dengan kode akun, misalnya 'remotepertama'. Kosong = mati.
+const GC='';
+if(GC&&location.hostname.endsWith('github.io')){const g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter=`https://${GC}.goatcounter.com/count`;document.head.appendChild(g)}
 fetch('data/jobs.json?v='+Date.now()).then(r=>r.json()).then(d=>{
  const lv=j=>({...j,lv:j.lv||lvOf(j.t),rp:rp(j),id:/\bbahasa\b|indonesian/i.test(j.t)});
  A=(d.jobs||[]).map(lv).sort((a,b)=>a.d<b.d?1:-1);
@@ -1011,7 +1043,8 @@ fetch('data/jobs.json?v='+Date.now()).then(r=>r.json()).then(d=>{
  $('n-beg').textContent=B.length;$('n-all').textContent=A.length;svCount();
  $('stats').innerHTML=`<button type="button" data-m="beg" aria-pressed="true"><b>${B.length}</b><span>lowongan ramah pemula</span></button><button type="button" data-m="all" aria-pressed="false"><b>${A.length}</b><span>semua level, bisa dari Indonesia</span></button><div><b>Senin</b><span>update otomatis</span></div>`;
  $('stats').addEventListener('click',e=>{const t=e.target.closest('button');if(t)setMode(t.dataset.m,true)});
- $('upd').textContent='Diperbarui otomatis tiap Senin · terakhir '+upd.toLocaleDateString('id-ID',{day:'numeric',month:'short',year:'numeric'});
+ const nb=A.filter(j=>(j.f||j.d)>=fresh).length;
+ $('upd').textContent='Diperbarui: '+upd.toLocaleDateString('id-ID',{day:'numeric',month:'long',year:'numeric'})+' · '+nb+' lowongan baru minggu ini · update otomatis tiap Senin';
  clip();pan();setMode('beg');
 }).catch(()=>{$('upd').textContent='Lowongan gagal dimuat. Coba muat ulang halaman.';$('clip').hidden=true});
 }
