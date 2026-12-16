@@ -775,11 +775,13 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-
 .pc dd{margin:2px 0 0;font-size:14px;line-height:21px}
 .pc-b{margin-top:auto;align-self:flex-start;display:inline-flex;align-items:center;gap:6px;height:36px;padding:0 14px;border-radius:8px;border:1px solid var(--line);background:none;color:var(--ink);font:inherit;font-size:14px;font-weight:600;cursor:pointer;transition:border-color .15s var(--ease),color .15s var(--ease)}
 .pc-b:hover{border-color:#5436c4;color:light-dark(#5436c4,#c4b2ff)}
+.pc-a{margin-top:auto;display:flex;flex-wrap:wrap;gap:8px}.pc-a .pc-b{margin-top:0;text-decoration:none}.pc-a:empty{display:none}
 @media(max-width:600px){.tg{flex:1 1 100%;justify-content:center}.pan-g{grid-template-columns:minmax(0,1fr)}}
 </style>
 <section class="w pan" id="panduan">
  <h2>Profesi remote yang bisa kamu mulai</h2>
  <p class="pan-p">Pilih satu skill dulu, terus belajar pakai AI di skill itu. Ini gambaran singkat tiap profesi.</p>
+ <p class="pan-p" id="pan-l" hidden>Belum punya pengalaman? Ada <a href="latihan/">proyek latihan</a> buat tiap profesi, lengkap sama bahan dan cara pajang di CV.</p>
  <div class="pan-g" id="pang"></div>
 </section>
 <section class="w more">
@@ -1033,7 +1035,11 @@ const PAN=[
  {c:'Desain',k:'Bikin materi visual buat media sosial, presentasi, iklan, atau video.',s:'Paham komposisi dan warna, bisa Canva, Figma, atau Adobe.',ai:'Cari ide, bikin banyak variasi dengan cepat, hapus latar foto.',m:'Kumpulin 5 sampai 8 karya terbaik di satu portofolio, misalnya Behance atau Google Drive.'},
  {c:'Penerjemah',k:'Terjemahin atau cek terjemahan dokumen, aplikasi, dan konten dari dan ke bahasa Indonesia.',s:'Bahasa Indonesia yang rapi plus bahasa Inggris yang kuat.',ai:'Bikin draft terjemahan pertama, terus kamu yang cek dan rapiin.',m:'Siapin beberapa contoh terjemahan, terus daftar di platform lokalisasi atau penerjemahan.'},
  {c:'Proyek AI (freelance)',k:'Bantu melatih AI: menilai jawaban, nulis contoh soal, atau rekam data. Biasanya freelance dan dibayar per jam.',s:'Teliti, bisa ikut instruksi yang detail. Sebagian proyek butuh keahlian atau gelar tertentu.',ai:'Biasain nyobain banyak tool AI, biar paham cara kerjanya.',m:'Pilih proyek yang sesuai bidangmu, dan baca syaratnya sampai habis sebelum daftar.'}];
-function pan(){$('pang').innerHTML=PAN.map(p=>{const x=ILL[p.c]||ILL['Lainnya'];const n=A.filter(j=>j.cat===p.c).length;return `<article class="pc"><div class="pc-h"><span class="av" style="--a:#${x[0]};--b:#${x[1]}" aria-hidden="true"><svg viewBox="0 0 24 24">${x[2]}</svg></span><h3>${esc(p.c)}</h3></div><p>${esc(p.k)}</p><dl><div><dt>Skill dasar</dt><dd>${esc(p.s)}</dd></div><div><dt>Pakai AI buat</dt><dd>${esc(p.ai)}</dd></div><div><dt>Mulai dari</dt><dd>${esc(p.m)}</dd></div></dl>${n?`<button type="button" class="pc-b" data-go="${esc(p.c)}">Lihat ${n} lowongan${ic('down')}</button>`:''}</article>`}).join('')}
+// Proyek latihan (halaman latihan/). false = tombolnya disembunyikan. Rilis 23 Des: ganti jadi true.
+const LATIHAN=false;
+const LT={'Customer service':'cs','Admin & VA':'admin','Desain':'desain','Penerjemah':'penerjemah','Proyek AI (freelance)':'ai'};
+if(LATIHAN)$('pan-l').hidden=false;
+function pan(){$('pang').innerHTML=PAN.map(p=>{const x=ILL[p.c]||ILL['Lainnya'];const n=A.filter(j=>j.cat===p.c).length;return `<article class="pc"><div class="pc-h"><span class="av" style="--a:#${x[0]};--b:#${x[1]}" aria-hidden="true"><svg viewBox="0 0 24 24">${x[2]}</svg></span><h3>${esc(p.c)}</h3></div><p>${esc(p.k)}</p><dl><div><dt>Skill dasar</dt><dd>${esc(p.s)}</dd></div><div><dt>Pakai AI buat</dt><dd>${esc(p.ai)}</dd></div><div><dt>Mulai dari</dt><dd>${esc(p.m)}</dd></div></dl><div class="pc-a">${n?`<button type="button" class="pc-b" data-go="${esc(p.c)}">Lihat ${n} lowongan${ic('down')}</button>`:''}${LATIHAN&&LT[p.c]?`<a class="pc-b" href="latihan/#${LT[p.c]}">Coba proyek latihan</a>`:''}</div></article>`}).join('')}
 $('pang').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;fid=false;$('f-id').setAttribute('aria-pressed','false');$('q').value='';setMode('all');cat=b.dataset.go;chips();draw();$('daftar').scrollIntoView({behavior:'smooth'})});
 // Penghitung pengunjung GoatCounter (tanpa cookie). Isi GC dengan kode akun, misalnya 'remotepertama'. Kosong = mati.
 const GC='';

@@ -1,0 +1,456 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Proyek Latihan untuk Portofolio Kerja Remote Pertama | Remote Pertama</title>
+<meta name="description" content="Belum punya pengalaman kerja remote? Kerjain satu proyek latihan kecil sesuai profesi pilihanmu (customer service, admin, desain, penerjemah, proyek AI), lengkap dengan bahan, langkah, dan cara pajang di CV. Gratis.">
+<!-- RILIS: ganti noindex jadi "index, follow" pas halaman ini dinyalakan -->
+<meta name="robots" content="noindex, nofollow">
+<link rel="icon" href="../favicon.svg" type="image/svg+xml">
+<link rel="icon" href="../favicon-32.png" sizes="32x32" type="image/png">
+<link rel="apple-touch-icon" href="../apple-touch-icon.png">
+<meta name="theme-color" content="#5436c4">
+<link rel="canonical" href="https://garanyatiga.github.io/loker/latihan/">
+<meta property="og:site_name" content="Remote Pertama">
+<meta property="og:title" content="Proyek latihan buat portofolio kerja remote pertamamu">
+<meta property="og:description" content="Pilih profesi, kerjain satu proyek kecil, pajang di CV. Bahan dan langkahnya lengkap, gratis. Oleh @garanyatiga.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://garanyatiga.github.io/loker/latihan/">
+<meta property="og:image" content="https://garanyatiga.github.io/loker/og-remote-pertama.jpg">
+<meta property="og:locale" content="id_ID">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;1,9..144,600&family=Manrope:wght@400;500;600&family=IBM+Plex+Mono:wght@400;500&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#ffffff,#121216);--ink:light-dark(#17171c,#ececef);--sub:light-dark(#4a4a55,#b0b0ba);--mute:light-dark(#6b6b76,#8c8c97);--line:light-dark(rgb(23 23 28/.1),rgb(236 236 239/.1));--card:light-dark(#ffffff,#18181d);--paper:light-dark(#f6f6f8,#17171c);--y:#5436c4;--yi:#ffffff;--slate:light-dark(#f3f3f5,#1d1d23);--acc:light-dark(#5436c4,#c4b2ff);--serif:"Fraunces",Georgia,serif;--mono:"IBM Plex Mono",ui-monospace,monospace;--ease:cubic-bezier(.22,1,.36,1)}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 Manrope,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+.w{max-width:1100px;margin:0 auto;padding:0 20px}
+.hl-u{background:linear-gradient(transparent 58%,light-dark(#d9d0f7,#3a2a80) 58%,light-dark(#d9d0f7,#3a2a80) 92%,transparent 92%);padding:0 .06em}
+.i{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.av{display:grid;place-items:center;flex:none;width:44px;height:44px;border-radius:12px;background:light-dark(var(--b),color-mix(in srgb,var(--a) 24%,transparent));color:light-dark(var(--a),color-mix(in srgb,var(--a) 45%,#fff))}
+.av svg{width:26px;height:26px;fill:none;stroke:currentColor;stroke-width:1.5;stroke-linecap:round;stroke-linejoin:round}
+.av .f{fill:currentColor;fill-opacity:.2}
+.av .k{fill:currentColor;stroke:none}
+input:focus-visible,button:focus-visible,a:focus-visible,summary:focus-visible{outline:2px solid var(--ink);outline-offset:2px}
+header{border-bottom:1px solid var(--line);background:var(--paper)}
+.top{display:flex;justify-content:space-between;align-items:center;gap:12px;padding-block:16px}
+.brand{display:inline-flex;align-items:center;gap:10px;font:600 21px/1.2 var(--serif);text-decoration:none}
+.brand img{flex:none;border-radius:10px}
+.brand em{font-style:italic;color:light-dark(#5436c4,#b9a8f5)}
+.top a.by{font-size:14px;color:var(--mute);text-decoration:none}
+.top a.by:hover{color:var(--ink)}
+.hero{padding-block:48px 40px;max-width:46rem}
+.kick{display:inline-flex;align-items:center;gap:6px;font:500 12px/16px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--mute);text-decoration:none;margin-bottom:16px}
+.kick:hover{color:var(--ink)}
+h1{font-family:var(--serif);font-size:clamp(34px,5.4vw,56px);line-height:1.08;letter-spacing:-.015em;margin:0 0 16px;font-weight:600;text-wrap:balance}
+.hero p{margin:0 0 12px;color:var(--sub);font-size:18px;line-height:28px}
+.steps3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:12px;list-style:none;margin:24px 0 0;padding:0;counter-reset:s}
+.steps3 li{counter-increment:s;padding-top:10px;border-top:2px solid var(--ink);font-size:14px;line-height:20px;font-weight:500}
+.steps3 li::before{content:"0" counter(s);display:block;font:500 12px/16px var(--mono);color:var(--mute);margin-bottom:4px}
+.pick{position:sticky;top:0;z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:12px 0}
+.pick p{margin:0 0 8px;font:500 12px/16px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+.tabs{display:flex;flex-wrap:wrap;gap:8px}
+@media(max-width:700px){.tabs{flex-wrap:nowrap;overflow-x:auto;scrollbar-width:none;padding-bottom:2px;-webkit-mask-image:linear-gradient(to right,#000 85%,transparent);mask-image:linear-gradient(to right,#000 85%,transparent);padding-right:24px}}
+.tabs a{flex:none;display:inline-flex;align-items:center;gap:8px;height:40px;padding:0 14px 0 6px;border-radius:20px;border:1px solid var(--line);background:var(--card);color:var(--sub);font-size:14px;font-weight:600;text-decoration:none;transition:border-color .15s var(--ease),color .15s var(--ease),background-color .15s var(--ease)}
+.tabs a:hover{color:var(--ink);border-color:var(--mute)}
+.tabs a .av{width:28px;height:28px;border-radius:14px}
+.tabs a .av svg{width:18px;height:18px}
+.tabs a[aria-current=true]{background:#5436c4;border-color:#5436c4;color:#fff}
+.tabs a[aria-current=true] .av{background:rgb(255 255 255/.18);color:#fff}
+main{padding-block:32px 16px}
+.bf{scroll-margin-top:96px;padding-bottom:48px}
+.js .bf:not(.on){display:none}
+.bf-h{display:grid;grid-template-columns:56px minmax(0,1fr);gap:16px;align-items:start;padding-bottom:20px;border-bottom:2px solid var(--ink)}
+.bf-h .av{width:56px;height:56px;border-radius:14px}
+.bf-h .av svg{width:32px;height:32px}
+.bf-k{font:500 12px/16px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--mute);margin:0 0 6px}
+.bf-h h2{margin:0 0 8px;font:600 clamp(26px,3.6vw,34px)/1.15 var(--serif);letter-spacing:-.01em;text-wrap:balance}
+.bf-m{display:flex;flex-wrap:wrap;gap:6px 16px;font-size:14px;color:var(--sub)}
+.bf-m span{display:inline-flex;align-items:center;gap:6px}
+.bf-m .i{color:var(--mute)}
+.bf-g{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,1fr);gap:40px;padding-top:24px}
+@media(max-width:860px){.bf-g{grid-template-columns:minmax(0,1fr);gap:28px}}
+.blk+.blk{margin-top:28px}
+.blk h3{display:flex;align-items:center;gap:8px;margin:0 0 10px;font:600 19px/26px var(--serif)}
+.blk h3 .n{font:500 12px/16px var(--mono);color:var(--mute)}
+.blk p{margin:0 0 10px;color:var(--sub)}
+.blk p:last-child{margin-bottom:0}
+.mat{background:var(--slate);border-radius:14px;padding:16px}
+.mat-h{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px;margin-bottom:12px}
+.mat-h b{font:500 12px/16px var(--mono);text-transform:uppercase;letter-spacing:.05em;color:var(--mute)}
+.mat-a{display:flex;gap:6px}
+.btn{display:inline-flex;align-items:center;gap:6px;height:34px;padding:0 12px;border-radius:8px;border:1px solid var(--line);background:var(--card);color:var(--ink);font:inherit;font-size:13px;font-weight:600;cursor:pointer;text-decoration:none;transition:border-color .15s var(--ease),color .15s var(--ease)}
+.btn:hover{border-color:#5436c4;color:var(--acc)}
+.btn.ok{border-color:#5436c4;color:var(--acc)}
+.mat pre,.cvl{margin:0;white-space:pre-wrap;font:400 13px/20px var(--mono);color:var(--ink)}
+.mat pre{max-height:340px;overflow:auto;background:var(--card);border-radius:10px;padding:14px;border:1px solid var(--line)}
+.tk{display:grid;gap:8px;list-style:none;margin:0;padding:0}
+.tk li{background:var(--card);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:14px;line-height:21px}
+.tk li b{display:block;font:500 12px/16px var(--mono);color:var(--mute);margin-bottom:4px}
+.pol{margin:12px 0 0;padding:12px 14px;border-left:3px solid #5436c4;background:var(--card);border-radius:0 10px 10px 0;font-size:14px;line-height:21px;color:var(--sub)}
+.pol b{color:var(--ink)}
+.pol ul{margin:6px 0 0;padding-left:18px}
+.out{list-style:none;margin:0;padding:0;display:grid;gap:8px}
+.out li{display:flex;gap:10px;align-items:flex-start;font-size:15px;line-height:22px}
+.out li::before{content:"";flex:none;width:8px;height:8px;margin-top:7px;border-radius:2px 4px 2px 4px;background:#5436c4}
+.ls{list-style:none;margin:0;padding:0;display:grid;gap:4px;counter-reset:l}
+.ls li{counter-increment:l}
+.ls label{display:grid;grid-template-columns:28px minmax(0,1fr);gap:10px;align-items:start;padding:10px 8px;border-radius:10px;cursor:pointer;font-size:15px;line-height:22px;transition:background-color .15s var(--ease)}
+.ls label:hover{background:var(--slate)}
+.ls input{appearance:none;margin:0;width:26px;height:26px;border-radius:8px;border:1.5px solid var(--mute);display:grid;place-items:center;cursor:pointer;font:600 12px/1 var(--mono);color:var(--mute)}
+.ls input::after{content:counter(l)}
+.ls input:checked{background:#5436c4;border-color:#5436c4;color:#fff}
+.ls input:checked::after{content:"✓";font-size:14px}
+.ls input:checked+span{color:var(--mute);text-decoration:line-through;text-decoration-color:var(--mute)}
+.prog{font:500 12px/16px var(--mono);color:var(--mute);margin:8px 0 0}
+.tl{display:flex;flex-wrap:wrap;gap:6px}
+.tl span{display:inline-flex;align-items:center;height:30px;padding:0 10px;border-radius:6px;background:var(--slate);font-size:13px;font-weight:500;color:var(--sub)}
+.cv{border:1px solid var(--line);border-radius:14px;padding:16px}
+.cv .cvl{display:block;margin:4px 0 12px;padding:12px 14px;border-radius:10px;background:var(--slate)}
+details.hint{margin-top:12px;font-size:14px;color:var(--sub)}
+details.hint summary{cursor:pointer;font-weight:600;color:var(--ink)}
+details.hint p{margin:8px 0 0}
+.tips{background:var(--slate);border-radius:16px;padding:24px;margin:8px 0 32px}
+.tips h2{margin:0 0 16px;font:600 24px/30px var(--serif)}
+.tips ol{display:grid;grid-template-columns:repeat(auto-fit,minmax(240px,1fr));gap:12px;list-style:none;margin:0;padding:0}
+.tips li{background:var(--card);border-radius:12px;padding:16px;font-size:15px;line-height:22px;color:var(--sub)}
+.tips li b{display:block;color:var(--ink);margin-bottom:4px}
+.soon{margin:0 0 40px;font-size:14px;line-height:22px;color:var(--mute)}
+footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-height:22px;color:var(--mute)}
+footer a{color:var(--sub)}
+@media(max-width:600px){.steps3{grid-template-columns:minmax(0,1fr)}.hero{padding-block:36px 28px}}
+@media (prefers-reduced-motion:reduce){*,*::before,*::after{animation:none!important;transition:none!important}}
+@media print{.pick,header .by,.mat-a,.btn{display:none!important}.js .bf:not(.on){display:none}}
+</style>
+</head>
+<body>
+<header>
+ <div class="w top">
+  <a class="brand" href="../"><img src="../logo.svg" width="40" height="40" alt=""><span>Remote <em>Pertama</em></span></a>
+  <a class="by" href="https://www.threads.com/@garanyatiga">oleh @garanyatiga</a>
+ </div>
+ <div class="w hero">
+  <a class="kick" href="../"><svg class="i" viewBox="0 0 24 24"><path d="M19 12H5"/><path d="m12 19-7-7 7-7"/></svg>Kembali ke lowongan</a>
+  <h1>Belum punya pengalaman? Bikin <span class="hl-u">proyek latihan</span> dulu</h1>
+  <p>Pilih satu profesi, kerjain satu proyek kecil, terus pajang hasilnya di CV atau portofolio. Jadi pas melamar, kamu punya contoh kerjaan yang bisa ditunjukin, bukan cuma daftar skill.</p>
+  <p>Bahannya udah disiapin semua di sini, gratis. Kebanyakan selesai dalam 2 sampai 4 jam.</p>
+  <ol class="steps3"><li>Pilih profesi</li><li>Kerjain pakai bahan yang ada</li><li>Pajang di CV, terus lamar</li></ol>
+ </div>
+</header>
+
+<nav class="pick" aria-label="Pilih profesi">
+ <div class="w">
+  <p>Pilih profesi</p>
+  <div class="tabs" id="tabs">
+   <a href="#cs"><span class="av" style="--a:#1f5fb8;--b:#e3f0ff" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="f" d="M3.5 13h2.5A1.5 1.5 0 0 1 7.5 14.5v3A1.5 1.5 0 0 1 6 19H5a1.5 1.5 0 0 1-1.5-1.5Z"/><path class="f" d="M20.5 13H18a1.5 1.5 0 0 0-1.5 1.5v3A1.5 1.5 0 0 0 18 19h1a1.5 1.5 0 0 0 1.5-1.5Z"/><path d="M3.5 15v-3a8.5 8.5 0 0 1 17 0v3"/><path d="M20.5 17.5c0 2-1.8 3-4 3H14"/><circle class="k" cx="13" cy="20.5" r="1.2"/></svg></span>Customer service</a>
+   <a href="#admin"><span class="av" style="--a:#16707f;--b:#e4f4f7" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="f" d="M16 4h1a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1"/><rect x="8" y="2.5" width="8" height="3.5" rx="1"/><path d="m8.8 13.2 2.2 2.2 4.2-4.4"/></svg></span>Admin & VA</a>
+   <a href="#desain"><span class="av" style="--a:#b4235a;--b:#fde7ef" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="f" d="M11 3.5c-4.7 0-8 3.2-8 7.2S6.3 18 10.6 18c1 0 1.5-.8 1.1-1.6l-.3-.6c-.4-.8.2-1.8 1.1-1.8h1.6c2.6 0 4.4-1.8 4.4-4.3 0-3.4-3.3-6.2-7.5-6.2Z"/><circle class="k" cx="7" cy="10.2" r="1.1"/><circle class="k" cx="9.2" cy="6.8" r="1.1"/><circle class="k" cx="13" cy="6.7" r="1.1"/><path d="m21 11.5-6.3 6.3"/><path class="k" d="M14.7 17.8c-.9-.9-2.4-.6-2.9.6-.4 1-.3 2-1.6 2.8 2.2.4 4.6-.3 4.8-1.8.1-.6 0-1.1-.3-1.6Z"/></svg></span>Desain</a>
+   <a href="#penerjemah"><span class="av" style="--a:#1c7a4a;--b:#e6f6ee" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="f" d="M3 5.5A1.5 1.5 0 0 1 4.5 4h8A1.5 1.5 0 0 1 14 5.5v5a1.5 1.5 0 0 1-1.5 1.5H8l-3 2.5V12h-.5A1.5 1.5 0 0 1 3 10.5Z"/><path d="m6.5 10 2-4.5 2 4.5M7.2 8.6h2.6"/><path d="M17 9h2.5A1.5 1.5 0 0 1 21 10.5v5a1.5 1.5 0 0 1-1.5 1.5H19v2.5L16 17h-4.5a1.5 1.5 0 0 1-1.5-1.5V14"/><path d="M13.5 12.5h5M16 11.3v1.2M14.6 12.5c.5 1.8 1.8 2.8 3.2 3M17.4 12.5c-.5 1.8-1.8 2.8-3.2 3"/></svg></span>Penerjemah</a>
+   <a href="#ai"><span class="av" style="--a:#5436c4;--b:#ece8fb" aria-hidden="true"><svg viewBox="0 0 24 24"><rect class="f" x="4" y="6" width="16" height="13" rx="3"/><path d="M12 3v3M9 11h.01M15 11h.01"/><path d="M9.5 15h5"/><path d="M2 12h2M20 12h2"/></svg></span>Proyek AI</a>
+  </div>
+ </div>
+</nav>
+
+<main class="w" id="isi">
+
+<article class="bf" id="cs">
+ <div class="bf-h"><span class="av" style="--a:#1f5fb8;--b:#e3f0ff" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="f" d="M3.5 13h2.5A1.5 1.5 0 0 1 7.5 14.5v3A1.5 1.5 0 0 1 6 19H5a1.5 1.5 0 0 1-1.5-1.5Z"/><path class="f" d="M20.5 13H18a1.5 1.5 0 0 0-1.5 1.5v3A1.5 1.5 0 0 0 18 19h1a1.5 1.5 0 0 0 1.5-1.5Z"/><path d="M3.5 15v-3a8.5 8.5 0 0 1 17 0v3"/><path d="M20.5 17.5c0 2-1.8 3-4 3H14"/><circle class="k" cx="13" cy="20.5" r="1.2"/></svg></span><div>
+  <p class="bf-k">Customer service</p>
+  <h2>Balas 5 email pelanggan toko online</h2>
+  <div class="bf-m"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>2–3 jam</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>Pemula</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg>Hasil: 5 email bahasa Inggris</span></div>
+ </div></div>
+ <div class="bf-g">
+  <div>
+   <section class="blk"><h3>Tujuannya</h3><p>Nunjukin kamu bisa balas pelanggan dalam bahasa Inggris dengan sopan, jelas, dan beneran nyelesaiin masalahnya. Ini yang paling dicari dari CS pemula.</p></section>
+   <section class="blk"><h3>Bahannya</h3>
+    <div class="mat">
+     <div class="mat-h"><b>5 email masuk · Pagi Tea Co. (toko contoh)</b><div class="mat-a"><button type="button" class="btn" data-copy="cs-mat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin</button></div></div>
+     <ol class="tk" id="cs-mat">
+      <li><b>#1 · Hannah</b>Hi, I ordered the Jasmine Green Tea sampler 12 days ago (order PT-20418) and the tracking hasn't moved since it left Jakarta. Is it lost? I need it for my mom's birthday next week.</li>
+      <li><b>#2 · Marco</b>I received Earl Grey instead of the Lemongrass Ginger I ordered. Order PT-20377. Do I need to send it back?</li>
+      <li><b>#3 · Priya</b>This is the second time my package arrived with a broken lid and tea all over the box. Honestly very disappointed. I want my money back.</li>
+      <li><b>#4 · Daniel</b>Is the Butterfly Pea tea caffeine-free? And how many cups does one 50g pouch make?</li>
+      <li><b>#5 · Leo</b>Your Instagram said the code NEWYEAR15 gives 15% off, but checkout says it's invalid. What's going on?</li>
+     </ol>
+     <div class="pol"><b>Aturan toko (biar jawabanmu ga ngarang):</b><ul>
+      <li>Kirim ke luar negeri butuh 7–14 hari kerja. Lewat 14 hari kerja, paket dianggap hilang dan dikirim ulang gratis.</li>
+      <li>Salah kirim barang: pelanggan ga perlu balikin, barang yang benar dikirim gratis.</li>
+      <li>Barang rusak: pelanggan pilih uang kembali penuh atau kirim ulang. Minta foto kerusakannya dulu.</li>
+      <li>Butterfly Pea bebas kafein. Satu kemasan 50 g cukup buat sekitar 25 cangkir.</li>
+      <li>Kode NEWYEAR15 baru berlaku 1 Januari, minimal belanja $30.</li>
+     </ul></div>
+    </div>
+   </section>
+   <section class="blk"><h3>Yang kamu bikin</h3><ul class="out">
+    <li>5 email balasan bahasa Inggris, masing-masing paling banyak 120 kata.</li>
+    <li>Satu tabel kecil: nomor email, jenis masalah, solusi yang kamu kasih, dan perlu dicek tim lain atau ga.</li>
+   </ul></section>
+  </div>
+  <div>
+   <section class="blk"><h3>Langkahnya</h3><ol class="ls" data-k="cs">
+    <li><label><input type="checkbox"><span>Baca kelima email dulu, terus urutin dari yang paling mendesak.</span></label></li>
+    <li><label><input type="checkbox"><span>Kasih label jenis masalah tiap email: pengiriman, salah barang, komplain, pertanyaan produk, atau promo.</span></label></li>
+    <li><label><input type="checkbox"><span>Tulis balasan: sapa pakai nama, minta maaf kalau memang salah toko, kasih solusi yang jelas, tutup dengan langkah berikutnya.</span></label></li>
+    <li><label><input type="checkbox"><span>Boleh pakai AI buat draft pertama, tapi edit sendiri biar ga kaku dan cocok sama aturan toko.</span></label></li>
+    <li><label><input type="checkbox"><span>Baca ulang, cek grammar, dan pastiin ga ada janji yang ga ada di aturan toko.</span></label></li>
+   </ol><p class="prog" aria-live="polite"></p></section>
+   <section class="blk"><h3>Alatnya</h3><div class="tl"><span>Google Docs</span><span>Grammarly (gratis)</span><span>ChatGPT, Claude, atau Gemini buat draft</span></div></section>
+   <section class="blk"><h3>Pajang di CV</h3><div class="cv">
+    <p>Simpan di Google Docs, atur aksesnya jadi "siapa saja yang punya link bisa melihat", terus tempel link-nya di bagian Projects. Contoh kalimatnya:</p>
+    <span class="cvl" id="cs-cv">Customer Support Practice Project: wrote 5 English email replies for a sample online tea shop (shipping delay, wrong item, damaged goods, product question, promo code), following a written store policy.</span>
+    <button type="button" class="btn" data-copy="cs-cv"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin kalimat</button>
+   </div></section>
+  </div>
+ </div>
+</article>
+
+<article class="bf" id="admin">
+ <div class="bf-h"><span class="av" style="--a:#16707f;--b:#e4f4f7" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="f" d="M16 4h1a2 2 0 0 1 2 2v13a2 2 0 0 1-2 2H7a2 2 0 0 1-2-2V6a2 2 0 0 1 2-2h1"/><rect x="8" y="2.5" width="8" height="3.5" rx="1"/><path d="m8.8 13.2 2.2 2.2 4.2-4.4"/></svg></span><div>
+  <p class="bf-k">Admin & virtual assistant</p>
+  <h2>Rapiin data pesanan yang berantakan</h2>
+  <div class="bf-m"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>2–3 jam</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>Pemula</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg>Hasil: spreadsheet + email laporan</span></div>
+ </div></div>
+ <div class="bf-g">
+  <div>
+   <section class="blk"><h3>Tujuannya</h3><p>Nunjukin kamu teliti, bisa pakai spreadsheet, dan bisa bikin ringkasan yang gampang dibaca atasan. Kerjaan kayak gini sehari-hari banget buat admin dan VA.</p></section>
+   <section class="blk"><h3>Bahannya</h3>
+    <div class="mat">
+     <div class="mat-h"><b>15 baris pesanan · format CSV</b><div class="mat-a"><button type="button" class="btn" data-copy="admin-mat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin</button><button type="button" class="btn" data-dl="admin-mat" data-name="pesanan-latihan.csv"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Unduh CSV</button></div></div>
+<pre id="admin-mat">tanggal,nama_pelanggan,kota,produk,jumlah,harga_satuan,status
+12/01/2026,budi santoso,Bandung,Teh Melati,2,Rp45.000,Lunas
+2026-12-01,SITI AMINAH,surabaya,Teh Jahe,1,45000,paid
+1 Des 2026,Andi Wijaya,,Teh melati,3,Rp 45.000,PAID
+02/12/2026,dewi lestari,Medan,Teh Sereh Jahe,1,Rp50.000,Belum bayar
+2026-12-02,Rizky Pratama,Jakarta,Teh Jahe,2,"45,000",lunas
+02/12/2026,dewi lestari,Medan,Teh Sereh Jahe,1,Rp50.000,Belum bayar
+3 Des 2026,Maya Putri,Yogyakarta,Teh Telang,4,Rp40.000,Lunas
+2026-12-03,agus salim,Makassar,Teh Telang ,1,40000,unpaid
+04/12/2026,Fitri Handayani,Denpasar,Teh Melati,1,Rp45.000,Lunas
+2026-12-04,HENDRA GUNAWAN,Semarang,Teh Sereh jahe,2,Rp 50.000,Paid
+5 Des 2026,Nur Aini,Malang,Teh Jahe,3,45.000,LUNAS
+2026-12-05,Yusuf Hakim,Palembang,Teh Telang,2,Rp40.000,belum
+06/12/2026,Rina Marlina,Bogor,Teh Melati,5,Rp45.000,Lunas
+2026-12-06,Dimas Arya,Bekasi,Teh Jahe,1,Rp45.000,
+07/12/2026,Lina Susanti,Tangerang,Teh Telang,2,Rp40.000,Lunas</pre>
+     <div class="pol"><b>Yang perlu kamu tahu:</b> semua pesanan terjadi tanggal 1–7 Desember 2026. Nama orangnya karangan, bukan data asli. Datanya sengaja dibikin berantakan: format tanggal campur, ada baris dobel, harga ditulis macam-macam, dan status bayar beda-beda tulisannya.</div>
+    </div>
+   </section>
+   <section class="blk"><h3>Yang kamu bikin</h3><ul class="out">
+    <li>Spreadsheet yang rapi: format tanggal sama, nama rapi, baris dobel dihapus, harga jadi angka, status cuma "Lunas" atau "Belum bayar".</li>
+    <li>Tab ringkasan: total penjualan, produk paling laku, dan daftar pesanan yang belum dibayar.</li>
+    <li>Email singkat bahasa Inggris ke atasan, isinya 3 temuan paling penting.</li>
+   </ul></section>
+  </div>
+  <div>
+   <section class="blk"><h3>Langkahnya</h3><ol class="ls" data-k="admin">
+    <li><label><input type="checkbox"><span>Unduh CSV-nya, terus buka di Google Sheets (File, Impor). Simpan data aslinya di tab terpisah.</span></label></li>
+    <li><label><input type="checkbox"><span>Rapiin satu kolom dulu sampai beres, baru pindah: tanggal, nama, kota, produk, harga, status.</span></label></li>
+    <li><label><input type="checkbox"><span>Hapus baris dobel. Di Google Sheets ada menu Data, Pembersihan data, Hapus duplikat.</span></label></li>
+    <li><label><input type="checkbox"><span>Tambah kolom total (jumlah × harga), terus bikin tab ringkasan pakai SUM dan COUNTIF, atau tabel pivot.</span></label></li>
+    <li><label><input type="checkbox"><span>Tulis email 3 poin. Boleh dibantu AI buat kalimatnya, tapi angkanya kamu yang cek sendiri.</span></label></li>
+   </ol><p class="prog" aria-live="polite"></p></section>
+   <section class="blk"><h3>Alatnya</h3><div class="tl"><span>Google Sheets</span><span>Gmail atau Google Docs</span><span>AI buat jelasin rumus yang bikin bingung</span></div></section>
+   <section class="blk"><h3>Pajang di CV</h3><div class="cv">
+    <p>Bagikan spreadsheet-nya dengan akses "bisa melihat", terus taruh link-nya di bagian Projects. Contoh kalimatnya:</p>
+    <span class="cvl" id="admin-cv">Admin Practice Project: cleaned a messy 15-row order sheet in Google Sheets (dates, duplicates, prices, payment status), built a summary tab with formulas, and wrote a 3-point email report.</span>
+    <button type="button" class="btn" data-copy="admin-cv"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin kalimat</button>
+   </div></section>
+  </div>
+ </div>
+</article>
+
+<article class="bf" id="desain">
+ <div class="bf-h"><span class="av" style="--a:#b4235a;--b:#fde7ef" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="f" d="M11 3.5c-4.7 0-8 3.2-8 7.2S6.3 18 10.6 18c1 0 1.5-.8 1.1-1.6l-.3-.6c-.4-.8.2-1.8 1.1-1.8h1.6c2.6 0 4.4-1.8 4.4-4.3 0-3.4-3.3-6.2-7.5-6.2Z"/><circle class="k" cx="7" cy="10.2" r="1.1"/><circle class="k" cx="9.2" cy="6.8" r="1.1"/><circle class="k" cx="13" cy="6.7" r="1.1"/><path d="m21 11.5-6.3 6.3"/><path class="k" d="M14.7 17.8c-.9-.9-2.4-.6-2.9.6-.4 1-.3 2-1.6 2.8 2.2.4 4.6-.3 4.8-1.8.1-.6 0-1.1-.3-1.6Z"/></svg></span><div>
+  <p class="bf-k">Desain</p>
+  <h2>Bikin 3 desain post Instagram dari brief klien</h2>
+  <div class="bf-m"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>3–4 jam</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>Pemula</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg>Hasil: 3 desain + alasan desainnya</span></div>
+ </div></div>
+ <div class="bf-g">
+  <div>
+   <section class="blk"><h3>Tujuannya</h3><p>Nunjukin kamu bisa ngikutin brief klien, bukan cuma bikin yang menurutmu bagus. Perekrut desain biasanya pengen lihat cara mikirnya juga, bukan hasil akhirnya aja.</p></section>
+   <section class="blk"><h3>Bahannya</h3>
+    <div class="mat">
+     <div class="mat-h"><b>Brief klien · Pagi Tea Co. (toko contoh)</b><div class="mat-a"><button type="button" class="btn" data-copy="desain-mat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin</button></div></div>
+     <ol class="tk" id="desain-mat">
+      <li><b>Merek</b>Pagi Tea Co., toko teh online yang jual ke luar negeri. Logo cukup tulisan "Pagi Tea Co." pakai huruf serif.</li>
+      <li><b>Target</b>Pekerja muda umur 22–30 tahun yang suka minum teh sambil kerja.</li>
+      <li><b>Kesan</b>Hangat, tenang, ga ramai.</li>
+      <li><b>Warna</b>Hijau tua #2F4A3A, krem #F4EBDD, aksen oranye #E07A3F.</li>
+      <li><b>Yang dibutuhin</b>3 post feed ukuran 1080 × 1350: (1) kenalin produk baru Lemongrass Ginger, (2) promo "Buy 2 get 1 free" sampai 31 Desember, (3) tips "3 ways to brew tea that isn't bitter". Teksnya bahasa Inggris.</li>
+     </ol>
+    </div>
+   </section>
+   <section class="blk"><h3>Yang kamu bikin</h3><ul class="out">
+    <li>3 desain post dalam format PNG.</li>
+    <li>Penjelasan singkat 3–5 kalimat: kenapa pilih tata letak, huruf, dan warna itu.</li>
+    <li>Foto sketsa kasarmu, buat nunjukin prosesnya.</li>
+   </ul></section>
+  </div>
+  <div>
+   <section class="blk"><h3>Langkahnya</h3><ol class="ls" data-k="desain">
+    <li><label><input type="checkbox"><span>Kumpulin 5–10 referensi di Pinterest, simpan di satu board.</span></label></li>
+    <li><label><input type="checkbox"><span>Bikin sketsa kasar dulu di kertas, 2 pilihan buat tiap post.</span></label></li>
+    <li><label><input type="checkbox"><span>Kerjain di Canva atau Figma, pakai persis warna dari brief.</span></label></li>
+    <li><label><input type="checkbox"><span>Fotonya pakai foto gratis dari Unsplash atau Pexels, atau bikin pakai AI terus dirapiin.</span></label></li>
+    <li><label><input type="checkbox"><span>Cek di layar HP: tulisannya kebaca ga, promonya langsung kelihatan ga.</span></label></li>
+    <li><label><input type="checkbox"><span>Tulis alasan desainmu, singkat aja.</span></label></li>
+   </ol><p class="prog" aria-live="polite"></p></section>
+   <section class="blk"><h3>Alatnya</h3><div class="tl"><span>Canva (gratis)</span><span>Figma (gratis)</span><span>Unsplash, Pexels</span><span>AI buat ide dan hapus latar foto</span></div></section>
+   <section class="blk"><h3>Pajang di portofolio</h3><div class="cv">
+    <p>Susun jadi satu cerita di Behance atau satu folder Google Drive: brief, sketsa, hasil akhir. Contoh kalimat buat CV:</p>
+    <span class="cvl" id="desain-cv">Social Media Design Practice Project: designed 3 Instagram posts for a sample tea brand from a written brief (brand colors, audience, 1080×1350 format), with sketches and a short design rationale.</span>
+    <button type="button" class="btn" data-copy="desain-cv"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin kalimat</button>
+   </div></section>
+  </div>
+ </div>
+</article>
+
+<article class="bf" id="penerjemah">
+ <div class="bf-h"><span class="av" style="--a:#1c7a4a;--b:#e6f6ee" aria-hidden="true"><svg viewBox="0 0 24 24"><path class="f" d="M3 5.5A1.5 1.5 0 0 1 4.5 4h8A1.5 1.5 0 0 1 14 5.5v5a1.5 1.5 0 0 1-1.5 1.5H8l-3 2.5V12h-.5A1.5 1.5 0 0 1 3 10.5Z"/><path d="m6.5 10 2-4.5 2 4.5M7.2 8.6h2.6"/><path d="M17 9h2.5A1.5 1.5 0 0 1 21 10.5v5a1.5 1.5 0 0 1-1.5 1.5H19v2.5L16 17h-4.5a1.5 1.5 0 0 1-1.5-1.5V14"/><path d="M13.5 12.5h5M16 11.3v1.2M14.6 12.5c.5 1.8 1.8 2.8 3.2 3M17.4 12.5c-.5 1.8-1.8 2.8-3.2 3"/></svg></span><div>
+  <p class="bf-k">Penerjemah</p>
+  <h2>Terjemahin halaman FAQ aplikasi ke bahasa Indonesia</h2>
+  <div class="bf-m"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>2–3 jam</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>Pemula</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg>Hasil: terjemahan + glosarium</span></div>
+ </div></div>
+ <div class="bf-g">
+  <div>
+   <section class="blk"><h3>Tujuannya</h3><p>Nunjukin terjemahanmu enak dibaca orang Indonesia, bukan kaku kayak terjemahan mesin. Di kerjaan lokalisasi, yang dinilai itu konsistensi istilah dan rasa bahasanya.</p></section>
+   <section class="blk"><h3>Bahannya</h3>
+    <div class="mat">
+     <div class="mat-h"><b>FAQ · Saku Budget (aplikasi contoh) · ±200 kata</b><div class="mat-a"><button type="button" class="btn" data-copy="penerjemah-mat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin</button></div></div>
+<pre id="penerjemah-mat">How do I add a new expense?
+Tap the + button at the bottom of the screen, enter the amount, pick a category, and tap Save. You can add a note or a photo of the receipt if you want.
+
+Can I use the app offline?
+Yes. Everything you add while offline is saved on your phone and syncs automatically the next time you're connected.
+
+How do I set a monthly budget?
+Go to Budget, tap Set budget, and choose how much you want to spend this month. We'll let you know when you've used 80% of it.
+
+Is my data safe?
+Your data is encrypted and we never sell it to third parties. You can export or delete all your data at any time from Settings.
+
+I forgot my password. What should I do?
+On the login screen, tap Forgot password and follow the link we send to your email. The link expires after 30 minutes.
+
+How do I cancel my subscription?
+You can cancel anytime from your App Store or Google Play account. You'll keep Premium features until the end of your billing period.</pre>
+    </div>
+   </section>
+   <section class="blk"><h3>Yang kamu bikin</h3><ul class="out">
+    <li>Terjemahan bahasa Indonesia untuk seluruh FAQ.</li>
+    <li>Glosarium 8–10 istilah, misalnya expense, budget, sync, billing period.</li>
+    <li>3 catatan singkat: kalimat yang strukturnya kamu ubah, dan kenapa.</li>
+   </ul></section>
+  </div>
+  <div>
+   <section class="blk"><h3>Langkahnya</h3><ol class="ls" data-k="penerjemah">
+    <li><label><input type="checkbox"><span>Baca semuanya dulu, terus tentuin gaya: aplikasinya buat anak muda, jadi pakai "kamu" atau "Anda"? Pilih satu dan konsisten.</span></label></li>
+    <li><label><input type="checkbox"><span>Bikin glosarium sebelum mulai nerjemahin, termasuk nama tombol (Save, Settings): diterjemahin atau dibiarin.</span></label></li>
+    <li><label><input type="checkbox"><span>Terjemahin. Boleh pakai draft AI, tapi tiap kalimat kamu yang putusin.</span></label></li>
+    <li><label><input type="checkbox"><span>Bandingin sama Google Translate, catat bagian yang mesin salah atau kaku.</span></label></li>
+    <li><label><input type="checkbox"><span>Baca keras-keras. Kalimat yang kedengeran aneh di mulut, ubah.</span></label></li>
+   </ol><p class="prog" aria-live="polite"></p></section>
+   <section class="blk"><h3>Alatnya</h3><div class="tl"><span>Google Docs</span><span>KBBI daring</span><span>Google Translate atau DeepL buat pembanding</span><span>AI buat draft</span></div></section>
+   <section class="blk"><h3>Pajang di CV</h3><div class="cv">
+    <p>Taruh teks asli dan terjemahannya berdampingan di satu dokumen, glosariumnya di bawah. Contoh kalimatnya:</p>
+    <span class="cvl" id="penerjemah-cv">Translation Practice Project (EN→ID): localized a 200-word FAQ for a sample budgeting app, with a 10-term glossary and notes on style decisions.</span>
+    <button type="button" class="btn" data-copy="penerjemah-cv"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin kalimat</button>
+   </div></section>
+  </div>
+ </div>
+</article>
+
+<article class="bf" id="ai">
+ <div class="bf-h"><span class="av" style="--a:#5436c4;--b:#ece8fb" aria-hidden="true"><svg viewBox="0 0 24 24"><rect class="f" x="4" y="6" width="16" height="13" rx="3"/><path d="M12 3v3M9 11h.01M15 11h.01"/><path d="M9.5 15h5"/><path d="M2 12h2M20 12h2"/></svg></span><div>
+  <p class="bf-k">Proyek AI (freelance)</p>
+  <h2>Nilai 4 jawaban AI pakai rubrik</h2>
+  <div class="bf-m"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>1–2 jam</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>Pemula</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg>Hasil: tabel nilai + alasan</span></div>
+ </div></div>
+ <div class="bf-g">
+  <div>
+   <section class="blk"><h3>Tujuannya</h3><p>Latihan kerjaan yang paling sering muncul di proyek AI: baca instruksi yang detail, nilai jawaban AI, terus jelasin alasannya dengan rapi dalam bahasa Inggris.</p></section>
+   <section class="blk"><h3>Bahannya</h3>
+    <div class="mat">
+     <div class="mat-h"><b>Perintah, 4 jawaban, dan rubrik</b><div class="mat-a"><button type="button" class="btn" data-copy="ai-mat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin</button></div></div>
+     <ol class="tk" id="ai-mat">
+      <li><b>Perintah ke AI</b>Explain to a 12-year-old why the sky is blue, in 3 sentences or fewer.</li>
+      <li><b>Jawaban A</b>Sunlight is made of many colors. When it hits the air, tiny bits of air scatter blue light more than other colors because blue travels in shorter waves. So blue light bounces all over the sky, and that's what we see.</li>
+      <li><b>Jawaban B</b>The sky is blue because it reflects the color of the ocean.</li>
+      <li><b>Jawaban C</b>Great question! The sky appears blue due to Rayleigh scattering, in which electromagnetic radiation interacts with particles much smaller than its wavelength. Scattering intensity is inversely proportional to the fourth power of the wavelength, so shorter wavelengths like blue scatter more. Violet scatters even more, but our eyes are more sensitive to blue. Sunsets are red for a related reason.</li>
+      <li><b>Jawaban D</b>Light from the sun bumps into the air, and the blue part gets bounced around the most. That's why the sky looks blue.</li>
+      <li><b>Rubrik, nilai 1–5</b>Benar: faktanya tepat. Ikut instruksi: paling banyak 3 kalimat dan cocok buat anak 12 tahun. Jelas: gampang dipahami.</li>
+     </ol>
+    </div>
+    <details class="hint"><summary>Udah selesai? Cek pemahamanmu</summary><p>Jawaban B salah fakta, itu mitos yang sering dipercaya orang. Jawaban C faktanya benar, tapi lebih dari 3 kalimat dan terlalu rumit buat anak 12 tahun. A dan D sama-sama bagus, bedanya di kelengkapan. Di proyek beneran ga ada kunci jawaban, yang dinilai itu alasanmu.</p></details>
+   </section>
+   <section class="blk"><h3>Yang kamu bikin</h3><ul class="out">
+    <li>Tabel nilai: 4 jawaban × 3 kriteria.</li>
+    <li>Alasan 1–2 kalimat bahasa Inggris buat tiap nilai.</li>
+    <li>Urutan dari jawaban terbaik ke terburuk, plus satu jawaban versi kamu sendiri.</li>
+   </ul></section>
+  </div>
+  <div>
+   <section class="blk"><h3>Langkahnya</h3><ol class="ls" data-k="ai">
+    <li><label><input type="checkbox"><span>Baca perintah dan rubriknya sampai habis sebelum mulai nilai.</span></label></li>
+    <li><label><input type="checkbox"><span>Nilai tiap kriteria terpisah, jangan langsung kasih nilai total.</span></label></li>
+    <li><label><input type="checkbox"><span>Fakta yang kamu ragukan, cek dulu di sumber terpercaya.</span></label></li>
+    <li><label><input type="checkbox"><span>Tulis alasannya, sebut bagian jawaban yang jadi dasar nilaimu.</span></label></li>
+    <li><label><input type="checkbox"><span>Urutin keempatnya, terus tulis jawaban versi terbaikmu.</span></label></li>
+   </ol><p class="prog" aria-live="polite"></p></section>
+   <section class="blk"><h3>Alatnya</h3><div class="tl"><span>Google Sheets atau Docs</span><span>Ensiklopedia atau situs sains buat cek fakta</span></div></section>
+   <section class="blk"><h3>Pajang di CV</h3><div class="cv">
+    <p>Taruh tabel dan alasanmu di satu dokumen. Pas daftar proyek AI, link ini bisa jadi contoh kerjaanmu. Contoh kalimatnya:</p>
+    <span class="cvl" id="ai-cv">AI Evaluation Practice Project: rated 4 AI responses against a 3-part rubric (accuracy, instruction following, clarity), wrote English justifications, and ranked the responses.</span>
+    <button type="button" class="btn" data-copy="ai-cv"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin kalimat</button>
+   </div></section>
+  </div>
+ </div>
+</article>
+
+<section class="tips">
+ <h2>Biar proyek latihanmu dilirik</h2>
+ <ol>
+  <li><b>Tulis jujur kalau ini latihan</b>Kasih label "Practice Project". Perekrut lebih ngehargain orang yang jujur dan inisiatif daripada yang ngaku-ngaku pernah pegang klien.</li>
+  <li><b>Satu link yang rapi</b>Kumpulin semua hasil di satu tempat, misalnya satu folder Google Drive atau satu halaman Notion. Cek dulu link-nya bisa dibuka orang lain.</li>
+  <li><b>Sebut di surat lamaran</b>Cukup satu kalimat: "I recently completed a practice project on…" lengkap dengan link-nya.</li>
+ </ol>
+</section>
+
+<p class="soon">Jalur lengkap per profesi lagi disiapin: peta belajar 30–60 hari, contoh CV, dan latihan interview.</p>
+
+</main>
+
+<footer>
+ <div class="w">Pagi Tea Co. dan Saku Budget itu merek contoh buat latihan, bukan perusahaan asli. Proyek latihan dari <a href="../">Remote Pertama</a>, oleh <a href="https://www.threads.com/@garanyatiga">@garanyatiga</a>.</div>
+</footer>
+
+<script>
+{
+document.documentElement.classList.add('js');
+const $=s=>document.querySelector(s),$$=s=>[...document.querySelectorAll(s)];
+const ids=$$('.bf').map(b=>b.id);
+function show(id,scroll){if(!ids.includes(id))id=ids[0];$$('.bf').forEach(b=>b.classList.toggle('on',b.id===id));$$('#tabs a').forEach(a=>a.setAttribute('aria-current',a.hash==='#'+id));if(scroll)$('#isi').scrollIntoView({behavior:'smooth',block:'start'})}
+$('#tabs').addEventListener('click',e=>{const a=e.target.closest('a');if(!a)return;e.preventDefault();const id=a.hash.slice(1);history.replaceState(null,'','#'+id);show(id,true);a.scrollIntoView({block:'nearest',inline:'nearest'})});
+window.addEventListener('hashchange',()=>show(location.hash.slice(1),true));
+show(location.hash.slice(1),false);
+if(ids.includes(location.hash.slice(1)))setTimeout(()=>$('#isi').scrollIntoView({block:'start'}),0);
+const txt=el=>el.tagName==='OL'?[...el.children].map(li=>{const b=li.querySelector('b');return (b?b.textContent+'\n':'')+li.textContent.slice(b?b.textContent.length:0).trim()}).join('\n\n'):el.textContent;
+function flash(b,t){const o=b.innerHTML;b.classList.add('ok');b.lastChild.textContent=t;setTimeout(()=>{b.innerHTML=o;b.classList.remove('ok')},1600)}
+document.addEventListener('click',e=>{
+ const c=e.target.closest('[data-copy]');if(c){const s=txt(document.getElementById(c.dataset.copy));(navigator.clipboard?navigator.clipboard.writeText(s):Promise.reject()).then(()=>flash(c,'Tersalin'),()=>{const r=document.createRange();r.selectNodeContents(document.getElementById(c.dataset.copy));const g=getSelection();g.removeAllRanges();g.addRange(r);flash(c,'Tekan Ctrl+C')});return}
+ const d=e.target.closest('[data-dl]');if(d){const u=URL.createObjectURL(new Blob(['﻿'+document.getElementById(d.dataset.dl).textContent+'\n'],{type:'text/csv'}));const a=document.createElement('a');a.href=u;a.download=d.dataset.name;document.body.appendChild(a);a.click();a.remove();setTimeout(()=>URL.revokeObjectURL(u),1e3);flash(d,'Terunduh')}
+});
+const LK='rp-latihan';let P={};try{P=JSON.parse(localStorage.getItem(LK)||'{}')}catch(e){}
+$$('.ls').forEach(ol=>{const k=ol.dataset.k,box=[...ol.querySelectorAll('input')],pr=ol.nextElementSibling;
+ const upd=()=>{const n=box.filter(b=>b.checked).length;pr.textContent=n?(n===box.length?'Semua langkah selesai. Tinggal pajang di CV.':n+' dari '+box.length+' langkah selesai'):''};
+ box.forEach((b,i)=>{b.checked=!!(P[k]&&P[k][i]);b.addEventListener('change',()=>{P[k]=box.map(x=>x.checked);try{localStorage.setItem(LK,JSON.stringify(P))}catch(e){}upd()})});upd()});
+// Penghitung pengunjung GoatCounter, sama seperti halaman utama. Isi kodenya juga di sini.
+const GC='';
+if(GC&&location.hostname.endsWith('github.io')){const g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter=`https://${GC}.goatcounter.com/count`;document.head.appendChild(g)}
+}
+</script>
+</body>
+</html>
