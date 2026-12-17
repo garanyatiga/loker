@@ -737,7 +737,15 @@ main.w{padding-block:20px 8px;scroll-margin-top:120px}
 <a class="job" href="https://himalayas.app/companies/talent-insider/jobs/senior-brand-manager?utm_source=api" target="_blank" rel="noopener"><span></span><div><h3>Senior Brand Manager</h3><div class="meta"><span class="co">Talent Insider</span><span>Indonesia (remote)</span><span>Full time</span></div><div class="tags"><span class="tag">Marketing &amp; konten</span><span class="d">2026-10-25</span></div></div><div class="act"><span class="go">Lamar di situs asli</span><span class="src">via Himalayas</span></div></a>
 <a class="job" href="https://jobs.ashbyhq.com/oyster/0d6fef86-5e4b-4bca-aff7-8dd7ae2e0519" target="_blank" rel="noopener"><span></span><div><h3>Lead Partner Marketing Manager</h3><div class="meta"><span class="co">Oyster</span><span>Seluruh dunia</span><span>Full time</span></div><div class="tags"><span class="tag">Marketing &amp; konten</span><span class="d">2026-10-22</span></div></div><div class="act"><span class="go">Lamar di situs asli</span><span class="src">via Karier resmi Oyster</span></div></a>
 <!--/LIST--></div>
- <div class="cta"><div><b>Mau dikabari kalau ada lowongan baru?</b><span>Tiap minggu saya bagikan lowongan dan cerita kerja remote di Threads.</span></div><a class="cta-b" href="https://www.threads.com/@garanyatiga" target="_blank" rel="noopener">Follow @garanyatiga<i data-i="ext"></i></a></div>
+ <div class="cta"><div><b>Mau dikabari kalau ada lowongan baru?</b><span id="cta-s">Tiap minggu saya bagikan lowongan dan cerita kerja remote di Threads.</span></div><a class="cta-b" href="https://www.threads.com/@garanyatiga" target="_blank" rel="noopener">Follow @garanyatiga<i data-i="ext"></i></a>
+  <form class="nf" id="nf" novalidate hidden>
+   <label class="nf-l" for="nf-k">Email atau nomor WhatsApp</label>
+   <div class="nf-r"><input id="nf-k" type="text" inputmode="email" autocomplete="email" placeholder="nama@gmail.com atau 0812…" maxlength="80"><button type="submit" class="nf-b" id="nf-b">Kabari aku</button></div>
+   <fieldset class="nf-c"><legend>Lowongan apa yang kamu cari? <i>boleh lebih dari satu</i></legend><div id="nf-cs"></div></fieldset>
+   <p class="nf-m" id="nf-m" aria-live="polite"></p>
+   <p class="nf-n">Kontakmu cuma dipakai buat ngabarin lowongan baru, ga dibagikan ke siapa pun. Mau berhenti? Balas aja "stop".</p>
+  </form>
+ </div>
 </main>
 
 <style>
@@ -886,6 +894,26 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-
 .cta span{display:block;font-size:15px;opacity:.85;margin-top:4px}
 .cta-b{display:inline-flex;align-items:center;gap:8px;height:44px;padding:0 18px;border-radius:10px;background:#fff;color:#2a1b6b;font-weight:600;text-decoration:none;white-space:nowrap}
 .cta-b:hover{background:#efeafd}
+.nf{flex:1 1 100%;display:grid;gap:12px;margin-top:4px;padding-top:20px;border-top:1px solid rgb(255 255 255/.22)}
+.nf[hidden]{display:none}
+.nf-l,.nf-c legend{font:500 12px/16px var(--mono);text-transform:uppercase;letter-spacing:.05em;opacity:.85}
+.nf-c legend i{font-style:normal;text-transform:none;letter-spacing:0;font-family:Manrope,system-ui,sans-serif;opacity:.8;margin-left:6px}
+.nf-r{display:flex;gap:8px;flex-wrap:wrap}
+.nf-r input{flex:1 1 240px;height:46px;padding:0 14px;border-radius:10px;border:1px solid rgb(255 255 255/.35);background:rgb(255 255 255/.1);color:#fff;font:inherit;font-size:15px}
+.nf-r input::placeholder{color:rgb(255 255 255/.6)}
+.nf-r input:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.nf-b{height:46px;padding:0 20px;border-radius:10px;border:0;background:#fff;color:#2a1b6b;font:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.nf-b:hover{background:#efeafd}.nf-b[disabled]{opacity:.7;cursor:progress}
+.nf-c{border:0;margin:0;padding:0;display:grid;gap:8px}
+.nf-c div{display:flex;flex-wrap:wrap;gap:6px}
+.nf-c label{position:relative;display:inline-flex}
+.nf-c input{position:absolute;opacity:0;inset:0;margin:0;cursor:pointer}
+.nf-c span{display:inline-flex;align-items:center;height:32px;padding:0 12px;border-radius:8px;border:1px solid rgb(255 255 255/.35);font-size:13px;font-weight:600}
+.nf-c input:checked+span{background:#fff;color:#2a1b6b;border-color:#fff}
+.nf-c input:focus-visible+span{outline:2px solid #fff;outline-offset:2px}
+.nf-m{margin:0;font-size:14px;line-height:21px;font-weight:600}.nf-m:empty{display:none}
+.nf-n{margin:0;font-size:13px;line-height:20px;opacity:.8}
+.nf-ok{flex:1 1 100%;margin:4px 0 0;padding:14px 16px;border-radius:12px;background:rgb(255 255 255/.14);font-size:15px;line-height:23px}
 .safe{background:#17171c;color:#fff;padding:32px}
 .safe h2{color:#fff}
 .safe h2 .i{color:#b9a8f5}
@@ -1049,6 +1077,29 @@ if(INTERVIEW)$('pan-iv').hidden=false;
 function pan(){$('pang').innerHTML=PAN.map(p=>{const x=ILL[p.c]||ILL['Lainnya'];const n=A.filter(j=>j.cat===p.c).length;return `<article class="pc"><div class="pc-h"><span class="av" style="--a:#${x[0]};--b:#${x[1]}" aria-hidden="true"><svg viewBox="0 0 24 24">${x[2]}</svg></span><h3>${esc(p.c)}</h3></div><p>${esc(p.k)}</p><dl><div><dt>Skill dasar</dt><dd>${esc(p.s)}</dd></div><div><dt>Pakai AI buat</dt><dd>${esc(p.ai)}</dd></div><div><dt>Mulai dari</dt><dd>${esc(p.m)}</dd></div></dl><div class="pc-a">${n?`<button type="button" class="pc-b" data-go="${esc(p.c)}">Lihat ${n} lowongan${ic('down')}</button>`:''}${LATIHAN&&LT[p.c]?`<a class="pc-b" href="latihan/#${LT[p.c]}">Coba proyek latihan</a>`:''}</div></article>`}).join('')}
 $('pang').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;fid=false;$('f-id').setAttribute('aria-pressed','false');$('q').value='';setMode('all');cat=b.dataset.go;chips();draw();$('daftar').scrollIntoView({behavior:'smooth'})});
 // Penghitung pengunjung GoatCounter (tanpa cookie). Isi GC dengan kode akun, misalnya 'remotepertama'. Kosong = mati.
+// Form daftar notifikasi (Google Form milik garanyatiga). Kosong = form disembunyikan.
+// Isi dengan alamat formResponse dan nomor entry dari Google Form-nya.
+const NOTIF={url:'https://docs.google.com/forms/d/e/1FAIpQLSc_FVWtefjDKW7eoUO-6qrF7JF3krV6SkTgzKu1d9Pfe6ixZA/formResponse',kontak:'entry.818185919',kategori:'entry.1489312199'};
+if(NOTIF.url){
+ const f=$('nf'),cs=$('nf-cs'),m=$('nf-m'),k=$('nf-k');
+ cs.innerHTML=ORD.map(c=>`<label><input type="checkbox" value="${esc(c)}"><span>${esc(c)}</span></label>`).join('');
+ $('cta-s').textContent='Daftar di sini, nanti dikabari kalau ada lowongan baru yang cocok. Atau ikuti cerita kerja remote saya di Threads.';
+ f.hidden=false;
+ f.addEventListener('submit',async e=>{
+  e.preventDefault();
+  const v=k.value.trim(),em=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v),wa=/^(\+?62|0)8\d{7,12}$/.test(v.replace(/[\s.-]/g,''));
+  if(!em&&!wa){m.textContent='Tulis email atau nomor WhatsApp yang bener dulu ya.';k.focus();return}
+  const pick=[...cs.querySelectorAll('input:checked')].map(i=>i.value);
+  if(!pick.length){m.textContent='Pilih minimal satu jenis lowongan.';return}
+  const d=new URLSearchParams();d.append(NOTIF.kontak,v);pick.forEach(p=>d.append(NOTIF.kategori,p));
+  $('nf-b').disabled=true;m.textContent='';
+  try{
+   await fetch(NOTIF.url,{method:'POST',mode:'no-cors',body:d});
+   f.outerHTML='<p class="nf-ok" role="status">Makasih, kamu udah terdaftar. Nanti saya kabari kalau ada lowongan baru buat '+esc(pick.join(', '))+'.</p>';
+   if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'daftar-notif',title:'Daftar notifikasi',event:true});
+  }catch(err){$('nf-b').disabled=false;m.textContent='Belum kekirim. Cek internetmu, terus coba lagi.'}
+ });
+}
 const GC='remotepertama';
 if(GC&&location.hostname.endsWith('github.io')){const g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter=`https://${GC}.goatcounter.com/count`;document.head.appendChild(g)}
 fetch('data/jobs.json?v='+Date.now()).then(r=>r.json()).then(d=>{
