@@ -45,8 +45,8 @@
   "dl": 2288,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -64,8 +64,8 @@
   "level": "Senior",
   "dl": 2523,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 8 tahun"
+   "minta pengalaman 8 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:8 \"8+ years of direct experience\""
@@ -96,8 +96,8 @@
   "dl": 6562,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Midweight",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Midweight"
   ],
   "sig": [
    "tahun:2 \"2 years of work experience\""
@@ -167,8 +167,8 @@
   "dl": 6548,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:3 \"3 years' PQE in GMSLA, or equivalent experience\""
@@ -186,8 +186,8 @@
   "dl": 11418,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 10 tahun"
+   "minta pengalaman 10 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:10 \"10 years of relevant experience\"",
@@ -206,8 +206,8 @@
   "dl": 2971,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of full-cycle accounting experience\""
@@ -225,8 +225,8 @@
   "dl": 3890,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5 years of experience\"",
@@ -261,8 +261,8 @@
   "dl": 7363,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of Product Management experience\""
@@ -290,14 +290,12 @@
   "c": "Axiom",
   "src": "Jobicy",
   "u": "https://jobicy.com/jobs/149129-administrative-officer-legal-administrative-officer-financial-services-2",
-  "beg": false,
-  "why": "",
+  "beg": true,
+  "why": "Belum berpengalaman pun boleh, tapi perlu bahasa Inggris lancar.",
   "lama": true,
   "level": "Midweight",
   "dl": 6712,
-  "no": [
-   "level dari sumber: Midweight"
-  ],
+  "no": [],
   "sig": [
    "tahun:0 \"0-3 years of work experience\"",
    "inggris-lancar: \"n large amount of administrative tasks. Fluent English and able to read and write Chinese. Flu\""
@@ -382,8 +380,8 @@
   "dl": 5562,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"Experience: 3-5 years\"",
@@ -401,8 +399,8 @@
   "level": "Senior",
   "dl": 2997,
   "no": [
-   "level dari sumber: Senior",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": []
  },
@@ -417,8 +415,8 @@
   "level": "Mid-level",
   "dl": 2309,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -571,8 +569,8 @@
   "dl": 4369,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 8 tahun"
+   "minta pengalaman 8 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:8 \"8+ years applicable experience\""
@@ -584,7 +582,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/rmg-talent/jobs/performance-marketer-mainstream-consumer-subscription-app?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level), tapi perlu bahasa Inggris lancar.",
+  "why": "Ditandai entry level di lowongannya, tapi perlu bahasa Inggris lancar.",
   "lama": true,
   "level": "Entry-level",
   "dl": 2564,
@@ -620,8 +618,8 @@
   "dl": 4371,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 15 tahun"
+   "minta pengalaman 15 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:15 \"15+ years of experience\""
@@ -674,9 +672,9 @@
   "dl": 5540,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
    "minta pengalaman 3 tahun",
-   "minta bahasa Inggris setara penutur asli"
+   "minta bahasa Inggris setara penutur asli",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3 years of previous SaaS Sales or Account Management experie\"",
@@ -706,7 +704,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/mercor/jobs/game-annotator-fully-remote-upto-17-hr?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level).",
+  "why": "Ditandai entry level di lowongannya.",
   "lama": true,
   "level": "Entry-level",
   "dl": 2079,
@@ -759,8 +757,8 @@
   "level": "Senior",
   "dl": 9982,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:4 \"4+ years of experience\"",
@@ -826,8 +824,8 @@
   "level": "Mid-level",
   "dl": 2088,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years of professional experience\""
@@ -941,8 +939,8 @@
   "level": "Mid-level",
   "dl": 2422,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -955,7 +953,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/welocalize/jobs/korean-indonesian-lyric-translation-reviewer?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level), pakai bahasa Indonesia.",
+  "why": "Ditandai entry level di lowongannya, pakai bahasa Indonesia.",
   "lama": true,
   "level": "Entry-level",
   "dl": 1922,
@@ -976,8 +974,8 @@
   "dl": 5907,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 6 tahun"
+   "minta pengalaman 6 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:6 \"6-12 years of finance experience\""
@@ -1045,8 +1043,8 @@
   "level": "Mid-level",
   "dl": 2048,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years of experience\""
@@ -1077,8 +1075,8 @@
   "dl": 5884,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Manager",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Manager"
   ],
   "sig": [
    "tahun:3 \"3+ years of affiliate marketing/ business development experi\""
@@ -1128,8 +1126,8 @@
   "level": "Mid-level",
   "dl": 2654,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:5 \"5 years of translation experience\""
@@ -1146,8 +1144,8 @@
   "level": "Mid-level",
   "dl": 5025,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2-5 years of experience\"",
@@ -1160,7 +1158,7 @@
   "src": "Jobicy",
   "u": "https://jobicy.com/jobs/150371-graduate-hr-generalist-apac",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level).",
+  "why": "Ditandai entry level di lowongannya.",
   "lama": true,
   "level": "Entry-Level, Junior",
   "dl": 6268,
@@ -1186,7 +1184,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/mindrift/jobs/health-lab-test-results-freelance-document-data-contributor-8838138115?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level).",
+  "why": "Ditandai entry level di lowongannya.",
   "lama": true,
   "level": "Entry-level",
   "dl": 4794,
@@ -1220,8 +1218,8 @@
   "dl": 6952,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5-8 years of full-cycle recruitment experience\""
@@ -1269,8 +1267,8 @@
   "level": "Senior",
   "dl": 10678,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 6 tahun"
+   "minta pengalaman 6 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:6 \"6+ years of experience\""
@@ -1288,8 +1286,8 @@
   "dl": 4526,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:4 \"4 years of experience\""
@@ -1307,8 +1305,8 @@
   "dl": 4993,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3 years of relevant experience\"",
@@ -1327,8 +1325,8 @@
   "dl": 6802,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5-8 years of full-cycle recruitment experience\""
@@ -1346,8 +1344,8 @@
   "dl": 16257,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta bahasa Inggris setara penutur asli"
+   "minta bahasa Inggris setara penutur asli",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "inggris-lancar: \"and openness to learning from others.. Strong written and spoken English communication skills, including the abi\""
@@ -1364,8 +1362,8 @@
   "level": "Mid-level",
   "dl": 2217,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta bahasa Inggris setara penutur asli"
+   "minta bahasa Inggris setara penutur asli",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"Strong critical reading skills.. Native English fluency required.. Preferred. None specified..\""
@@ -1398,8 +1396,8 @@
   "dl": 2802,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"s concepts and mathematical formalism.. Excellent written English and ability to express complex ideas cl\""
@@ -1411,7 +1409,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/welo-global/jobs/bellatrix-english-indonesian-lyric-translation-reviewer?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level), pakai bahasa Indonesia, tapi perlu bahasa Inggris lancar.",
+  "why": "Ditandai entry level di lowongannya, pakai bahasa Indonesia, tapi perlu bahasa Inggris lancar.",
   "lama": true,
   "level": "Entry-level",
   "dl": 1925,
@@ -1529,8 +1527,8 @@
   "level": "Senior",
   "dl": 2220,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -1548,8 +1546,8 @@
   "level": "Director",
   "dl": 4670,
   "no": [
-   "level dari sumber: Director",
-   "minta pengalaman 11 tahun"
+   "minta pengalaman 11 tahun",
+   "level dari sumber: Director"
   ],
   "sig": [
    "tahun:11 \"11+ years progressive experience\""
@@ -1598,8 +1596,7 @@
   "level": "Mid-level",
   "dl": 2839,
   "no": [
-   "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level"
+   "judul senior/manajer/ahli"
   ],
   "sig": [
    "tahun:1 \"1 year of experience\"",
@@ -1612,7 +1609,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/mercor/jobs/language-specialist-fully-remote-upto-20-hr-part-time-374612355?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level), tapi perlu bahasa Inggris lancar.",
+  "why": "Ditandai entry level di lowongannya, tapi perlu bahasa Inggris lancar.",
   "lama": true,
   "level": "Entry-level",
   "dl": 2609,
@@ -1632,8 +1629,8 @@
   "level": "Mid-level",
   "dl": 2248,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -1728,8 +1725,8 @@
   "level": "Mid-level",
   "dl": 6521,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:4 \"4 to 7 years of demonstrated professional experience\""
@@ -1764,8 +1761,8 @@
   "dl": 10931,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 8 tahun"
+   "minta pengalaman 8 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:8 \"8+yrs human resources experience\""
@@ -1783,8 +1780,8 @@
   "dl": 7500,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 8 tahun"
+   "minta pengalaman 8 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:8 \"8+ years of experience\"",
@@ -1803,8 +1800,8 @@
   "dl": 4814,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:4 \"4+ years of experience\""
@@ -1852,8 +1849,8 @@
   "dl": 2213,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -1872,8 +1869,8 @@
   "dl": 2284,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -1902,7 +1899,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/telus-international-ai-inc/jobs/personalized-internet-assessor-indonesian-speakers-in-indonesia?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level), pakai bahasa Indonesia, tapi perlu bahasa Inggris lancar.",
+  "why": "Ditandai entry level di lowongannya, pakai bahasa Indonesia, tapi perlu bahasa Inggris lancar.",
   "lama": true,
   "level": "Entry-level",
   "dl": 4611,
@@ -1957,8 +1954,8 @@
   "dl": 7407,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 8 tahun"
+   "minta pengalaman 8 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:8 \"8 years of experience\"",
@@ -1977,8 +1974,8 @@
   "dl": 6067,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:3 \"3-7 years of B2B technology sales experience\""
@@ -2028,8 +2025,8 @@
   "level": "Mid-level",
   "dl": 4766,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:4 \"4+ years of relevant professional experience\"",
@@ -2175,8 +2172,8 @@
   "level": "Mid-level",
   "dl": 3675,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2 years' experience\""
@@ -2243,8 +2240,8 @@
   "level": "Mid-level",
   "dl": 2581,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"itten and verbal communication skills . Excellent proficiency in English . Start Date . February ; applications\""
@@ -2262,8 +2259,8 @@
   "dl": 12016,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 8 tahun"
+   "minta pengalaman 8 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:8 \"8+ years of communications experience\""
@@ -2311,8 +2308,8 @@
   "dl": 11479,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5 years of progressively responsible related experience\"",
@@ -2347,8 +2344,8 @@
   "dl": 6370,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 7 tahun"
+   "minta pengalaman 7 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:7 \"7-10+ years of product experience\"",
@@ -2382,8 +2379,8 @@
   "dl": 7327,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of experience\"",
@@ -2515,9 +2512,9 @@
   "dl": 7294,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
    "minta pengalaman 10 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:10 \"10 years of experience\"",
@@ -2536,8 +2533,8 @@
   "dl": 7131,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of experience\""
@@ -2554,8 +2551,8 @@
   "level": "Mid-level",
   "dl": 4002,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:5 \"5 - 2 years of experience\"",
@@ -2591,8 +2588,8 @@
   "level": "Mid-level",
   "dl": 2484,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years of professional experience\""
@@ -2628,8 +2625,8 @@
   "dl": 9394,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:3 \"3-5 years of direct and strong technical experience\""
@@ -2674,9 +2671,9 @@
   "level": "Mid-level",
   "dl": 7652,
   "no": [
-   "level dari sumber: Mid-level",
    "minta pengalaman 3 tahun",
-   "minta bahasa Inggris setara penutur asli"
+   "minta bahasa Inggris setara penutur asli",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of professional AV QC Technician experience\""
@@ -2762,8 +2759,7 @@
   "level": "Mid-level",
   "dl": 2938,
   "no": [
-   "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level"
+   "judul senior/manajer/ahli"
   ],
   "sig": [
    "tahun:1 \"1-2 years of hands on experience\"",
@@ -2799,8 +2795,8 @@
   "level": "Senior",
   "dl": 12702,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5 years of relevant experience\""
@@ -2828,7 +2824,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/babel-audio/jobs/indonesian-voice-actor-actress-pengisi-suara-berbahasa-indonesia-ai-traine?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level), pakai bahasa Indonesia.",
+  "why": "Ditandai entry level di lowongannya, pakai bahasa Indonesia.",
   "lama": true,
   "level": "Entry-level",
   "dl": 6608,
@@ -2849,8 +2845,8 @@
   "dl": 2561,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of experience\"",
@@ -2887,7 +2883,6 @@
   ],
   "sig": [
    "tahun:6 \"Experience: 0-6+ years\"",
-   "tanpa-pengalaman: \"generated content.. Prior AI evaluation experience is not required. Your professional knowledge, research\"",
    "inggris-lancar: \"ing regulatory and industry resources.. Excellent written English communication skills.. Strong attention\""
   ]
  },
@@ -2924,7 +2919,6 @@
   ],
   "sig": [
    "tahun:6 \"Experience: 0-6+ years\"",
-   "tanpa-pengalaman: \"generated content.. Prior AI evaluation experience is not required. Your professional knowledge, research\"",
    "inggris-lancar: \"ve references.. English Communication . Strong written English skills with the ability to clearly expl\""
   ]
  },
@@ -2974,8 +2968,8 @@
   "dl": 5836,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 10 tahun"
+   "minta pengalaman 10 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:10 \"experience (4 to 10 years\"",
@@ -3023,13 +3017,12 @@
   "level": "Mid-level",
   "dl": 14288,
   "no": [
-   "level dari sumber: Mid-level",
    "minta pengalaman 6 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:6 \"Experience: 0-6+ years\"",
-   "tanpa-pengalaman: \"-generated content. Prior AI evaluation experience is not required - your professional knowledge, research\"",
    "inggris-lancar: \"ve references. . English Communication: Strong written English skills, with the ability to clearly exp\""
   ]
  },
@@ -3045,8 +3038,8 @@
   "dl": 2608,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of experience\"",
@@ -3068,7 +3061,6 @@
   ],
   "sig": [
    "tahun:6 \"Experience: 0-6+ years\"",
-   "tanpa-pengalaman: \"generated content.. Prior AI evaluation experience is not required. Your professional knowledge, research\"",
    "inggris-lancar: \"sing authoritative government sources.. Excellent written English communication skills.. Strong attention\""
   ]
  },
@@ -3098,8 +3090,8 @@
   "level": "Senior",
   "dl": 3154,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3135,8 +3127,8 @@
   "dl": 3156,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3155,8 +3147,8 @@
   "dl": 3331,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3191,8 +3183,8 @@
   "level": "Mid-level",
   "dl": 2188,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"vanced theory into real-world solutions.English proficiency C1 and above with excellent writing skills\""
@@ -3209,8 +3201,8 @@
   "level": "Mid-level",
   "dl": 6191,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2-5 years of professional experience\""
@@ -3228,8 +3220,8 @@
   "dl": 3324,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3248,8 +3240,8 @@
   "dl": 3348,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3268,8 +3260,8 @@
   "dl": 3314,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3296,14 +3288,12 @@
   "c": "SEAhub Asia",
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/seahub-asia/jobs/customer-engagement-executives-9470722966?utm_source=api",
-  "beg": false,
-  "why": "",
+  "beg": true,
+  "why": "Cukup pengalaman 1 tahun, tapi perlu bahasa Inggris lancar.",
   "lama": false,
   "level": "Mid-level",
   "dl": 3544,
-  "no": [
-   "level dari sumber: Mid-level"
-  ],
+  "no": [],
   "sig": [
    "tahun:1 \"1 year of experience\"",
    "inggris-lancar: \"y , 5 days a week, with 2 rest days.. . Proficiency in English and Mandarin is required.. . Don't miss\""
@@ -3352,8 +3342,8 @@
   "level": "Senior",
   "dl": 3139,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3372,8 +3362,8 @@
   "dl": 3332,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3392,8 +3382,8 @@
   "dl": 7512,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2-5 years of professional experience\""
@@ -3411,8 +3401,8 @@
   "dl": 5024,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:3 \"3+ years of professional experience\"",
@@ -3446,8 +3436,8 @@
   "level": "Mid-level",
   "dl": 3349,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of professional experience\""
@@ -3465,8 +3455,8 @@
   "dl": 2896,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3479,7 +3469,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/wikimedia-foundation/jobs/legal-fellow-summer-2027?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level).",
+  "why": "Ditandai entry level di lowongannya.",
   "lama": true,
   "level": "Entry-level",
   "dl": 8561,
@@ -3515,8 +3505,8 @@
   "dl": 3143,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3534,8 +3524,8 @@
   "level": "Mid-level",
   "dl": 2347,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"rogramming, or mathematics is preferred.English proficiency C1 and above with excellent writing skills\""
@@ -3552,9 +3542,9 @@
   "level": "Senior",
   "dl": 3692,
   "no": [
-   "level dari sumber: Senior",
    "minta pengalaman 5 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of post-training clinical experience\"",
@@ -3573,8 +3563,8 @@
   "dl": 3073,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3593,8 +3583,8 @@
   "dl": 2909,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of professional experience\"",
@@ -3613,8 +3603,8 @@
   "dl": 3119,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:4 \"4+ years of professional experience\"",
@@ -3632,8 +3622,8 @@
   "level": "Senior",
   "dl": 3457,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3668,8 +3658,8 @@
   "dl": 3379,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3688,8 +3678,8 @@
   "dl": 3179,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3708,8 +3698,8 @@
   "dl": 5199,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional video editing experience\"",
@@ -3728,8 +3718,8 @@
   "dl": 3253,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3748,8 +3738,8 @@
   "dl": 3297,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3768,8 +3758,8 @@
   "dl": 3339,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -3782,14 +3772,12 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/sme-careers/jobs/ubuntu-linux-user-for-ai-data-training?utm_source=api",
   "beg": true,
-  "why": "Nggak perlu pengalaman.",
+  "why": "Ditandai entry level di lowongannya.",
   "lama": true,
   "level": "Entry-level",
   "dl": 2755,
   "no": [],
-  "sig": [
-   "tanpa-pengalaman: \"eded for the project. While advanced AI experience is not required, you should be tech-savvy, reliable, ca\""
-  ]
+  "sig": []
  },
  {
   "t": "3D Artist - MacBook Expert",
@@ -3803,8 +3791,8 @@
   "dl": 3419,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2-3 years of relevant experience\""
@@ -3831,7 +3819,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/mercor/jobs/ai-assistant-user-experience-rater-ai-trainer?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level).",
+  "why": "Ditandai entry level di lowongannya.",
   "lama": true,
   "level": "Entry-level",
   "dl": 2077,
@@ -3911,8 +3899,8 @@
   "dl": 3130,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"concepts and mathematical formalism. . Excellent written English and ability to express complex ideas cl\""
@@ -3961,8 +3949,8 @@
   "dl": 3207,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": []
  },
@@ -3978,8 +3966,8 @@
   "dl": 6688,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of relevant marketing experience\"",
@@ -3998,8 +3986,8 @@
   "dl": 3298,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": []
  },
@@ -4031,8 +4019,8 @@
   "dl": 2359,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of experience\""
@@ -4086,8 +4074,8 @@
   "level": "Senior",
   "dl": 3358,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -4155,8 +4143,8 @@
   "dl": 3156,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -4208,8 +4196,8 @@
   "level": "Senior",
   "dl": 3452,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -4227,8 +4215,8 @@
   "level": "Mid-level",
   "dl": 1853,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years of experience\""
@@ -4313,8 +4301,8 @@
   "dl": 2757,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 8 tahun"
+   "minta pengalaman 8 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:8 \"8+ years of direct experience\""
@@ -4491,8 +4479,8 @@
   "dl": 3008,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"and biomedical research methodology. . Excellent written English and ability to express complex ideas cl\""
@@ -4510,9 +4498,9 @@
   "dl": 2666,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
    "minta pengalaman 2 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years of experience\""
@@ -4530,8 +4518,8 @@
   "dl": 3174,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"cal theory, and comparative analysis. . Excellent written English and ability to express complex ideas cl\""
@@ -4562,8 +4550,8 @@
   "dl": 3233,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "indonesia: \"related field - ongoing or completed. . Native or near-native fluency in Indonesian and business-level written English . .\""
@@ -4581,8 +4569,8 @@
   "dl": 3296,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of professional experience\"",
@@ -4602,8 +4590,8 @@
   "dl": 3261,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -4621,8 +4609,8 @@
   "level": "Mid-level",
   "dl": 3669,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years of professional experience\""
@@ -4640,8 +4628,8 @@
   "dl": 4370,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:3 \"3+ years of professional experience\"",
@@ -4660,8 +4648,8 @@
   "dl": 3421,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -4694,8 +4682,8 @@
   "level": "Senior",
   "dl": 3517,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\"",
@@ -4732,8 +4720,8 @@
   "dl": 10921,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of experience\""
@@ -4766,8 +4754,8 @@
   "dl": 7129,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5 years of relevant experience\"",
@@ -4785,8 +4773,8 @@
   "level": "Mid-level",
   "dl": 3485,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3 to 4 years of hands-on database administration experience\""
@@ -4804,8 +4792,8 @@
   "dl": 3457,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2-3 years of relevant experience\""
@@ -4839,8 +4827,8 @@
   "dl": 2935,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": []
  },
@@ -4856,8 +4844,8 @@
   "dl": 2605,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of professional accounting experience\""
@@ -4890,8 +4878,8 @@
   "level": "Mid-level",
   "dl": 2360,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of professional experience\""
@@ -4954,8 +4942,8 @@
   "dl": 3087,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant industry R&D experience\""
@@ -5066,8 +5054,8 @@
   "level": "Mid-level",
   "dl": 2877,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta bahasa Inggris setara penutur asli"
+   "minta bahasa Inggris setara penutur asli",
+   "level dari sumber: Mid-level"
   ],
   "sig": []
  },
@@ -5083,8 +5071,8 @@
   "dl": 2912,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"ms design , and/or machine learning . . Excellent written English and ability to express complex ideas cl\""
@@ -5102,8 +5090,8 @@
   "dl": 2950,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"ms design , and/or machine learning . . Excellent written English and ability to express complex ideas cl\""
@@ -5115,7 +5103,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/mercor/jobs/ai-assistant-user-experience-rater?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level).",
+  "why": "Ditandai entry level di lowongannya.",
   "lama": true,
   "level": "Entry-level",
   "dl": 2039,
@@ -5226,8 +5214,8 @@
   "dl": 3173,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": []
  },
@@ -5242,9 +5230,9 @@
   "level": "Mid-level",
   "dl": 3007,
   "no": [
-   "level dari sumber: Mid-level",
    "minta pengalaman 3 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of machine learning research experience\""
@@ -5365,8 +5353,8 @@
   "dl": 3222,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta bahasa Inggris setara penutur asli"
+   "minta bahasa Inggris setara penutur asli",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \".. Qualifications. . Must-Have . Native fluency in English and Portuguese (global, excluding Brazi\""
@@ -5401,8 +5389,8 @@
   "level": "Mid-level",
   "dl": 3314,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta bahasa Inggris setara penutur asli"
+   "minta bahasa Inggris setara penutur asli",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"Required: English & Malayalam . Native fluency in English and Malayalam is required. . Strong jud\""
@@ -5419,8 +5407,8 @@
   "level": "Mid-level",
   "dl": 3062,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta bahasa Inggris setara penutur asli"
+   "minta bahasa Inggris setara penutur asli",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \".. Qualifications. . Must-Have . Native fluency in English and Vietnamese . . Prior red teaming ex\""
@@ -5437,8 +5425,8 @@
   "level": "Mid-level",
   "dl": 2429,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta bahasa Inggris setara penutur asli"
+   "minta bahasa Inggris setara penutur asli",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \", or socio-technical probing. . Native fluency in English and Tamil . . Strong communication skil\""
@@ -5455,8 +5443,8 @@
   "level": "Mid-level",
   "dl": 2936,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta bahasa Inggris setara penutur asli"
+   "minta bahasa Inggris setara penutur asli",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"t-Have . Fluent Language Skills: Native fluency in English & Thai . . Prior red teaming experience\""
@@ -5473,8 +5461,8 @@
   "level": "Mid-level",
   "dl": 3087,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta bahasa Inggris setara penutur asli"
+   "minta bahasa Inggris setara penutur asli",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \".. Qualifications. . Must-Have . Native fluency in English and Portuguese (global, excluding Brazi\""
@@ -5570,8 +5558,8 @@
   "dl": 3132,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "inggris-menengah: \"aTeX , Python , SymPy , and Jupyter . . English at B2 or above , including written reasoning.\""
@@ -5607,9 +5595,9 @@
   "dl": 2993,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
    "minta pengalaman 3 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:3 \"3+ years of post-training experience\""
@@ -5661,8 +5649,8 @@
   "dl": 2148,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ Years Experience\""
@@ -5680,8 +5668,8 @@
   "dl": 3145,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"al concepts and formal proof writing. . Excellent written English and ability to express complex ideas cl\""
@@ -5699,8 +5687,8 @@
   "dl": 3031,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"al concepts and formal proof writing. . Excellent written English and ability to express complex ideas cl\""
@@ -5718,8 +5706,8 @@
   "dl": 3069,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "inggris-lancar: \"al concepts and formal proof writing. . Excellent written English and ability to express complex ideas cl\""
@@ -5737,8 +5725,8 @@
   "dl": 3092,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"concepts and mathematical formalism. . Excellent written English and ability to express complex ideas cl\""
@@ -5756,8 +5744,8 @@
   "dl": 3134,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"concepts and mathematical formalism. . Excellent written English and ability to express complex ideas cl\""
@@ -5775,8 +5763,8 @@
   "dl": 3176,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"concepts and mathematical formalism. . Excellent written English and ability to express complex ideas cl\""
@@ -5843,8 +5831,8 @@
   "dl": 3131,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": []
  },
@@ -5860,8 +5848,8 @@
   "dl": 3169,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": []
  },
@@ -5877,8 +5865,8 @@
   "dl": 3336,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-menengah: \"aTeX , Python , SymPy , and Jupyter . . English at B2 or above , including written reasoning.\""
@@ -5896,8 +5884,8 @@
   "dl": 4652,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": []
  },
@@ -5913,8 +5901,8 @@
   "dl": 4690,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": []
  },
@@ -5930,8 +5918,8 @@
   "dl": 2957,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": []
  },
@@ -5947,8 +5935,8 @@
   "dl": 2819,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of public accounting experience\""
@@ -5966,8 +5954,8 @@
   "dl": 2520,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -5986,8 +5974,8 @@
   "dl": 3355,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": []
  },
@@ -6055,8 +6043,8 @@
   "dl": 3213,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": []
  },
@@ -6072,8 +6060,8 @@
   "dl": 3779,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": []
  },
@@ -6089,8 +6077,8 @@
   "dl": 2444,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -6109,8 +6097,8 @@
   "dl": 3271,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "indonesia: \"related field - ongoing or completed. . Native or near-native fluency in Indonesian and business-level written English . .\""
@@ -6128,8 +6116,8 @@
   "dl": 3292,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"ntal design, and data interpretation. . Excellent written English and ability to express complex ideas cl\""
@@ -6147,8 +6135,8 @@
   "dl": 3393,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": []
  },
@@ -6179,9 +6167,9 @@
   "level": "Mid-level",
   "dl": 3410,
   "no": [
-   "level dari sumber: Mid-level",
    "minta pengalaman 3 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years post-residency clinical dermatology experience\"",
@@ -6216,8 +6204,8 @@
   "dl": 2515,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -6270,8 +6258,8 @@
   "dl": 3020,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"echanisms, and quantitative analysis. . Excellent written English and ability to express complex ideas cl\""
@@ -6289,8 +6277,8 @@
   "dl": 3259,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:2 \"2+ years of experience\""
@@ -6308,8 +6296,8 @@
   "dl": 3297,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years of experience\""
@@ -6326,8 +6314,8 @@
   "level": "Senior",
   "dl": 2758,
   "no": [
-   "level dari sumber: Senior",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": []
  },
@@ -6498,8 +6486,8 @@
   "dl": 2961,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"ms design , and/or machine learning . . Excellent written English and ability to express complex ideas cl\""
@@ -6517,8 +6505,8 @@
   "dl": 2999,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"ms design , and/or machine learning . . Excellent written English and ability to express complex ideas cl\""
@@ -6535,8 +6523,8 @@
   "level": "Senior",
   "dl": 2426,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -6571,8 +6559,8 @@
   "dl": 2463,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -6591,8 +6579,8 @@
   "dl": 2560,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -6611,9 +6599,9 @@
   "dl": 3078,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
    "minta pengalaman 5 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of hands-on database-engine internals experience\""
@@ -6631,9 +6619,9 @@
   "dl": 3116,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
    "minta pengalaman 5 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of hands-on database-engine internals experience\""
@@ -6650,8 +6638,8 @@
   "level": "Senior",
   "dl": 3372,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:3 \"3+ years post-residency clinical dermatology experience\"",
@@ -6766,8 +6754,8 @@
   "dl": 3155,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of full-time account-executive or B2B enterprise-sa\""
@@ -6802,8 +6790,8 @@
   "level": "Mid-level",
   "dl": 2736,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:5 \"5+ years of experience\""
@@ -6871,8 +6859,8 @@
   "dl": 2949,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:4 \"4+ years of practical experience\"",
@@ -6891,8 +6879,8 @@
   "dl": 2987,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:4 \"4+ years of practical experience\"",
@@ -6927,8 +6915,8 @@
   "dl": 2558,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -6947,8 +6935,8 @@
   "dl": 2650,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -6967,8 +6955,8 @@
   "dl": 2688,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -7003,8 +6991,8 @@
   "dl": 2583,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of experience\""
@@ -7040,8 +7028,8 @@
   "dl": 2396,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2 years of experience\""
@@ -7058,8 +7046,8 @@
   "level": "Mid-level",
   "dl": 2434,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2 years of experience\""
@@ -7086,7 +7074,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/mercor/jobs/fitness-data-collector-ai-trainer?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level).",
+  "why": "Ditandai entry level di lowongannya.",
   "lama": true,
   "level": "Entry-level",
   "dl": 2843,
@@ -7148,7 +7136,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/mercor/jobs/health-data-contributor-ai-trainer?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level).",
+  "why": "Ditandai entry level di lowongannya.",
   "lama": true,
   "level": "Entry-level",
   "dl": 2934,
@@ -7212,8 +7200,8 @@
   "dl": 2970,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-lancar: \"and biomedical research methodology. . Excellent written English and ability to express complex ideas cl\""
@@ -7231,8 +7219,8 @@
   "dl": 2478,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -7270,9 +7258,9 @@
   "dl": 2628,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
    "minta pengalaman 2 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years of experience\""
@@ -7290,8 +7278,8 @@
   "dl": 2429,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -7458,8 +7446,8 @@
   "dl": 2671,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": []
  },
@@ -7475,8 +7463,8 @@
   "dl": 2709,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": []
  },
@@ -7492,8 +7480,8 @@
   "dl": 4133,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": []
  },
@@ -7509,8 +7497,8 @@
   "dl": 4171,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": []
  },
@@ -7526,8 +7514,8 @@
   "dl": 3843,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years of professional actuarial experience\""
@@ -7545,8 +7533,8 @@
   "dl": 3881,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years of professional actuarial experience\""
@@ -7563,8 +7551,8 @@
   "level": "Mid-level",
   "dl": 3707,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years of professional experience\""
@@ -7630,8 +7618,8 @@
   "level": "Mid-level",
   "dl": 2238,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2 years of experience\""
@@ -7665,9 +7653,9 @@
   "dl": 3110,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
    "minta pengalaman 3 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of substantive, recent, hands-on finance experience\""
@@ -7685,8 +7673,8 @@
   "dl": 2505,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -7705,8 +7693,8 @@
   "dl": 2448,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -7725,8 +7713,8 @@
   "dl": 11806,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:4 \"4+ years of relevant legal experience\""
@@ -7744,8 +7732,8 @@
   "dl": 2474,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of relevant professional experience\"",
@@ -7813,8 +7801,8 @@
   "dl": 4933,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 7 tahun"
+   "minta pengalaman 7 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:7 \"7 years of product design experience\"",
@@ -7833,8 +7821,8 @@
   "dl": 5129,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 7 tahun"
+   "minta pengalaman 7 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:7 \"7 years of web product design experience\"",
@@ -8033,8 +8021,8 @@
   "level": "Mid-level",
   "dl": 4043,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2 years of hands-on SEO experience\"",
@@ -8052,8 +8040,8 @@
   "level": "Senior",
   "dl": 4438,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional experience\""
@@ -8070,8 +8058,8 @@
   "level": "Mid-level",
   "dl": 4920,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2-5 years of experience\""
@@ -8106,8 +8094,8 @@
   "level": "Mid-level",
   "dl": 2894,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"Experience: 1-2 years\""
@@ -8125,8 +8113,8 @@
   "dl": 7086,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3 years of project management or coordination experience\"",
@@ -8144,8 +8132,8 @@
   "level": "Senior",
   "dl": 6194,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5 years of sales experience\"",
@@ -8164,9 +8152,9 @@
   "dl": 6177,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
    "minta pengalaman 6 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:6 \"6 to 8 years of experience\""
@@ -8184,8 +8172,8 @@
   "dl": 6188,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of professional video editing experience\"",
@@ -8203,8 +8191,8 @@
   "level": "Mid-level",
   "dl": 5552,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:4 \"4+ years of experience\"",
@@ -8351,7 +8339,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/bjak/jobs/strategy-operations-associate?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level), tapi perlu bahasa Inggris lancar.",
+  "why": "Ditandai entry level di lowongannya, tapi perlu bahasa Inggris lancar.",
   "lama": true,
   "level": "Entry-level Mid-level",
   "dl": 4066,
@@ -8403,8 +8391,8 @@
   "dl": 3255,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior Manager",
-   "minta pengalaman 7 tahun"
+   "minta pengalaman 7 tahun",
+   "level dari sumber: Senior Manager"
   ],
   "sig": [
    "tahun:7 \"7+ years of software engineering experience\"",
@@ -8486,8 +8474,8 @@
   "level": "Mid-level",
   "dl": 10918,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2-3 years of experience\"",
@@ -8506,8 +8494,8 @@
   "dl": 7183,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:4 \"4 years of relevant experience\"",
@@ -8556,8 +8544,8 @@
   "level": "Mid-level",
   "dl": 3261,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:4 \"Experience: 2 to 4 years\"",
@@ -8585,7 +8573,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/telus-international-ai-inc/jobs/online-ad-rater-indonesian-speakers-in-indonesia-6830285389?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level), pakai bahasa Indonesia, tapi perlu bahasa Inggris lancar.",
+  "why": "Ditandai entry level di lowongannya, pakai bahasa Indonesia, tapi perlu bahasa Inggris lancar.",
   "lama": true,
   "level": "Entry-level",
   "dl": 6307,
@@ -8607,8 +8595,8 @@
   "dl": 4672,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 7 tahun"
+   "minta pengalaman 7 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:7 \"7 years of mobile app design experience\"",
@@ -8656,8 +8644,8 @@
   "level": "Mid-level",
   "dl": 5190,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years of experience\"",
@@ -8693,8 +8681,8 @@
   "dl": 6839,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of experience\"",
@@ -8712,9 +8700,9 @@
   "level": "Senior",
   "dl": 5687,
   "no": [
-   "level dari sumber: Senior",
    "minta pengalaman 6 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:6 \"6-8+ years of experience\"",
@@ -8732,8 +8720,8 @@
   "level": "Mid-level",
   "dl": 5632,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2-5 years of experience\"",
@@ -8751,8 +8739,8 @@
   "level": "Mid-level",
   "dl": 1369,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of research, investigative, analytical or similar e\"",
@@ -8789,8 +8777,8 @@
   "dl": 2497,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of experience\"",
@@ -8855,8 +8843,8 @@
   "level": "Mid-level",
   "dl": 6915,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of experience\""
@@ -8873,8 +8861,8 @@
   "level": "Mid-level",
   "dl": 2188,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years of hands-on experience\"",
@@ -8893,8 +8881,8 @@
   "dl": 8627,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5 years of experience\"",
@@ -8913,8 +8901,8 @@
   "dl": 8132,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5 years of experience\"",
@@ -8933,8 +8921,8 @@
   "dl": 3582,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3+ years of experience\"",
@@ -8953,8 +8941,8 @@
   "dl": 5887,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 7 tahun"
+   "minta pengalaman 7 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:7 \"7-10 years of proven experience\""
@@ -8965,14 +8953,12 @@
   "c": "Fountain Forward",
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/fountain-forward/jobs/ads-specialist-media-buyer?utm_source=api",
-  "beg": false,
-  "why": "",
+  "beg": true,
+  "why": "Cukup pengalaman 1 tahun, tapi perlu bahasa Inggris lancar.",
   "lama": true,
   "level": "Mid-level",
   "dl": 8317,
-  "no": [
-   "level dari sumber: Mid-level"
-  ],
+  "no": [],
   "sig": [
    "tahun:1 \"1+ years of experience\"",
    "inggris-lancar: \"n process must be completed in English. Fluent written and spoken English is required and will be evaluated. Appl\""
@@ -9017,7 +9003,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/kodland/jobs/apac-python?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level), tapi perlu bahasa Inggris lancar.",
+  "why": "Ditandai entry level di lowongannya, tapi perlu bahasa Inggris lancar.",
   "lama": true,
   "level": "Entry-level",
   "dl": 2540,
@@ -9037,8 +9023,8 @@
   "level": "Mid-level",
   "dl": 2412,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-menengah: \"y of project materials. . Requirements. B2 level in English. B2 level in target language. Master's\""
@@ -9055,8 +9041,8 @@
   "level": "Mid-level",
   "dl": 2341,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-menengah: \"y of project materials. . Requirements. B2 level in English. B2 level in target language. Master's\""
@@ -9073,8 +9059,8 @@
   "level": "Mid-level",
   "dl": 4776,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "inggris-menengah: \"y of project materials. . Requirements. B2 level in English. B2 level in target language. Master's\""
@@ -9109,8 +9095,8 @@
   "dl": 1410,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 10 tahun"
+   "minta pengalaman 10 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:10 \"10 years of experience\""
@@ -9128,8 +9114,8 @@
   "dl": 3053,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2 years of experience\""
@@ -9161,8 +9147,8 @@
   "level": "Mid-level",
   "dl": 2366,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2-4 years of experience\""
@@ -9199,8 +9185,8 @@
   "dl": 9279,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 8 tahun"
+   "minta pengalaman 8 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:8 \"8+ years of combined employment law experience\"",
@@ -9233,9 +9219,9 @@
   "level": "Mid-level",
   "dl": 3063,
   "no": [
-   "level dari sumber: Mid-level",
    "minta pengalaman 5 tahun",
-   "minta gelar/lisensi khusus"
+   "minta gelar/lisensi khusus",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:5 \"5 years of corporate experience\"",
@@ -9253,8 +9239,8 @@
   "level": "Mid-level",
   "dl": 5728,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2+ years in a client facing role. Direct experience\"",
@@ -9273,8 +9259,8 @@
   "dl": 9935,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5 years of product management experience\""
@@ -9324,8 +9310,8 @@
   "dl": 4328,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"Experience: 5+ years\""
@@ -9342,8 +9328,8 @@
   "level": "Mid-level",
   "dl": 4806,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2 years of experience\"",
@@ -9363,8 +9349,8 @@
   "dl": 3885,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:3 \"3 years of experience\"",
@@ -9383,8 +9369,8 @@
   "dl": 4565,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 8 tahun"
+   "minta pengalaman 8 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:8 \"8 - 10 year (s). Minimum Supervisory Experience\""
@@ -9434,8 +9420,8 @@
   "dl": 6318,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5-7 years of professional experience\""
@@ -9453,8 +9439,8 @@
   "dl": 8969,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of experience\""
@@ -9488,8 +9474,8 @@
   "level": "Mid-level",
   "dl": 5859,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:4 \"4-6 years' experience\"",
@@ -9524,8 +9510,8 @@
   "dl": 1406,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2-10 Year(s) of working experience\""
@@ -9558,8 +9544,8 @@
   "dl": 7010,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of sales experience\"",
@@ -9598,8 +9584,8 @@
   "dl": 7183,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:4 \"4 years of relevant experience\"",
@@ -9618,8 +9604,8 @@
   "dl": 13448,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:3 \"3+ years of experience\""
@@ -9637,8 +9623,8 @@
   "dl": 5762,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5 years of experience\""
@@ -9656,8 +9642,8 @@
   "dl": 9891,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of experience\""
@@ -9675,8 +9661,8 @@
   "dl": 3346,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 3 tahun"
+   "minta pengalaman 3 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:3 \"3-5 years of hands-on SEO experience\"",
@@ -9710,8 +9696,8 @@
   "dl": 6834,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5+ Years of Operations Experience\""
@@ -9774,7 +9760,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/bjak/jobs/business-operations-associate-2670618692?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level), tapi perlu bahasa Inggris lancar.",
+  "why": "Ditandai entry level di lowongannya, tapi perlu bahasa Inggris lancar.",
   "lama": true,
   "level": "Entry-level Mid-level",
   "dl": 4069,
@@ -9789,7 +9775,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/bjak/jobs/founder-s-associate-8690724190?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level), tapi perlu bahasa Inggris lancar.",
+  "why": "Ditandai entry level di lowongannya, tapi perlu bahasa Inggris lancar.",
   "lama": true,
   "level": "Entry-level Mid-level",
   "dl": 3935,
@@ -9930,8 +9916,8 @@
   "dl": 3560,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 6 tahun"
+   "minta pengalaman 6 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:6 \"6-15 years of B2B sales experience\""
@@ -9967,8 +9953,8 @@
   "dl": 1410,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5 years' experience\""
@@ -10004,8 +9990,8 @@
   "dl": 1849,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 15 tahun"
+   "minta pengalaman 15 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:15 \"15+ years of working experience\""
@@ -10023,8 +10009,8 @@
   "dl": 5522,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Mid-level Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of product management experience\"",
@@ -10061,8 +10047,8 @@
   "dl": 3132,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Senior",
-   "minta pengalaman 4 tahun"
+   "minta pengalaman 4 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:4 \"4 years' experience\"",
@@ -10081,8 +10067,8 @@
   "dl": 5524,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Mid-level Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of product management experience\"",
@@ -10100,8 +10086,8 @@
   "level": "Senior",
   "dl": 8425,
   "no": [
-   "level dari sumber: Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Senior"
   ],
   "sig": [
    "tahun:5 \"5 years of experience\"",
@@ -10119,8 +10105,8 @@
   "level": "Mid-level",
   "dl": 1433,
   "no": [
-   "level dari sumber: Mid-level",
-   "minta pengalaman 2 tahun"
+   "minta pengalaman 2 tahun",
+   "level dari sumber: Mid-level"
   ],
   "sig": [
    "tahun:2 \"2 years of US healthcare administrative experience\"",
@@ -10208,8 +10194,8 @@
   "dl": 5519,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Manager Director",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Manager Director"
   ],
   "sig": [
    "tahun:5 \"5+ years of product management experience\"",
@@ -10228,8 +10214,8 @@
   "dl": 5521,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Manager Director",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Manager Director"
   ],
   "sig": [
    "tahun:5 \"5+ years of product management experience\"",
@@ -10248,8 +10234,8 @@
   "dl": 5519,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Manager Director",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Manager Director"
   ],
   "sig": [
    "tahun:5 \"5+ years of product management experience\"",
@@ -10268,8 +10254,8 @@
   "dl": 5524,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Manager Director",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Manager Director"
   ],
   "sig": [
    "tahun:5 \"5+ years of product management experience\"",
@@ -10288,8 +10274,8 @@
   "dl": 5522,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Mid-level Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of product management experience\"",
@@ -10308,8 +10294,8 @@
   "dl": 5527,
   "no": [
    "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level Senior",
-   "minta pengalaman 5 tahun"
+   "minta pengalaman 5 tahun",
+   "level dari sumber: Mid-level Senior"
   ],
   "sig": [
    "tahun:5 \"5+ years of product management experience\"",
@@ -10357,8 +10343,7 @@
   "level": "Mid-level",
   "dl": 1152,
   "no": [
-   "judul senior/manajer/ahli",
-   "level dari sumber: Mid-level"
+   "judul senior/manajer/ahli"
   ],
   "sig": [
    "tahun:1 \"1-3 years of work experience\""
@@ -10441,7 +10426,7 @@
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/archipelago-international/jobs/account-receivable-officer?utm_source=api",
   "beg": true,
-  "why": "Ditulis untuk level pemula (entry level).",
+  "why": "Ditandai entry level di lowongannya.",
   "lama": true,
   "level": "Entry-level",
   "dl": 1487,
@@ -10453,14 +10438,12 @@
   "c": "MatchaTalent",
   "src": "Himalayas",
   "u": "https://himalayas.app/companies/matchatalent/jobs/hiring-partner-recruiter?utm_source=api",
-  "beg": false,
-  "why": "",
+  "beg": true,
+  "why": "Ada pelatihan.",
   "lama": false,
   "level": "Mid-level",
   "dl": 5257,
-  "no": [
-   "level dari sumber: Mid-level"
-  ],
+  "no": [],
   "sig": [
    "pelatihan: \"tion period. Recruitment onboarding and training provided. Access to MatchaTalent recruitment too\""
   ]
