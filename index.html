@@ -935,7 +935,6 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-
 .shm a:hover,.shm button:hover{background:var(--slate)}
 .shm .i{width:18px;height:18px;color:#5436c4}
 .jw:hover .sv{transform:translateY(-3px)}
-.mini{display:none}
 .pg{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:4px}
 .pg button{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 16px;border-radius:12px;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);font:600 15px/1 Manrope,system-ui,sans-serif;cursor:pointer;transition:background-color .15s var(--ease),color .15s var(--ease)}
 .pg button:hover:not(:disabled){background:var(--ink);color:var(--card)}
@@ -943,16 +942,6 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-
 .pg .i{width:18px;height:18px}
 .pg-n{flex:1;text-align:center;white-space:nowrap;font:500 14px/1 var(--mono);color:var(--ink);font-variant-numeric:tabular-nums}.pg-n i{font-style:normal;color:var(--mute);margin:0 4px}
 @media(max-width:600px){
-.list{gap:8px}
-.jw .job{grid-template-columns:40px minmax(0,1fr);align-items:center;gap:0 12px;padding:12px 60px 12px 12px;border-radius:14px}
-.jw .job .av{width:40px;height:40px;align-self:center}.jw .job .av svg{width:24px;height:24px}
-.jw .job h3{padding-right:0;font-size:15px;line-height:21px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
-.jw .job>div:not(.act){padding-right:0}
-.jw .job .meta,.jw .job .tags,.jw .job .act,.jw .sh,.jw .shm{display:none}
-.mini{display:block;margin-top:2px;font-size:13px;line-height:18px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
-.mini b{display:inline-block;margin-right:6px;padding:0 6px;border-radius:4px;font-size:11px;line-height:17px;font-weight:600;background:light-dark(#e3f6ea,#173a26);color:light-dark(#17723f,#8fe0b0)}
-.jw .sv{top:50%;right:10px;margin-top:-20px}
-.jw:hover .sv,.jw .job:hover{transform:none}
 .pg{gap:8px}.pg button{flex:none;padding:0 12px;font-size:14px;gap:4px}
 }
 @media(max-width:860px){.list{grid-template-columns:minmax(0,1fr)}}
@@ -969,7 +958,7 @@ let J=[];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let cats=['Semua'],cat='Semua',upd=null,fresh='',A=[],B=[],mode='beg';
 let fid=false,pg=0;
-const MQ=matchMedia('(max-width:600px)');const PER=()=>MQ.matches?6:10;
+const MQ=matchMedia('(max-width:600px)');const PER=()=>10;
 const SK='rp-simpan';let S=new Set();try{S=new Set(JSON.parse(localStorage.getItem(SK)||'[]'))}catch(e){}
 const saveS=()=>{try{localStorage.setItem(SK,JSON.stringify([...S]))}catch(e){}};
 const KURS=18400;
@@ -1034,7 +1023,7 @@ function draw(keep){
  $('res').textContent=r.length?`${r.length} lowongan ${mode==='beg'?'untuk pemula':mode==='sav'?'yang kamu simpan':'remote, semua level'}${cat!=='Semua'?' · '+cat:''}${fid?' · bahasa Indonesia':''}`:(mode==='sav'?'Belum ada yang disimpan':'Tidak ada hasil');
  const per=PER(),np=Math.ceil(r.length/per);if(pg>=np)pg=Math.max(0,np-1);
  $('list').innerHTML=r.length?r.slice(pg*per,pg*per+per).map(j=>`<div class="jw"><a class="job" href="${esc(j.u)}" target="_blank" rel="noopener" data-goatcounter-click="lamar-${esc(j.src.replace(/\W+/g,'-').toLowerCase())}">${av(j)}
-  <div><h3>${esc(j.t)}</h3><span class="mini">${fresh&&(j.f||j.d)>=fresh?'<b>Baru</b>':''}${esc([j.c,j.rp||j.sal].filter(Boolean).join(' · '))}</span>
+  <div><h3>${esc(j.t)}</h3>
    <div class="meta"><span class="co">${esc(j.c)}</span><span title="Bisa dilamar dari">${ic('globe')}${esc(j.geo)}</span>${j.type?`<span>${ic('clock')}${esc(TY[j.type]||j.type)}</span>`:''}${j.sal||j.rp?`<span title="Perkiraan dalam Rupiah, kurs ±Rp18.400 per dolar AS (11 Des 2026)">${ic('wallet')}${esc([j.sal,j.rp].filter(Boolean).join(' · '))}</span>`:''}</div>
    <div class="tags">${j.lv?`<span class="tag b">${ic('sprout')}${esc(j.lv)}</span>`:''}${j.id?`<span class="tag">${ic('lang')}Bahasa Indonesia</span>`:''}${fresh&&(j.f||j.d)>=fresh?'<span class="tag nw">Baru minggu ini</span>':''}<span class="tag">${ic(CI[j.cat])}${esc(j.cat)}</span><span class="d">${esc(fmt(j.d))}</span></div></div>
   <div class="act"><span class="go">Lamar di situs asli${ic('ext')}</span><span class="src">via ${esc(j.src)}</span></div></a><button type="button" class="sv" data-u="${esc(j.u)}" aria-pressed="${S.has(j.u)}" aria-label="Simpan lowongan ${esc(j.t)}" title="Simpan">${ic('bm')}</button><button type="button" class="sh" data-k="${esc(j.u)}" aria-expanded="false" aria-label="Bagikan lowongan ${esc(j.t)}" title="Bagikan">${ic('share')}</button></div>`).join('')+(np>1?`<nav class="pg" aria-label="Halaman lowongan"><button type="button" data-pg="-1"${pg?'':' disabled'}>${ic('left')}<span>Sebelumnya</span></button><span class="pg-n" aria-live="polite">${pg+1}<i>/</i>${np}</span><button type="button" data-pg="1"${pg<np-1?'':' disabled'}><span>Berikutnya</span>${ic('right')}</button></nav>`:'')
