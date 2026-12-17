@@ -260,13 +260,26 @@ async function wwr() {
 }
 
 // Sistem rekrutmen lain yang dipakai banyak perusahaan remote: Workable, SmartRecruiters, Recruitee.
+// Workable: coba endpoint widget dulu, lalu endpoint publik yang tertulis di help.workable.com.
+async function getJSONStatus(url) {
+  try {
+    const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' }, signal: AbortSignal.timeout(30000) });
+    return { status: r.status, j: r.ok ? await r.json().catch(() => null) : null };
+  } catch (e) { return { status: 'err ' + e.message, j: null }; }
+}
 async function workable(slug, name) {
-  const j = await getJSON(`https://apply.workable.com/api/v1/widget/accounts/${slug}`);
+  let res = await getJSONStatus(`https://apply.workable.com/api/v1/widget/accounts/${slug}`);
+  const tried = [res.status];
+  if (!res.j?.jobs) { await sleep(500); res = await getJSONStatus(`https://www.workable.com/api/accounts/${slug}`); tried.push(res.status); }
+  if (process.env.SUMBER_DEBUG) DEBUG['status:workable:' + slug] = tried;
+  const j = res.j;
   return (j?.jobs || []).map(x => {
     const locs = (x.locations || []).map(l => [l.city, l.region, l.country].filter(Boolean).join(', '));
     const loc = [x.country, ...locs].filter(Boolean).join(' | ');
     if (!x.telecommuting && !/remote|anywhere|worldwide/i.test(loc + ' ' + x.title)) return null;
-    return make({ title: x.title, company: name || j.name, geoText: loc, type: x.employment_type, date: x.published_on || x.created_at, url: x.url || x.shortlink, src: 'Karier resmi ' + (name || j.name), worldOk: true });
+    // Judul seperti "(global, remote)" atau "remote from anywhere" ikut dibaca sebagai lokasi, karena ditulis perusahaannya sendiri.
+    const titleGeo = /\b(global|globally|anywhere|worldwide|apac|asia|indonesia)\b/i.test(x.title) ? x.title : '';
+    return make({ title: x.title, company: name || j.name, geoText: [loc, titleGeo].filter(Boolean).join(' | '), type: x.employment_type, date: x.published_on || x.created_at, url: x.url || x.shortlink, src: 'Karier resmi ' + (name || j.name), worldOk: true });
   });
 }
 
