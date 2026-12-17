@@ -940,6 +940,26 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-
 .shm a:hover,.shm button:hover{background:var(--slate)}
 .shm .i{width:18px;height:18px;color:#5436c4}
 .jw:hover .sv{transform:translateY(-3px)}
+.mini{display:none}
+.pg{grid-column:1/-1;display:flex;align-items:center;justify-content:space-between;gap:12px;margin-top:4px}
+.pg button{display:inline-flex;align-items:center;gap:6px;height:44px;padding:0 16px;border-radius:12px;border:1.5px solid var(--ink);background:var(--card);color:var(--ink);font:600 15px/1 Manrope,system-ui,sans-serif;cursor:pointer;transition:background-color .15s var(--ease),color .15s var(--ease)}
+.pg button:hover:not(:disabled){background:var(--ink);color:var(--card)}
+.pg button:disabled{border-color:var(--line);color:var(--mute);cursor:default}
+.pg .i{width:18px;height:18px}
+.pg-n{font:500 14px/1 var(--mono);color:var(--ink);font-variant-numeric:tabular-nums}.pg-n i{font-style:normal;color:var(--mute)}
+@media(max-width:600px){
+.list{gap:8px}
+.jw .job{grid-template-columns:40px minmax(0,1fr);align-items:center;gap:0 12px;padding:12px 60px 12px 12px;border-radius:14px}
+.jw .job .av{width:40px;height:40px;align-self:center}.jw .job .av svg{width:24px;height:24px}
+.jw .job h3{padding-right:0;font-size:15px;line-height:21px;display:-webkit-box;-webkit-line-clamp:2;-webkit-box-orient:vertical;overflow:hidden}
+.jw .job>div:not(.act){padding-right:0}
+.jw .job .meta,.jw .job .tags,.jw .job .act,.jw .sh,.jw .shm{display:none}
+.mini{display:block;margin-top:2px;font-size:13px;line-height:18px;color:var(--sub);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
+.mini b{display:inline-block;margin-right:6px;padding:0 6px;border-radius:4px;font-size:11px;line-height:17px;font-weight:600;background:light-dark(#e3f6ea,#173a26);color:light-dark(#17723f,#8fe0b0)}
+.jw .sv{top:50%;right:10px;margin-top:-20px}
+.jw:hover .sv,.jw .job:hover{transform:none}
+.pg button{padding:0 12px}
+}
 @media(max-width:860px){.list{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.sv{top:12px;right:12px}.sh{top:58px;right:12px}.shm{top:104px;right:12px}.seg{flex:1 1 100%;overflow-x:auto}.seg button{flex:1 0 auto;padding:0 10px}}
 @media(max-width:600px){.job{padding:16px}.job .act{flex-direction:column;align-items:stretch}.job .act .src{order:1}.cta{padding:20px}}
@@ -953,7 +973,8 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-
 let J=[];
 const esc=s=>String(s).replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
 let cats=['Semua'],cat='Semua',upd=null,fresh='',A=[],B=[],mode='beg';
-let fid=false,lim=40;
+let fid=false,pg=0;
+const MQ=matchMedia('(max-width:600px)');const PER=()=>MQ.matches?6:10;
 const SK='rp-simpan';let S=new Set();try{S=new Set(JSON.parse(localStorage.getItem(SK)||'[]'))}catch(e){}
 const saveS=()=>{try{localStorage.setItem(SK,JSON.stringify([...S]))}catch(e){}};
 const KURS=18400;
@@ -986,6 +1007,8 @@ chat:'<path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/>',
 alert:'<path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/>',
 link:'<path d="M10 13a5 5 0 0 0 7.54.54l3-3a5 5 0 0 0-7.07-7.07l-1.72 1.71"/><path d="M14 11a5 5 0 0 0-7.54-.54l-3 3a5 5 0 0 0 7.07 7.07l1.71-1.71"/>',
 down:'<path d="M12 5v14"/><path d="m19 12-7 7-7-7"/>',
+left:'<path d="m15 18-6-6 6-6"/>',
+right:'<path d="m9 18 6-6-6-6"/>',
 bm:'<path d="m19 21-7-4-7 4V5a2 2 0 0 1 2-2h10a2 2 0 0 1 2 2v16z"/>',
 wa:'<path d="M3.5 20.5 5 16a8.5 8.5 0 1 1 3.2 3.2z"/><path d="M9 8.5c0 3.5 3 6.5 6.5 6.5l1-1.6-2-1-1 .9a5 5 0 0 1-2.8-2.8l.9-1-1-2z"/>',
 th:'<path d="M16.5 11.2c-.6-2.6-2.4-3.7-4.4-3.7-2.6 0-4.1 2-4.1 4.5s1.5 4.5 4.2 4.5c2.1 0 3.6-1.2 3.6-3 0-1.9-1.8-2.8-4-2.6-1.5.2-2.4 1-2.4 2 0 1.1 1 1.8 2.3 1.7 2.4-.2 3.1-2.3 3.1-4.6"/><path d="M20 12c0 5-3 8.5-8 8.5S4 17 4 12s3-8.5 8-8.5c3.4 0 5.8 1.6 7 4.3"/>',
@@ -1009,16 +1032,17 @@ const av=j=>{const l=j.src.startsWith('Karier resmi')&&LOGO[j.c];if(l)return `<s
 const fmt=d=>{const [y,m,dd]=d.split('-').map(Number);return new Date(y,m-1,dd).toLocaleDateString('id-ID',{day:'numeric',month:'short'})};
 const lvOf=t=>/intern|magang|trainee/i.test(t)?'Magang':/graduate|grad\b/i.test(t)?'Lulusan baru':/junior|entry|\bjr\b/i.test(t)?'Level pemula':'';
 function chips(){$('chips').innerHTML='<span class="cl">Bidang kerja</span>'+cats.map(c=>`<button type="button" data-c="${esc(c)}" aria-pressed="${c===cat}">${ic(CI[c])}${esc(c)}<span class="n">${c==='Semua'?J.length:J.filter(j=>j.cat===c).length}</span></button>`).join('')}
-function draw(more){
- if(!more)lim=40;
+function draw(keep){
+ if(!keep)pg=0;
  const q=$('q').value.trim().toLowerCase();
  const r=J.filter(j=>(cat==='Semua'||j.cat===cat)&&(!fid||j.id)&&(!q||(j.t+' '+j.c).toLowerCase().includes(q)));
  $('res').textContent=r.length?`${r.length} lowongan ${mode==='beg'?'untuk pemula':mode==='sav'?'yang kamu simpan':'remote, semua level'}${cat!=='Semua'?' · '+cat:''}${fid?' · bahasa Indonesia':''}`:(mode==='sav'?'Belum ada yang disimpan':'Tidak ada hasil');
- $('list').innerHTML=r.length?r.slice(0,lim).map(j=>`<div class="jw"><a class="job" href="${esc(j.u)}" target="_blank" rel="noopener" data-goatcounter-click="lamar-${esc(j.src.replace(/\W+/g,'-').toLowerCase())}">${av(j)}
-  <div><h3>${esc(j.t)}</h3>
+ const per=PER(),np=Math.ceil(r.length/per);if(pg>=np)pg=Math.max(0,np-1);
+ $('list').innerHTML=r.length?r.slice(pg*per,pg*per+per).map(j=>`<div class="jw"><a class="job" href="${esc(j.u)}" target="_blank" rel="noopener" data-goatcounter-click="lamar-${esc(j.src.replace(/\W+/g,'-').toLowerCase())}">${av(j)}
+  <div><h3>${esc(j.t)}</h3><span class="mini">${fresh&&(j.f||j.d)>=fresh?'<b>Baru</b>':''}${esc([j.c,j.rp||j.sal].filter(Boolean).join(' · '))}</span>
    <div class="meta"><span class="co">${esc(j.c)}</span><span title="Bisa dilamar dari">${ic('globe')}${esc(j.geo)}</span>${j.type?`<span>${ic('clock')}${esc(TY[j.type]||j.type)}</span>`:''}${j.sal||j.rp?`<span title="Perkiraan dalam Rupiah, kurs ±Rp18.400 per dolar AS (11 Des 2026)">${ic('wallet')}${esc([j.sal,j.rp].filter(Boolean).join(' · '))}</span>`:''}</div>
    <div class="tags">${j.lv?`<span class="tag b">${ic('sprout')}${esc(j.lv)}</span>`:''}${j.id?`<span class="tag">${ic('lang')}Bahasa Indonesia</span>`:''}${fresh&&(j.f||j.d)>=fresh?'<span class="tag nw">Baru minggu ini</span>':''}<span class="tag">${ic(CI[j.cat])}${esc(j.cat)}</span><span class="d">${esc(fmt(j.d))}</span></div></div>
-  <div class="act"><span class="go">Lamar di situs asli${ic('ext')}</span><span class="src">via ${esc(j.src)}</span></div></a><button type="button" class="sv" data-u="${esc(j.u)}" aria-pressed="${S.has(j.u)}" aria-label="Simpan lowongan ${esc(j.t)}" title="Simpan">${ic('bm')}</button><button type="button" class="sh" data-k="${esc(j.u)}" aria-expanded="false" aria-label="Bagikan lowongan ${esc(j.t)}" title="Bagikan">${ic('share')}</button></div>`).join('')+(r.length>lim?`<button type="button" class="morebtn" id="more">Tampilkan ${Math.min(40,r.length-lim)} lowongan lagi <span>(${r.length-lim} belum tampil)</span></button>`:'')
+  <div class="act"><span class="go">Lamar di situs asli${ic('ext')}</span><span class="src">via ${esc(j.src)}</span></div></a><button type="button" class="sv" data-u="${esc(j.u)}" aria-pressed="${S.has(j.u)}" aria-label="Simpan lowongan ${esc(j.t)}" title="Simpan">${ic('bm')}</button><button type="button" class="sh" data-k="${esc(j.u)}" aria-expanded="false" aria-label="Bagikan lowongan ${esc(j.t)}" title="Bagikan">${ic('share')}</button></div>`).join('')+(np>1?`<nav class="pg" aria-label="Halaman lowongan"><button type="button" data-pg="-1"${pg?'':' disabled'}>${ic('left')}<span>Sebelumnya</span></button><span class="pg-n" aria-live="polite">${pg+1} <i>dari</i> ${np}</span><button type="button" data-pg="1"${pg<np-1?'':' disabled'}><span>Berikutnya</span>${ic('right')}</button></nav>`:'')
  :`<div class="empty">${mode==='sav'&&!J.length?'Tekan ikon simpan di kartu lowongan, nanti muncul di sini. Tersimpan di browser ini aja, tanpa daftar.':'Belum ada lowongan yang cocok. Coba kata lain atau pilih bidang lain.'}</div>`;
 }
 const SITE='https://garanyatiga.github.io/loker/';
@@ -1046,9 +1070,10 @@ document.querySelectorAll('.links a').forEach(a=>a.insertAdjacentHTML('beforeend
 chips();
 $('chips').addEventListener('click',e=>{const t=e.target.closest('button');if(!t)return;cat=t.dataset.c;chips();draw()});
 $('q').addEventListener('input',()=>draw());
+MQ.addEventListener('change',()=>{if(A.length)draw(true)});
 $('m-beg').addEventListener('click',()=>setMode('beg'));$('m-all').addEventListener('click',()=>setMode('all'));$('m-sav').addEventListener('click',()=>setMode('sav'));
 const svCount=()=>{$('n-sav').textContent=A.filter(j=>S.has(j.u)).length};
-$('list').addEventListener('click',e=>{if(e.target.closest('#more')){lim+=40;draw(true);return}const h=e.target.closest('.sh');if(h){e.preventDefault();shareMenu(h);return}if(e.target.closest('.shm'))return;const b=e.target.closest('.sv');if(!b)return;e.preventDefault();const u=b.dataset.u;if(S.has(u))S.delete(u);else S.add(u);saveS();svCount();if(mode==='sav')setMode('sav');else b.setAttribute('aria-pressed',S.has(u))});
+$('list').addEventListener('click',e=>{const pb=e.target.closest('[data-pg]');if(pb){pg+=+pb.dataset.pg;draw(true);const t=$('daftar').getBoundingClientRect().top;if(t<0)$('daftar').scrollIntoView({behavior:'smooth'});return}const h=e.target.closest('.sh');if(h){e.preventDefault();shareMenu(h);return}if(e.target.closest('.shm'))return;const b=e.target.closest('.sv');if(!b)return;e.preventDefault();const u=b.dataset.u;if(S.has(u))S.delete(u);else S.add(u);saveS();svCount();if(mode==='sav')setMode('sav');else b.setAttribute('aria-pressed',S.has(u))});
 $('cekf').addEventListener('change',()=>{const f=new FormData($('cekf'));const a=[1,2,3,4,5].map(i=>f.get('q'+i));const n=a.filter(v=>v!==null).length;const y=a.filter(v=>v==='1').length;const r=$('cekr');let c,h;
  if(a[0]==='1'||a[1]==='1'){c='bad';h='<b>Ini hampir pasti penipuan</b>Perusahaan beneran ga pernah minta uang atau kode OTP dari pelamar. Jangan bayar dan jangan kirim apa pun lagi.'}
  else if(y>=2){c='bad';h='<b>Banyak tanda bahaya</b>Kemungkinan besar ini penipuan. Mending tinggalin dan cari lowongan lain.'}
