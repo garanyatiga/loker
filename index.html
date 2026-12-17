@@ -136,6 +136,8 @@ main.w{padding-block:20px 8px;scroll-margin-top:120px}
 .tags{display:flex;flex-wrap:wrap;align-items:center;gap:8px;margin-top:4px}
 .tag .i{width:14px;height:14px}
 .tag{display:inline-flex;align-items:center;gap:4px;font-size:12px;font-weight:500;line-height:20px;padding:0 8px;border-radius:4px;background:var(--slate);color:var(--sub)}
+.why{display:flex;align-items:flex-start;gap:6px;margin-top:2px;font-size:14px;line-height:20px;color:var(--ink)}
+.why .i{flex:none;margin-top:2px;color:var(--yi)}
 .tag.b{background:var(--y);color:var(--yi);border-radius:3px 7px 4px 6px/6px 3px 7px 4px}
 .d{font:400 12px/20px var(--mono);color:var(--mute)}
 .act{text-align:end}
@@ -881,7 +883,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-
 <section class="w faq">
  <h2>Pertanyaan yang sering muncul</h2>
  <details><summary>Lowongan di sini beneran bisa dilamar dari Indonesia?</summary><p>Iya. Yang ditampilkan cuma lowongan yang jelas menyebut Indonesia, Asia Pasifik (APAC), Asia Tenggara, atau terbuka global langsung dari halaman karier perusahaannya. Lowongan yang khusus untuk orang di negara lain dibuang.</p></details>
- <details><summary>Saya belum punya pengalaman, bisa ikut melamar?</summary><p>Bisa. Pilih tampilan "Ramah pemula" untuk melihat lowongan magang, lulusan baru, level junior, atau posisi yang tidak minta pengalaman panjang. Tetap baca syarat lengkapnya di halaman asli sebelum melamar.</p></details>
+ <details><summary>Saya belum punya pengalaman, bisa ikut melamar?</summary><p>Bisa. Pilih tampilan "Ramah pemula". Lowongan masuk ke sini hanya kalau isinya sendiri menunjukkan pemula boleh melamar: tidak perlu pengalaman, lulusan baru boleh, program magang atau trainee, level junior atau entry level, ada pelatihan, atau minta pengalaman paling lama 1 tahun. Lowongan yang minta pengalaman lebih dari 1 tahun, bahasa Inggris setara penutur asli, atau gelar dan lisensi khusus tidak masuk. Di tiap lowongan ada alasan singkatnya, diambil dari isi lowongan itu. Tetap baca syarat lengkapnya di halaman asli sebelum melamar.</p></details>
  <details><summary>Harus bisa bahasa Inggris?</summary><p>Kebanyakan perusahaan remote luar negeri pakai bahasa Inggris untuk kerja sehari-hari. Ga harus sempurna, yang penting bisa nulis dan ngobrol dengan jelas.</p></details>
  <details><summary>Seberapa sering lowongannya diperbarui?</summary><p>Otomatis tiap Senin pagi. Lowongan yang sudah lebih dari 60 hari dihapus supaya daftarnya tetap segar.</p></details>
  <details><summary>Apakah situs ini merekrut atau memungut biaya?</summary><p>Tidak. Remote Pertama cuma mengumpulkan info lowongan dan menautkan ke halaman aslinya. Gratis, tanpa daftar. Kalau ada yang minta bayaran atas nama lowongan, itu tanda penipuan.</p></details>
@@ -1048,6 +1050,7 @@ function draw(keep){
  $('list').innerHTML=r.length?r.slice(pg*per,pg*per+per).map(j=>`<div class="jw"><a class="job" href="${esc(j.u)}" target="_blank" rel="noopener" data-goatcounter-click="lamar-${esc(j.src.replace(/\W+/g,'-').toLowerCase())}">${av(j)}
   <div><h3>${esc(j.t)}</h3>
    <div class="meta"><span class="co">${esc(j.c)}</span><span title="Bisa dilamar dari">${ic('globe')}${esc(j.geo)}</span>${j.type?`<span>${ic('clock')}${esc(TY[j.type]||j.type)}</span>`:''}${j.sal||j.rp?`<span title="Perkiraan dalam Rupiah, kurs ±Rp18.400 per dolar AS (11 Des 2026)">${ic('wallet')}${esc([j.sal,j.rp].filter(Boolean).join(' · '))}</span>`:''}</div>
+   ${j.why?`<p class="why" title="Alasan diambil dari isi lowongan ini">${ic('sprout')}<span>${esc(j.why)}</span></p>`:''}
    <div class="tags">${j.lv?`<span class="tag b">${ic('sprout')}${esc(j.lv)}</span>`:''}${j.id?`<span class="tag">${ic('lang')}Bahasa Indonesia</span>`:''}${fresh&&(j.f||j.d)>=fresh?'<span class="tag nw">Baru minggu ini</span>':''}<span class="tag">${ic(CI[j.cat])}${esc(j.cat)}</span><span class="d">${esc(fmt(j.d))}</span></div></div>
   <div class="act"><span class="go">Lamar di situs asli${ic('ext')}</span><span class="src">via ${esc(j.src)}</span></div></a><button type="button" class="sv" data-u="${esc(j.u)}" aria-pressed="${S.has(j.u)}" aria-label="Simpan lowongan ${esc(j.t)}" title="Simpan">${ic('bm')}</button><button type="button" class="sh" data-k="${esc(j.u)}" aria-expanded="false" aria-label="Bagikan lowongan ${esc(j.t)}" title="Bagikan">${ic('share')}</button></div>`).join('')+(np>1?`<nav class="pg" aria-label="Halaman lowongan"><button type="button" data-pg="-1"${pg?'':' disabled'}>${ic('left')}<span>Sebelumnya</span></button><span class="pg-n" aria-live="polite">${pg+1}<i>/</i>${np}</span><button type="button" data-pg="1"${pg<np-1?'':' disabled'}><span>Berikutnya</span>${ic('right')}</button></nav>`:'')
  :`<div class="empty">${mode==='sav'&&!J.length?'Tekan ikon simpan di kartu lowongan, nanti muncul di sini. Tersimpan di browser ini aja, tanpa daftar.':'Belum ada lowongan yang cocok. Coba kata lain atau pilih bidang lain.'}</div>`;
@@ -1135,7 +1138,7 @@ if(NOTIF.url){
 const GC='remotepertama';
 if(GC&&location.hostname.endsWith('github.io')){const g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter=`https://${GC}.goatcounter.com/count`;document.head.appendChild(g)}
 fetch('data/jobs.json?v='+Date.now()).then(r=>r.json()).then(d=>{
- const lv=j=>({...j,lv:j.lv||lvOf(j.t),rp:rp(j),id:/\bbahasa\b|indonesian/i.test(j.t)});
+ const lv=j=>({...j,lv:j.lv||(j.beg?lvOf(j.t):''),rp:rp(j),id:/\bbahasa\b|indonesian/i.test(j.t)});
  A=(d.jobs||[]).map(lv).sort((a,b)=>a.d<b.d?1:-1);
  B=A.filter(j=>j.beg);
  upd=new Date(d.updated);fresh=new Date(upd-7*864e5).toISOString().slice(0,10);
