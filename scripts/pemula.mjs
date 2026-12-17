@@ -25,7 +25,7 @@ const RE_LEVEL_NO = /senior|manager|director|executive|lead|principal|mid/i;
 const RE_LEVEL_YES = /entry|junior|intern|graduate|trainee/i;
 const RE_INTERN = /\b(intern|internship|magang|trainee|apprentice(ship)?|graduate program|graduate scheme)\b/i;
 const RE_JUNIOR = /\b(junior|jr\.?)\b/i;
-const RE_NOEXP = /\b(no (prior |previous |professional |formal |work |relevant )?experience (is )?(required|necessary|needed)|no (prior |previous )?experience\b|without (any )?(prior |previous )?experience|experience (is )?not (required|necessary|needed)|tanpa pengalaman|tidak (perlu|wajib|harus) (ber)?pengalaman|belum (punya|memiliki|berpengalaman))/i;
+const RE_NOEXP = /\b(no (prior |previous |professional |formal |work |relevant )?experience (is )?(required|necessary|needed)|no (prior |previous )?experience\b|without (any )?(prior |previous )?experience|(?:^|[.!?:;]\s*|\b(?:prior|previous|work|professional|formal|relevant|any)\s)experience (is )?not (required|necessary|needed)|tanpa pengalaman|tidak (perlu|wajib|harus) (ber)?pengalaman|belum (punya|memiliki|berpengalaman))/i;
 const RE_FRESH = /\b(fresh ?grad(uate)?s?|recent (college |university )?grad(uate)?s?|new grad(uate)?s?|lulusan baru)\b/i;
 const RE_ENTRY = /\bentry[- ]level\b/i;
 const RE_NOT_ENTRY = /\bnot (an? |for )?entry[- ]level\b/i;
@@ -74,7 +74,6 @@ export function pemula({ title = '', level = '', type = '', desc = '' }) {
   // 1) Yang pasti bukan untuk pemula.
   const no = [];
   if (RE_TITLE_NO.test(t)) no.push('judul senior/manajer/ahli');
-  if (lv && RE_LEVEL_NO.test(lv) && !RE_LEVEL_YES.test(lv)) no.push('level dari sumber: ' + lv);
   if (yrs !== null && yrs > MAX_YRS) no.push(`minta pengalaman ${yrs} tahun`);
   if (RE_ENG_NATIVE.test(d)) no.push('minta bahasa Inggris setara penutur asli');
   if (RE_CREDENTIAL.test(all)) no.push('minta gelar/lisensi khusus');
@@ -85,6 +84,8 @@ export function pemula({ title = '', level = '', type = '', desc = '' }) {
     entry = (RE_ENTRY.test(all) && !RE_NOT_ENTRY.test(d)) || /entry/i.test(lv), junior = RE_JUNIOR.test(t) || /junior/i.test(lv),
     train = RE_TRAIN.test(d), oneYr = yrs !== null && yrs >= 1 && yrs <= MAX_YRS;
   const yes = noexp || fresh || intern || entry || junior || train || oneYr;
+  // Level dari sumber (misalnya "Mid-level" di Himalayas) hanya menolak kalau isi lowongan tidak menyebut bukti pemula. "Senior" ke atas selalu menolak.
+  if (lv && RE_LEVEL_NO.test(lv) && !RE_LEVEL_YES.test(lv) && (/senior|manager|director|executive|lead|principal/i.test(lv) || !(noexp || fresh || train || oneYr))) no.push('level dari sumber: ' + lv);
   for (const [k, re] of [['tanpa-pengalaman', RE_NOEXP], ['lulusan-baru', RE_FRESH], ['entry', RE_ENTRY], ['pelatihan', RE_TRAIN], ['inggris-dasar', RE_ENG_BASIC], ['inggris-menengah', RE_ENG_MID], ['inggris-lancar', RE_ENG_FLUENT], ['indonesia', RE_INDO], ['tanpa-S1', RE_NODEGREE]]) {
     const c = cut(all, re); if (c) sig.push(`${k}: "${c}"`);
   }
@@ -92,11 +93,12 @@ export function pemula({ title = '', level = '', type = '', desc = '' }) {
 
   // 3) Alasan singkat, urut dari yang paling penting. Maksimal tiga bagian.
   const parts = [];
-  if (noexp) parts.push('nggak perlu pengalaman');
+  if (RE_NOEXP.test(d)) parts.push('nggak perlu pengalaman');
+  else if (noexp) parts.push('belum berpengalaman pun boleh');
   else if (fresh) parts.push('lulusan baru boleh melamar');
   else if (intern) parts.push(/trainee/i.test(t) ? 'program trainee' : 'program magang');
   else if (oneYr) parts.push('cukup pengalaman 1 tahun');
-  else if (entry) parts.push('ditulis untuk level pemula (entry level)');
+  else if (entry) parts.push('ditandai entry level di lowongannya');
   else if (junior) parts.push('posisi junior');
   if (train) parts.push(RE_PAIDTRAIN.test(d) ? 'pelatihannya dibayar' : 'ada pelatihan');
   if (RE_INDO.test(all) || /\b(indonesian|bahasa)\b/i.test(t)) parts.push('pakai bahasa Indonesia');
