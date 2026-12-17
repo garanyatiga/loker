@@ -1,15 +1,28 @@
 {
- "updated": "2026-12-17T04:32:34.109Z",
+ "updated": "2026-12-17T16:55:02.770Z",
  "counts": {
-  "Jobicy": 9,
-  "Remote OK": 8,
-  "RemoteJobs.org": 40,
-  "Himalayas": 516,
+  "Jobicy": 18,
+  "Remote OK": 7,
+  "RemoteJobs.org": 41,
+  "Himalayas": 522,
   "Working Nomads": 0,
-  "We Work Remotely": 19,
-  "Karier resmi perusahaan": 19
+  "We Work Remotely": 18,
+  "Karier resmi perusahaan": 54
  },
  "jobs": [
+  {
+   "t": "APAC | Python ( Philippines,Indonesia,Malaysia )",
+   "c": "Kodland",
+   "geo": "Indonesia (remote)",
+   "cat": "Lainnya",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-17",
+   "sal": "",
+   "u": "https://himalayas.app/companies/kodland/jobs/apac-python-philippines-indonesia-malaysia?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-17"
+  },
   {
    "t": "Customer Support & Sales Agent | E-commerce | Remote",
    "c": "Foxelli Group",
@@ -47,6 +60,162 @@
    "sal": "USD 150–250/jam",
    "u": "https://himalayas.app/companies/mercor/jobs/equity-analyst-fully-remote-upto-250-hr-8199615555?utm_source=api",
    "src": "Himalayas",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "Institutional Relationship Management",
+   "c": "OKX",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Sales & bisnis",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-12-17",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/153279-institutional-relationship-management",
+   "src": "Jobicy",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "Institutional Relationship Manager (VIP)",
+   "c": "OKX",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Sales & bisnis",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-12-17",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/146013-institutional-relationship-manager-vip",
+   "src": "Jobicy",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "Lead Product Manager, Digital Assets",
+   "c": "CertiK",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Lainnya",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-17",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/155441-lead-product-manager-digital-assets",
+   "src": "Jobicy",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "Legal Consultant - Financial Services",
+   "c": "Axiom",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Customer service",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-12-17",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/149126-legal-consultant-financial-services-2",
+   "src": "Jobicy",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "Legal Consultant - Global Investment Management Firm",
+   "c": "Axiom",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Operasional",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-12-17",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/149121-legal-consultant-global-investment-management-firm-2",
+   "src": "Jobicy",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "Legal Consultant - GMSLA",
+   "c": "Axiom",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Operasional",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-12-17",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/149122-legal-consultant-gmsla",
+   "src": "Jobicy",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "Regional Lead, Asia, ASIF Program, BFA Global",
+   "c": "BFA Global",
+   "geo": "Indonesia (remote)",
+   "cat": "Operasional",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-17",
+   "sal": "",
+   "u": "https://himalayas.app/companies/bfa-global/jobs/regional-lead-asia-asif-program-bfa-global?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "Senior Accountant / Assistant Finance Manager",
+   "c": "STERRY",
+   "geo": "Indonesia (remote)",
+   "cat": "Admin & VA",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-12-17",
+   "sal": "",
+   "u": "https://himalayas.app/companies/sterry/jobs/senior-accountant-assistant-finance-manager-7537148445?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "Senior AI Creative Innovator (Paid Ads)",
+   "c": "OKX",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Desain",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-12-17",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/153286-senior-ai-creative-innovator-paid-ads",
+   "src": "Jobicy",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "Senior Legal Counsel",
+   "c": "Axiom",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Operasional",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-12-17",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/149125-senior-legal-counsel-2",
+   "src": "Jobicy",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "Senior Product Manager, Fraud & Risk",
+   "c": "Tala",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Lainnya",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-12-17",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/162561-senior-product-manager-fraud-risk",
+   "src": "Jobicy",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "(English C1, remote) Technical Support Consultant, Networking (Global)",
+   "c": "SupportYourApp",
+   "geo": "Seluruh dunia",
+   "cat": "Customer service",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-16",
+   "sal": "",
+   "u": "https://apply.workable.com/j/FA2A0B8106",
+   "src": "Karier resmi SupportYourApp",
    "f": "2026-12-17"
   },
   {
@@ -297,19 +466,6 @@
    "f": "2026-12-16"
   },
   {
-   "t": "Project Manager, Real-World Data (RWD)",
-   "c": "BC Platforms",
-   "geo": "Indonesia (remote)",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-16",
-   "sal": "",
-   "u": "https://himalayas.app/companies/bc-platforms/jobs/project-manager-real-world-data-rwd?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-17"
-  },
-  {
    "t": "Senior Project Manager",
    "c": "Exavalu",
    "geo": "Indonesia (remote)",
@@ -333,6 +489,19 @@
    "sal": "EUR 2rb/bulan",
    "u": "https://himalayas.app/companies/jobs-boredpanda/jobs/video-editor?utm_source=api",
    "src": "Himalayas",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "(Fluent English) L2 Technical Support Consultant (LATAM, Global)",
+   "c": "SupportYourApp",
+   "geo": "Seluruh dunia",
+   "cat": "Customer service",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-15",
+   "sal": "",
+   "u": "https://apply.workable.com/j/C903BE66EC",
+   "src": "Karier resmi SupportYourApp",
    "f": "2026-12-17"
   },
   {
@@ -542,19 +711,6 @@
    "u": "https://himalayas.app/companies/mercor/jobs/gpu-programming-expert-fully-remote-upto-120-hr-4317758450?utm_source=api",
    "src": "Himalayas",
    "f": "2026-12-14"
-  },
-  {
-   "t": "Inside Sales Representative 2 - Own Quota",
-   "c": "Adobe",
-   "geo": "Asia",
-   "cat": "Sales & bisnis",
-   "type": "",
-   "beg": true,
-   "d": "2026-12-14",
-   "sal": "",
-   "u": "https://remoteOK.com/remote-jobs/remote-inside-sales-representative-2-own-quota-adobe-1138959",
-   "src": "Remote OK",
-   "f": "2026-12-16"
   },
   {
    "t": "Inventory Planner - Fully Remote | Upto $120/hr",
@@ -1363,6 +1519,19 @@
    "f": "2026-12-10"
   },
   {
+   "t": "(Fluent English) Technical Support Consultant (VPN & Networking, global)",
+   "c": "SupportYourApp",
+   "geo": "Seluruh dunia",
+   "cat": "Customer service",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-09",
+   "sal": "",
+   "u": "https://apply.workable.com/j/D5429C0E68",
+   "src": "Karier resmi SupportYourApp",
+   "f": "2026-12-17"
+  },
+  {
    "t": "Account Executive (APAC)",
    "c": "Respond.io",
    "geo": "Indonesia (remote)",
@@ -1844,6 +2013,19 @@
    "f": "2026-12-06"
   },
   {
+   "t": "Concept Artist",
+   "c": "Keywords Studios Plc",
+   "geo": "Indonesia (remote)",
+   "cat": "Lainnya",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-06",
+   "sal": "",
+   "u": "https://himalayas.app/companies/keywords-studios-plc/jobs/concept-artist?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-17"
+  },
+  {
    "t": "Financial Analyst - Fully Remote | Upto $70/hr",
    "c": "mercor",
    "geo": "Indonesia (remote)",
@@ -1985,6 +2167,19 @@
    "u": "https://himalayas.app/companies/babel-audio/jobs/indonesian-voice-actor-actress-pengisi-suara-berbahasa-indonesia-ai-traine?utm_source=api",
    "src": "Himalayas",
    "f": "2026-12-05"
+  },
+  {
+   "t": "Senior Affiliate Manager",
+   "c": "David Kennedy Recruitment",
+   "geo": "Indonesia (remote)",
+   "cat": "Sales & bisnis",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-05",
+   "sal": "",
+   "u": "https://himalayas.app/companies/david-kennedy-recruitment/jobs/senior-affiliate-manager?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-17"
   },
   {
    "t": "Turn Your Lab Results into Extra Income - Remote, Freelance",
@@ -2141,6 +2336,19 @@
    "u": "https://himalayas.app/companies/volga-partners/jobs/u-s-gov-sme-ai-evaluator-t2?utm_source=api",
    "src": "Himalayas",
    "f": "2026-12-04"
+  },
+  {
+   "t": "(Fluent English) Marketplace Operations Specialist (remote, global)",
+   "c": "SupportYourApp",
+   "geo": "Seluruh dunia",
+   "cat": "Operasional",
+   "type": "Kontrak/Freelance",
+   "beg": true,
+   "d": "2026-12-03",
+   "sal": "",
+   "u": "https://apply.workable.com/j/1AB162F2CB",
+   "src": "Karier resmi SupportYourApp",
+   "f": "2026-12-17"
   },
   {
    "t": "Accountant",
@@ -2375,6 +2583,19 @@
    "u": "https://himalayas.app/companies/sme-careers/jobs/indonesian-quality-assurance-lead-qal?utm_source=api",
    "src": "Himalayas",
    "f": "2026-12-03"
+  },
+  {
+   "t": "Indonesian Quality Control Specialist - Project Lyra",
+   "c": "Welocalize",
+   "geo": "Indonesia (remote)",
+   "cat": "Operasional",
+   "type": "Kontrak/Freelance",
+   "beg": true,
+   "d": "2026-12-03",
+   "sal": "",
+   "u": "https://remotejobs.org/remote-jobs/indonesian-quality-control-specialist-project-lyra-welocalize",
+   "src": "RemoteJobs.org",
+   "f": "2026-12-17"
   },
   {
    "t": "Investment Banking Specialist - M&A Focus",
@@ -3402,6 +3623,19 @@
    "u": "https://remotejobs.org/remote-jobs/access-to-justice-expert-ai-trainer-mercor",
    "src": "RemoteJobs.org",
    "f": "2026-12-01"
+  },
+  {
+   "t": "Access to Justice Expert - Remote | Up to $170/hr",
+   "c": "Mercor",
+   "geo": "Indonesia (remote)",
+   "cat": "Operasional",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-01",
+   "sal": "USD 170/jam",
+   "u": "https://himalayas.app/companies/mercor/jobs/access-to-justice-expert-remote-up-to-170-hr?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-17"
   },
   {
    "t": "Accounting Expert - Financial Reporting",
@@ -5653,6 +5887,19 @@
    "f": "2026-12-01"
   },
   {
+   "t": "Support Specialist (APAC) - Remote",
+   "c": "360dialog",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Customer service",
+   "type": "Kontrak/Freelance",
+   "beg": true,
+   "d": "2026-12-01",
+   "sal": "",
+   "u": "https://apply.workable.com/j/64B2F0AE97",
+   "src": "Karier resmi 360dialog",
+   "f": "2026-12-17"
+  },
+  {
    "t": "TradFi Solutions Expert",
    "c": "Bybit",
    "geo": "Asia Pasifik (APAC)",
@@ -5949,19 +6196,6 @@
    "sal": "USD 800–1,400/month",
    "u": "https://remotejobs.org/remote-jobs/indonesianinterpreter-one-world-global-services",
    "src": "RemoteJobs.org",
-   "f": "2026-11-27"
-  },
-  {
-   "t": "Market Development Representative",
-   "c": "ClickUp",
-   "geo": "Asia",
-   "cat": "Lainnya",
-   "type": "Full time",
-   "beg": true,
-   "d": "2026-11-27",
-   "sal": "",
-   "u": "https://weworkremotely.com/remote-jobs/clickup-market-development-representative?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "src": "We Work Remotely",
    "f": "2026-11-27"
   },
   {
@@ -6379,6 +6613,19 @@
    "u": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/videographers-content-creators-and-filmmakers-needed-to-help-train-ai-models?utm_source=api",
    "src": "Himalayas",
    "f": "2026-11-21"
+  },
+  {
+   "t": "Charter Sales Representative",
+   "c": "Pavago",
+   "geo": "Indonesia (remote)",
+   "cat": "Sales & bisnis",
+   "type": "",
+   "beg": true,
+   "d": "2026-11-20",
+   "sal": "",
+   "u": "https://apply.workable.com/j/13D0095A3B",
+   "src": "Karier resmi Pavago",
+   "f": "2026-12-17"
   },
   {
    "t": "SEA P2P Business Development Specialist",
@@ -6875,19 +7122,6 @@
    "f": "2026-11-19"
   },
   {
-   "t": "Sales Specialist",
-   "c": "POL 3M Poland Employer",
-   "geo": "Indonesia (remote)",
-   "cat": "Sales & bisnis",
-   "type": "Full time",
-   "beg": true,
-   "d": "2026-11-19",
-   "sal": "",
-   "u": "https://himalayas.app/companies/pol-3m-poland-employer/jobs/sales-specialist?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-11-19"
-  },
-  {
    "t": "SAP Consultant (Remote Work)",
    "c": "ABeam Consulting Indonesia",
    "geo": "Indonesia (remote)",
@@ -7044,6 +7278,19 @@
    "f": "2026-11-18"
   },
   {
+   "t": "Business Analyst, APAC Jurisdictions",
+   "c": "AsiaVerify",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Operasional",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-11-18",
+   "sal": "",
+   "u": "https://apply.workable.com/j/13005E5AB7",
+   "src": "Karier resmi AsiaVerify",
+   "f": "2026-12-17"
+  },
+  {
    "t": "Onboarding Expert",
    "c": "Clipboard",
    "geo": "Asia Pasifik (APAC)",
@@ -7094,6 +7341,19 @@
    "u": "https://himalayas.app/companies/bjak/jobs/lead-strategy-757311759?utm_source=api",
    "src": "Himalayas",
    "f": "2026-11-14"
+  },
+  {
+   "t": "APAC Renewals, Senior Specialist",
+   "c": "Hack The Box",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Lainnya",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-11-13",
+   "sal": "",
+   "u": "https://apply.workable.com/j/E30AB6D0C1",
+   "src": "Karier resmi Hack The Box",
+   "f": "2026-12-17"
   },
   {
    "t": "SME Task Creator - Human Resources and Organization – Indonesia",
@@ -7276,6 +7536,32 @@
    "u": "https://himalayas.app/companies/bjak/jobs/technical-product-manager-ai-investing-9527683040?utm_source=api",
    "src": "Himalayas",
    "f": "2026-11-02"
+  },
+  {
+   "t": "Global Audience Insight & Engagement Advisor",
+   "c": "Ipas",
+   "geo": "Indonesia (remote)",
+   "cat": "Lainnya",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-11-01",
+   "sal": "USD 65rb–72rb/tahun",
+   "u": "https://himalayas.app/companies/ipas/jobs/global-audience-insight-engagement-advisor?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-17"
+  },
+  {
+   "t": "Healthcare Virtual Assistant (Mental Health Practice | Remote)",
+   "c": "Ataraxis Management",
+   "geo": "Indonesia (remote)",
+   "cat": "Admin & VA",
+   "type": "Full time",
+   "beg": true,
+   "d": "2026-11-01",
+   "sal": "",
+   "u": "https://himalayas.app/companies/ataraxis-management/jobs/healthcare-virtual-assistant-mental-health-practice-remote-6185878336?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-17"
   },
   {
    "t": "Product Lead - AI Investing",
@@ -7562,6 +7848,19 @@
    "u": "https://jobs.ashbyhq.com/oyster/0d6fef86-5e4b-4bca-aff7-8dd7ae2e0519",
    "src": "Karier resmi Oyster",
    "f": "2026-10-22"
+  },
+  {
+   "t": "(English C2) Key Account Manager & Operations Lead (hospitality, Global)",
+   "c": "SupportYourApp",
+   "geo": "Seluruh dunia",
+   "cat": "Sales & bisnis",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-10-21",
+   "sal": "",
+   "u": "https://apply.workable.com/j/3A7C671373",
+   "src": "Karier resmi SupportYourApp",
+   "f": "2026-12-17"
   }
  ]
 }
