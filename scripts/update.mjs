@@ -2,6 +2,7 @@
 // lalu simpan ke data/jobs.json. Dijalankan GitHub Actions tiap minggu. Node 20+, tanpa paket tambahan.
 import { readFile, writeFile } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
+import { pemula } from './pemula.mjs';
 
 const UA = 'loker-remote-aman (+https://github.com/garanyatiga/loker)';
 const MAX_AGE_DAYS = 60;
@@ -54,7 +55,8 @@ export function category(title) {
   return 'Lainnya';
 }
 
-export function isBeginner(title, level = '') {
+// Aturan lama (hanya dari judul). Dipakai sebagai pembanding di data/review.json saat SUMBER_DEBUG; aturan yang dipakai ada di pemula.mjs.
+export function isBeginnerLama(title, level = '') {
   if (/entry|junior|intern/i.test(level)) return true;
   // Pengumpulan data AI (rekam video, foto, dsb.) tidak butuh pengalaman, walau judulnya memakai kata "Expert".
   if (/data contributor|video data|face motion|voice data|photo data/i.test(title) && !/phd|doctor|clinical|lawyer/i.test(title)) return true;
@@ -104,7 +106,7 @@ const isoDate = v => {
 };
 
 // Satu pintu masuk: semua sumber lewat sini supaya aturannya sama.
-export function make({ title, company, geoText, type, level, date, salary, url, src, worldOk = false }) {
+export function make({ title, company, geoText, type, level, date, salary, url, src, worldOk = false, desc = '' }) {
   const t = String(title || '').replace(/\s+/g, ' ').trim();
   if (!titleOk(t) || !url) return null;
   const geo = geoLabel(geoText);
@@ -114,7 +116,10 @@ export function make({ title, company, geoText, type, level, date, salary, url, 
   const d = isoDate(date);
   if (!d) return null;
   if ((Date.now() - new Date(d)) / 864e5 > MAX_AGE_DAYS) return null;
-  return { t, c: String(company || '').trim(), geo, cat: category(t), type: jobType(type), beg: isBeginner(t, level), d, sal: salary || '', u: url, src };
+  const p = pemula({ title: t, level, type, desc });
+  const job = { t, c: String(company || '').trim(), geo, cat: category(t), type: jobType(type), beg: p.beg, ...(p.why ? { why: p.why } : {}), d, sal: salary || '', u: url, src };
+  if (process.env.SUMBER_DEBUG) Object.defineProperty(job, '_r', { value: { lama: isBeginnerLama(t, level), level: level || '', dl: String(desc || '').length, no: p.no, sig: p.sig } });
+  return job;
 }
 
 // ---------- pengambil data ----------
@@ -143,7 +148,7 @@ async function jobicy() {
       if (seen.has(x.id)) continue; seen.add(x.id);
       out.push(make({
         title: x.jobTitle, company: x.companyName, geoText: x.jobGeo, type: (x.jobType || []).join(' '), level: x.jobLevel,
-        date: x.pubDate, salary: money(x.annualSalaryMin, x.annualSalaryMax, x.salaryCurrency), url: x.url, src: 'Jobicy',
+        date: x.pubDate, salary: money(x.annualSalaryMin, x.annualSalaryMax, x.salaryCurrency), url: x.url, src: 'Jobicy', desc: x.jobDescription || x.jobExcerpt,
       }));
     }
     await sleep(700);
@@ -160,7 +165,7 @@ async function remoteok() {
       if (!x?.id || seen.has(x.id)) continue; seen.add(x.id);
       out.push(make({
         title: x.position, company: x.company, geoText: x.location, type: '', date: x.date,
-        salary: money(x.salary_min, x.salary_max), url: x.url, src: 'Remote OK',
+        salary: money(x.salary_min, x.salary_max), url: x.url, src: 'Remote OK', desc: x.description,
       }));
     }
     await sleep(1500);
@@ -181,7 +186,7 @@ async function remotejobsorg() {
     if (seen.has(x.id)) continue; seen.add(x.id);
     out.push(make({
       title: x.title, company: x.company?.name, geoText: rjGeo(x), type: x.type || (x.employment_types || []).join(' '),
-      date: x.posted_at, salary: x.salary_text || '', url: x.apply_url || x.url, src: 'RemoteJobs.org',
+      date: x.posted_at, salary: x.salary_text || '', url: x.apply_url || x.url, src: 'RemoteJobs.org', desc: x.description || x.description_html || x.description_text || x.summary,
     }));
   } };
   const cats = ['ai-training', 'customer-support', 'customer-service', 'marketing', 'sales', 'writing', 'design', 'graphic-design', 'human-resources', 'finance', 'accounting', 'education', 'teaching', 'translation', 'data-entry', 'virtual-assistant', 'general', 'legal', 'compliance', 'operations', 'project-management', 'product', 'healthcare', 'curriculum-development', ''];
@@ -210,7 +215,7 @@ async function himalayas() {
       const geo = (x.locationRestrictions || []).join(' | ');
       const o = make({
         title: x.title, company: x.companyName, geoText: geo, type: x.employmentType, level: (x.seniority || []).join(' '),
-        date: x.pubDate, salary: money(x.minSalary, x.maxSalary, x.currency, per[x.salaryPeriod] || 'tahun'), url: x.applicationLink || x.guid, src: 'Himalayas',
+        date: x.pubDate, salary: money(x.minSalary, x.maxSalary, x.currency, per[x.salaryPeriod] || 'tahun'), url: x.applicationLink || x.guid, src: 'Himalayas', desc: x.description || x.excerpt,
       });
       if (isoDate(x.pubDate) && (Date.now() - new Date(isoDate(x.pubDate))) / 864e5 > MAX_AGE_DAYS) old++;
       out.push(o);
@@ -226,7 +231,7 @@ async function workingnomads() {
   const j = await getJSON('https://www.workingnomads.com/api/exposed_jobs/');
   return (Array.isArray(j) ? j : []).map(x => make({
     title: x.title, company: x.company_name, geoText: x.location, type: x.tags,
-    date: x.pub_date, url: x.url, src: 'Working Nomads',
+    date: x.pub_date, url: x.url, src: 'Working Nomads', desc: x.description,
   }));
 }
 
@@ -251,7 +256,7 @@ async function wwr() {
       const full = xmlTag(it, 'title'); const i = full.indexOf(':');
       out.push(make({
         title: i > 0 ? full.slice(i + 1) : full, company: i > 0 ? full.slice(0, i) : '', geoText: xmlTag(it, 'region'),
-        type: xmlTag(it, 'type'), date: xmlTag(it, 'pubDate'), url: link, src: 'We Work Remotely',
+        type: xmlTag(it, 'type'), date: xmlTag(it, 'pubDate'), url: link, src: 'We Work Remotely', desc: xmlTag(it, 'description'),
       }));
     }
     await sleep(1000);
@@ -268,7 +273,7 @@ async function getJSONStatus(url) {
   } catch (e) { return { status: 'err ' + e.message, j: null }; }
 }
 async function workable(slug, name) {
-  let res = await getJSONStatus(`https://apply.workable.com/api/v1/widget/accounts/${slug}`);
+  let res = await getJSONStatus(`https://apply.workable.com/api/v1/widget/accounts/${slug}?details=true`);
   const tried = [res.status];
   if (!res.j?.jobs) { await sleep(500); res = await getJSONStatus(`https://www.workable.com/api/accounts/${slug}`); tried.push(res.status); }
   if (process.env.SUMBER_DEBUG) DEBUG['status:workable:' + slug] = tried;
@@ -279,7 +284,7 @@ async function workable(slug, name) {
     if (!x.telecommuting && !/remote|anywhere|worldwide/i.test(loc + ' ' + x.title)) return null;
     // Judul seperti "(global, remote)" atau "remote from anywhere" ikut dibaca sebagai lokasi, karena ditulis perusahaannya sendiri.
     const titleGeo = /\b(global|globally|anywhere|worldwide|apac|asia|indonesia)\b/i.test(x.title) ? x.title : '';
-    return make({ title: x.title, company: name || j.name, geoText: [loc, titleGeo].filter(Boolean).join(' | '), type: x.employment_type, date: x.published_on || x.created_at, url: x.url || x.shortlink, src: 'Karier resmi ' + (name || j.name), worldOk: true });
+    return make({ title: x.title, company: name || j.name, geoText: [loc, titleGeo].filter(Boolean).join(' | '), type: x.employment_type, date: x.published_on || x.created_at, url: x.url || x.shortlink, src: 'Karier resmi ' + (name || j.name), worldOk: true, desc: [x.description, x.requirements].filter(Boolean).join(' ') });
   });
 }
 
@@ -298,16 +303,16 @@ async function recruitee(slug, name) {
   return (j?.offers || []).map(x => {
     if (!(x.remote || /remote/i.test(x.location + ' ' + x.title))) return null;
     const loc = [x.location, x.country, x.country_code === 'ID' ? 'Indonesia' : ''].filter(Boolean).join(' | ');
-    return make({ title: x.title, company: name, geoText: loc, type: x.employment_type_code, level: x.experience_code, date: x.published_at || x.created_at, url: x.careers_url, src: 'Karier resmi ' + name, worldOk: true });
+    return make({ title: x.title, company: name, geoText: loc, type: x.employment_type_code, level: x.experience_code, date: x.published_at || x.created_at, url: x.careers_url, src: 'Karier resmi ' + name, worldOk: true, desc: [x.description, x.requirements].filter(Boolean).join(' ') });
   });
 }
 
 async function greenhouse(slug, name) {
-  const j = await getJSON(`https://boards-api.greenhouse.io/v1/boards/${slug}/jobs`);
+  const j = await getJSON(`https://boards-api.greenhouse.io/v1/boards/${slug}/jobs?content=true`);
   return (j?.jobs || []).map(x => {
     const loc = x.location?.name || '';
     if (!/remote|home[\s-]?based|work from home|anywhere|worldwide/i.test(loc + ' ' + x.title)) return null;
-    return make({ title: x.title, company: name, geoText: loc, date: x.first_published || x.updated_at, url: x.absolute_url, src: 'Karier resmi ' + name, worldOk: true });
+    return make({ title: x.title, company: name, geoText: loc, date: x.first_published || x.updated_at, url: x.absolute_url, src: 'Karier resmi ' + name, worldOk: true, desc: x.content });
   });
 }
 
@@ -318,7 +323,7 @@ async function lever(slug, name) {
     const loc = [c.location, ...(c.allLocations || [])].filter(Boolean).join(' | ');
     if (x.workplaceType !== 'remote' && !/remote/i.test(loc + ' ' + (c.commitment || ''))) return null;
     const geo = x.country === 'ID' ? 'Indonesia ' + loc : loc;
-    return make({ title: x.text, company: name, geoText: geo, type: c.commitment, date: x.createdAt, url: x.hostedUrl, src: 'Karier resmi ' + name, worldOk: true });
+    return make({ title: x.text, company: name, geoText: geo, type: c.commitment, date: x.createdAt, url: x.hostedUrl, src: 'Karier resmi ' + name, worldOk: true, desc: [x.descriptionPlain, ...(x.lists || []).map(l => (l.text || '') + '. ' + (l.content || '')), x.additionalPlain].filter(Boolean).join(' ') });
   });
 }
 
@@ -327,7 +332,7 @@ async function ashby(slug, name) {
   return (j?.jobs || []).map(x => {
     if (!(x.isRemote || x.workplaceType === 'Remote')) return null;
     const loc = [x.location, ...(x.secondaryLocations || []).map(l => l.location), x.address?.postalAddress?.addressCountry].filter(Boolean).join(' | ');
-    return make({ title: x.title, company: name, geoText: loc, type: x.employmentType, date: x.publishedAt, url: x.jobUrl, src: 'Karier resmi ' + name, worldOk: true });
+    return make({ title: x.title, company: name, geoText: loc, type: x.employmentType, date: x.publishedAt, url: x.jobUrl, src: 'Karier resmi ' + name, worldOk: true, desc: x.descriptionPlain || x.descriptionHtml });
   });
 }
 
@@ -377,6 +382,7 @@ async function main() {
   console.log('Total setelah buang duplikat:', jobs.length, '| ramah pemula:', jobs.filter(j => j.beg).length);
   if (jobs.length < 15) { console.error('Hasil terlalu sedikit, data lama tidak ditimpa.'); process.exit(1); }
   await writeFile(file, JSON.stringify({ updated: new Date().toISOString(), counts, jobs }, null, 1) + '\n');
+  if (process.env.SUMBER_DEBUG) await writeFile(new URL('../data/review.json', import.meta.url), JSON.stringify(jobs.map(j => ({ t: j.t, c: j.c, src: j.src, u: j.u, beg: j.beg, why: j.why || '', ...(j._r || {}) })), null, 1));
   if (process.env.SUMBER_DEBUG) await writeFile(new URL('../data/debug.json', import.meta.url), JSON.stringify({ counts, companies: DEBUG, perSrc: jobs.reduce((m, j) => (m[j.src] = (m[j.src] || 0) + 1, m), {}), beg: jobs.filter(j => j.beg).length }, null, 1));
   await render();
 }
@@ -389,7 +395,7 @@ const escH = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;
 export async function render() {
   const d = JSON.parse(await readFile(new URL('../data/jobs.json', import.meta.url), 'utf8'));
   const beg = [...d.jobs].sort((a, b) => (b.beg - a.beg) || b.d.localeCompare(a.d));
-  const list = beg.map(j => `<a class="job" href="${escH(j.u)}" target="_blank" rel="noopener"><span></span><div><h3>${escH(j.t)}</h3><div class="meta"><span class="co">${escH(j.c)}</span><span>${escH(j.geo)}</span>${j.type ? `<span>${escH(j.type)}</span>` : ''}</div><div class="tags"><span class="tag">${escH(j.cat)}</span><span class="d">${escH(j.d)}</span></div></div><div class="act"><span class="go">Lamar di situs asli</span><span class="src">via ${escH(j.src)}</span></div></a>`).join('\n');
+  const list = beg.map(j => `<a class="job" href="${escH(j.u)}" target="_blank" rel="noopener"><span></span><div><h3>${escH(j.t)}</h3><div class="meta"><span class="co">${escH(j.c)}</span><span>${escH(j.geo)}</span>${j.type ? `<span>${escH(j.type)}</span>` : ''}</div>${j.why ? `<p class="why">${escH(j.why)}</p>` : ''}<div class="tags"><span class="tag">${escH(j.cat)}</span><span class="d">${escH(j.d)}</span></div></div><div class="act"><span class="go">Lamar di situs asli</span><span class="src">via ${escH(j.src)}</span></div></a>`).join('\n');
   const idx = new URL('../index.html', import.meta.url);
   const html = await readFile(idx, 'utf8');
   const out = html.replace(/<!--LIST-->[\s\S]*?<!--\/LIST-->/, () => `<!--LIST-->\n${list}\n<!--/LIST-->`);
