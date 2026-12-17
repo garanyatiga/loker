@@ -221,6 +221,17 @@ async function himalayas() {
   return out;
 }
 
+// Remotive: satu permintaan saja per jalan (batas mereka maks 4x sehari, skrip ini 1x seminggu).
+// Wajib menautkan ke halaman Remotive (bukan link lamaran langsung) dan menyebut Remotive sebagai sumber.
+async function remotive() {
+  const j = await getJSON('https://remotive.com/api/remote-jobs');
+  if (process.env.SUMBER_DEBUG) DEBUG['raw:remotive'] = [j?.jobs?.length ?? -1, [...new Set((j?.jobs || []).map(x => x.candidate_required_location))].slice(0, 60)];
+  return (j?.jobs || []).map(x => make({
+    title: x.title, company: x.company_name, geoText: x.candidate_required_location, type: x.job_type,
+    date: x.publication_date, salary: x.salary || '', url: x.url, src: 'Remotive',
+  }));
+}
+
 // Working Nomads: daftar lowongan terbaru dalam satu JSON.
 async function workingnomads() {
   const j = await getJSON('https://www.workingnomads.com/api/exposed_jobs/');
@@ -260,13 +271,26 @@ async function wwr() {
 }
 
 // Sistem rekrutmen lain yang dipakai banyak perusahaan remote: Workable, SmartRecruiters, Recruitee.
+// Workable: coba endpoint widget dulu, lalu endpoint publik yang tertulis di help.workable.com.
+async function getJSONStatus(url) {
+  try {
+    const r = await fetch(url, { headers: { 'User-Agent': UA, Accept: 'application/json' }, signal: AbortSignal.timeout(30000) });
+    return { status: r.status, j: r.ok ? await r.json().catch(() => null) : null };
+  } catch (e) { return { status: 'err ' + e.message, j: null }; }
+}
 async function workable(slug, name) {
-  const j = await getJSON(`https://apply.workable.com/api/v1/widget/accounts/${slug}`);
+  let res = await getJSONStatus(`https://apply.workable.com/api/v1/widget/accounts/${slug}`);
+  const tried = [res.status];
+  if (!res.j?.jobs) { await sleep(500); res = await getJSONStatus(`https://www.workable.com/api/accounts/${slug}`); tried.push(res.status); }
+  if (process.env.SUMBER_DEBUG) DEBUG['status:workable:' + slug] = tried;
+  const j = res.j;
   return (j?.jobs || []).map(x => {
     const locs = (x.locations || []).map(l => [l.city, l.region, l.country].filter(Boolean).join(', '));
     const loc = [x.country, ...locs].filter(Boolean).join(' | ');
     if (!x.telecommuting && !/remote|anywhere|worldwide/i.test(loc + ' ' + x.title)) return null;
-    return make({ title: x.title, company: name || j.name, geoText: loc, type: x.employment_type, date: x.published_on || x.created_at, url: x.url || x.shortlink, src: 'Karier resmi ' + (name || j.name), worldOk: true });
+    // Judul seperti "(global, remote)" atau "remote from anywhere" ikut dibaca sebagai lokasi, karena ditulis perusahaannya sendiri.
+    const titleGeo = /\b(global|globally|anywhere|worldwide|apac|asia|indonesia)\b/i.test(x.title) ? x.title : '';
+    return make({ title: x.title, company: name || j.name, geoText: [loc, titleGeo].filter(Boolean).join(' | '), type: x.employment_type, date: x.published_on || x.created_at, url: x.url || x.shortlink, src: 'Karier resmi ' + (name || j.name), worldOk: true });
   });
 }
 
@@ -345,7 +369,7 @@ export function finalize(all) {
 
 async function main() {
   const file = new URL('../data/jobs.json', import.meta.url);
-  const sources = { Jobicy: jobicy, 'Remote OK': remoteok, 'RemoteJobs.org': remotejobsorg, Himalayas: himalayas, 'Working Nomads': workingnomads, 'We Work Remotely': wwr, 'Karier resmi perusahaan': companies };
+  const sources = { Jobicy: jobicy, 'Remote OK': remoteok, 'RemoteJobs.org': remotejobsorg, Himalayas: himalayas, Remotive: remotive, 'Working Nomads': workingnomads, 'We Work Remotely': wwr, 'Karier resmi perusahaan': companies };
   const all = [], counts = {};
   for (const [name, fn] of Object.entries(sources)) {
     console.log('Mengambil', name);
