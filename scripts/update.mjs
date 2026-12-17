@@ -83,10 +83,19 @@ export function jobType(s) {
 }
 
 function money(min, max, cur = 'USD', per = 'tahun') {
-  const k = n => (n >= 1000 ? Math.round(n / 1000) + 'rb' : String(n));
   if (!min && !max) return '';
+  cur = cur || 'USD';
+  // Rupiah ditulis dalam juta: "Rp315–342 juta/tahun", bukan "IDR 315000rb".
+  if (cur === 'IDR') {
+    const big = Math.max(min || 0, max || 0) >= 1e6;
+    const u = big ? 1e6 : 1e3, w = big ? ' juta' : ' rb';
+    const n = v => (v / u).toLocaleString('id-ID', { maximumFractionDigits: 1 });
+    const range = min && max && min !== max ? `${n(min)}–${n(max)}` : n(min || max);
+    return `Rp${range}${w}/${per}`;
+  }
+  const k = n => (n >= 1e6 ? +(n / 1e6).toFixed(1) + 'jt' : n >= 1000 ? Math.round(n / 1000) + 'rb' : String(n));
   const range = min && max && min !== max ? `${k(min)}–${k(max)}` : k(min || max);
-  return `${cur || 'USD'} ${range}/${per}`;
+  return `${cur} ${range}/${per}`;
 }
 
 const isoDate = v => {

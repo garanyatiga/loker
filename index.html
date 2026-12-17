@@ -946,7 +946,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-
 .pg button:hover:not(:disabled){background:var(--ink);color:var(--card)}
 .pg button:disabled{border-color:var(--line);color:var(--mute);cursor:default}
 .pg .i{width:18px;height:18px}
-.pg-n{font:500 14px/1 var(--mono);color:var(--ink);font-variant-numeric:tabular-nums}.pg-n i{font-style:normal;color:var(--mute)}
+.pg-n{flex:1;text-align:center;white-space:nowrap;font:500 14px/1 var(--mono);color:var(--ink);font-variant-numeric:tabular-nums}.pg-n i{font-style:normal;color:var(--mute)}
 @media(max-width:600px){
 .list{gap:8px}
 .jw .job{grid-template-columns:40px minmax(0,1fr);align-items:center;gap:0 12px;padding:12px 60px 12px 12px;border-radius:14px}
@@ -958,7 +958,7 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-
 .mini b{display:inline-block;margin-right:6px;padding:0 6px;border-radius:4px;font-size:11px;line-height:17px;font-weight:600;background:light-dark(#e3f6ea,#173a26);color:light-dark(#17723f,#8fe0b0)}
 .jw .sv{top:50%;right:10px;margin-top:-20px}
 .jw:hover .sv,.jw .job:hover{transform:none}
-.pg button{padding:0 12px}
+.pg{gap:8px}.pg button{flex:none;padding:0 12px;font-size:14px;gap:4px}
 }
 @media(max-width:860px){.list{grid-template-columns:minmax(0,1fr)}}
 @media(max-width:600px){.sv{top:12px;right:12px}.sh{top:58px;right:12px}.shm{top:104px;right:12px}.seg{flex:1 1 100%;overflow-x:auto}.seg button{flex:1 0 auto;padding:0 10px}}
