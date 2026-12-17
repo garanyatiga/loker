@@ -1049,7 +1049,7 @@ if(INTERVIEW)$('pan-iv').hidden=false;
 function pan(){$('pang').innerHTML=PAN.map(p=>{const x=ILL[p.c]||ILL['Lainnya'];const n=A.filter(j=>j.cat===p.c).length;return `<article class="pc"><div class="pc-h"><span class="av" style="--a:#${x[0]};--b:#${x[1]}" aria-hidden="true"><svg viewBox="0 0 24 24">${x[2]}</svg></span><h3>${esc(p.c)}</h3></div><p>${esc(p.k)}</p><dl><div><dt>Skill dasar</dt><dd>${esc(p.s)}</dd></div><div><dt>Pakai AI buat</dt><dd>${esc(p.ai)}</dd></div><div><dt>Mulai dari</dt><dd>${esc(p.m)}</dd></div></dl><div class="pc-a">${n?`<button type="button" class="pc-b" data-go="${esc(p.c)}">Lihat ${n} lowongan${ic('down')}</button>`:''}${LATIHAN&&LT[p.c]?`<a class="pc-b" href="latihan/#${LT[p.c]}">Coba proyek latihan</a>`:''}</div></article>`}).join('')}
 $('pang').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(!b)return;fid=false;$('f-id').setAttribute('aria-pressed','false');$('q').value='';setMode('all');cat=b.dataset.go;chips();draw();$('daftar').scrollIntoView({behavior:'smooth'})});
 // Penghitung pengunjung GoatCounter (tanpa cookie). Isi GC dengan kode akun, misalnya 'remotepertama'. Kosong = mati.
-const GC='';
+const GC='remotepertama';
 if(GC&&location.hostname.endsWith('github.io')){const g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter=`https://${GC}.goatcounter.com/count`;document.head.appendChild(g)}
 fetch('data/jobs.json?v='+Date.now()).then(r=>r.json()).then(d=>{
  const lv=j=>({...j,lv:j.lv||lvOf(j.t),rp:rp(j),id:/\bbahasa\b|indonesian/i.test(j.t)});

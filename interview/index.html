@@ -322,7 +322,7 @@ $('d-mean').addEventListener('click',()=>{const m=$('d-m');m.hidden=!m.hidden;$(
 show(location.hash.slice(1));
 addEventListener('hashchange',()=>show(location.hash.slice(1)));
 // Penghitung pengunjung GoatCounter, sama seperti halaman utama. Isi kodenya juga di sini.
-const GC='';
+const GC='remotepertama';
 if(GC&&location.hostname.endsWith('github.io')){const g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter=`https://${GC}.goatcounter.com/count`;document.head.appendChild(g)}
 }
 </script>

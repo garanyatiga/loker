@@ -448,7 +448,7 @@ $$('.ls').forEach(ol=>{const k=ol.dataset.k,box=[...ol.querySelectorAll('input')
  const upd=()=>{const n=box.filter(b=>b.checked).length;pr.textContent=n?(n===box.length?'Semua langkah selesai. Tinggal pajang di CV.':n+' dari '+box.length+' langkah selesai'):''};
  box.forEach((b,i)=>{b.checked=!!(P[k]&&P[k][i]);b.addEventListener('change',()=>{P[k]=box.map(x=>x.checked);try{localStorage.setItem(LK,JSON.stringify(P))}catch(e){}upd()})});upd()});
 // Penghitung pengunjung GoatCounter, sama seperti halaman utama. Isi kodenya juga di sini.
-const GC='';
+const GC='remotepertama';
 if(GC&&location.hostname.endsWith('github.io')){const g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter=`https://${GC}.goatcounter.com/count`;document.head.appendChild(g)}
 }
 </script>
