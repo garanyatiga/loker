@@ -1,6 +1,6 @@
 // Ambil lowongan remote dari beberapa sumber, saring yang bisa dilamar dari Indonesia,
 // lalu simpan ke data/jobs.json. Dijalankan GitHub Actions tiap minggu. Node 20+, tanpa paket tambahan.
-import { readFile, writeFile } from 'node:fs/promises';
+import { readFile, writeFile, readdir } from 'node:fs/promises';
 import { fileURLToPath } from 'node:url';
 import { pemula } from './pemula.mjs';
 
@@ -389,8 +389,18 @@ async function main() {
 
 // Tulis daftar lowongan langsung ke HTML dan sitemap, supaya Google bisa membaca isinya tanpa menjalankan JavaScript.
 const SITE = 'https://garanyatiga.github.io/loker/';
-// Halaman lain yang masuk sitemap. Rilis proyek latihan 23 Des: tambahkan 'latihan/'. Rilis cek CV 28 Des: tambahkan 'cek-cv/'. Rilis interview 29 Des: tambahkan 'interview/'.
-const PAGES = [];
+// Halaman lain yang masuk sitemap: tiap folder yang punya index.html dan tidak memakai noindex.
+// Jadi saat sebuah halaman dirilis (noindex dihapus), halaman itu otomatis ikut masuk sitemap.
+async function publicPages() {
+  const root = new URL('../', import.meta.url);
+  const dirs = (await readdir(root, { withFileTypes: true })).filter(e => e.isDirectory() && !e.name.startsWith('.') && !['data', 'scripts', 'server', 'node_modules'].includes(e.name)).map(e => e.name).sort();
+  const out = [];
+  for (const dir of dirs) {
+    const html = await readFile(new URL(`${dir}/index.html`, root), 'utf8').catch(() => null);
+    if (html && !/<meta[^>]+name=["']robots["'][^>]*noindex/i.test(html)) out.push(`${dir}/`);
+  }
+  return out;
+}
 const escH = s => String(s).replace(/[&<>"']/g, c => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;', "'": '&#39;' }[c]));
 export async function render() {
   const d = JSON.parse(await readFile(new URL('../data/jobs.json', import.meta.url), 'utf8'));
@@ -401,7 +411,7 @@ export async function render() {
   const out = html.replace(/<!--LIST-->[\s\S]*?<!--\/LIST-->/, () => `<!--LIST-->\n${list}\n<!--/LIST-->`);
   await writeFile(idx, out);
   const day = d.updated.slice(0, 10);
-  await writeFile(new URL('../sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n <url><loc>${SITE}</loc><lastmod>${day}</lastmod><changefreq>weekly</changefreq></url>\n${PAGES.map(p => ` <url><loc>${SITE}${p}</loc><changefreq>monthly</changefreq></url>\n`).join('')}</urlset>\n`);
+  await writeFile(new URL('../sitemap.xml', import.meta.url), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n <url><loc>${SITE}</loc><lastmod>${day}</lastmod><changefreq>weekly</changefreq></url>\n${(await publicPages()).map(p => ` <url><loc>${SITE}${p}</loc><changefreq>monthly</changefreq></url>\n`).join('')}</urlset>\n`);
   console.log('HTML & sitemap diperbarui:', beg.length, 'lowongan');
 }
 
