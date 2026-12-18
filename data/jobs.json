@@ -1,15 +1,132 @@
 {
- "updated": "2026-12-17T23:29:30.696Z",
+ "updated": "2026-12-18T09:33:31.400Z",
  "counts": {
-  "Jobicy": 18,
+  "Jobicy": 20,
   "Remote OK": 7,
   "RemoteJobs.org": 41,
-  "Himalayas": 521,
+  "Himalayas": 518,
   "Working Nomads": 0,
-  "We Work Remotely": 19,
-  "Karier resmi perusahaan": 49
+  "We Work Remotely": 18,
+  "Karier resmi perusahaan": 48
  },
  "jobs": [
+  {
+   "t": "Accounting Specialist - Fully Remote | Upto $120/hr",
+   "c": "Mercor",
+   "geo": "Indonesia (remote)",
+   "cat": "Operasional",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-18",
+   "sal": "USD 80–120/jam",
+   "u": "https://himalayas.app/companies/mercor/jobs/accounting-specialist-fully-remote-upto-120-hr?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
+  },
+  {
+   "t": "AI Technical Mentor - Independent Contractor (US Canada, Europe, MENA, APAC)",
+   "c": "Udacity",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Lainnya",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-18",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/150767-ai-technical-mentor-independent-contractor-us-canada-europe-mena-india-apac-timezones",
+   "src": "Jobicy",
+   "f": "2026-12-18"
+  },
+  {
+   "t": "Call for Applications: Indo-Pacific Young Leaders Program",
+   "c": "Asia Pacific Foundation of Canada",
+   "geo": "Indonesia (remote)",
+   "cat": "Operasional",
+   "type": "",
+   "beg": false,
+   "d": "2026-12-18",
+   "sal": "",
+   "u": "https://himalayas.app/companies/asia-pacific-foundation-of-canada/jobs/call-for-applications-indo-pacific-young-leaders-program?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
+  },
+  {
+   "t": "Crop Annotation Specialist",
+   "c": "Lifted (an Upwork Company)",
+   "geo": "Indonesia (remote)",
+   "cat": "Proyek AI (freelance)",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-18",
+   "sal": "",
+   "u": "https://himalayas.app/companies/lifted-an-upwork-company/jobs/crop-annotation-specialist-1368020696?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
+  },
+  {
+   "t": "Financial Compliance Specialist - AML",
+   "c": "Mercor",
+   "geo": "Indonesia (remote)",
+   "cat": "Operasional",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-18",
+   "sal": "USD 80/jam",
+   "u": "https://himalayas.app/companies/mercor/jobs/financial-compliance-specialist-aml?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
+  },
+  {
+   "t": "Game Artist",
+   "c": "Game5Mobile",
+   "geo": "Indonesia (remote)",
+   "cat": "Lainnya",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-12-18",
+   "sal": "",
+   "u": "https://himalayas.app/companies/game5mobile/jobs/game-artist?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
+  },
+  {
+   "t": "Investment Finance Expert - Valuation",
+   "c": "Mercor",
+   "geo": "Indonesia (remote)",
+   "cat": "Operasional",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-18",
+   "sal": "USD 100/jam",
+   "u": "https://himalayas.app/companies/mercor/jobs/investment-finance-expert-valuation-1123104706?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
+  },
+  {
+   "t": "Lead Artist",
+   "c": "Game5Mobile",
+   "geo": "Indonesia (remote)",
+   "cat": "Lainnya",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-12-18",
+   "sal": "",
+   "u": "https://himalayas.app/companies/game5mobile/jobs/lead-artist?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
+  },
+  {
+   "t": "Part-Time Virtual Travel Assistant & Affiliate Recruiter Management",
+   "c": "The Flex",
+   "geo": "Asia Pasifik (APAC)",
+   "cat": "Admin & VA",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-12-18",
+   "sal": "",
+   "u": "https://jobicy.com/jobs/150701-part-time-virtual-travel-assistant-affiliate-recruiter-management",
+   "src": "Jobicy",
+   "f": "2026-12-18"
+  },
   {
    "t": "APAC | Python",
    "c": "Kodland",
@@ -73,19 +190,6 @@
    "d": "2026-12-17",
    "sal": "USD 80–120/jam",
    "u": "https://himalayas.app/companies/mercor/jobs/education-evaluator-domain-expert-8084112977?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-17"
-  },
-  {
-   "t": "Equity Analyst - Fully Remote | Upto $250/hr",
-   "c": "Mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-17",
-   "sal": "USD 150–250/jam",
-   "u": "https://himalayas.app/companies/mercor/jobs/equity-analyst-fully-remote-upto-250-hr-8199615555?utm_source=api",
    "src": "Himalayas",
    "f": "2026-12-17"
   },
@@ -807,32 +911,6 @@
    "sal": "",
    "u": "https://remoteOK.com/remote-jobs/remote-employee-wellness-specialist-syneos-health-1138921",
    "src": "Remote OK",
-   "f": "2026-12-14"
-  },
-  {
-   "t": "GPU Programming Expert - Fully Remote | Upto $120/hr",
-   "c": "Mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Operasional",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-14",
-   "sal": "USD 80–120/jam",
-   "u": "https://himalayas.app/companies/mercor/jobs/gpu-programming-expert-fully-remote-upto-120-hr-4317758450?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-14"
-  },
-  {
-   "t": "Inventory Planner - Fully Remote | Upto $120/hr",
-   "c": "Mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Operasional",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-14",
-   "sal": "USD 80–120/jam",
-   "u": "https://himalayas.app/companies/mercor/jobs/inventory-planner-fully-remote-upto-120-hr?utm_source=api",
-   "src": "Himalayas",
    "f": "2026-12-14"
   },
   {
@@ -2039,19 +2117,6 @@
    "f": "2026-12-07"
   },
   {
-   "t": "Senior Technical Advisor, Monitoring, Evaluation, and Learning (MEL), Integrated",
-   "c": "PATH",
-   "geo": "Indonesia (remote)",
-   "cat": "Lainnya",
-   "type": "Full time",
-   "beg": false,
-   "d": "2026-12-07",
-   "sal": "USD 120rb–160rb/tahun",
-   "u": "https://himalayas.app/companies/path/jobs/senior-technical-advisor-monitoring-evaluation-and-learning-mel-integrated?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-07"
-  },
-  {
    "t": "Senior Technical Recruiter",
    "c": "MailerLite",
    "geo": "Indonesia (remote)",
@@ -2182,19 +2247,6 @@
    "f": "2026-12-06"
   },
   {
-   "t": "National Resource Development Advisor, South Asia and Pacific",
-   "c": "World Vision",
-   "geo": "Indonesia (remote)",
-   "cat": "Lainnya",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-06",
-   "sal": "",
-   "u": "https://himalayas.app/companies/world-vision/jobs/national-resource-development-advisor-south-asia-and-pacific?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-06"
-  },
-  {
    "t": "Senior Major Account Executive",
    "c": "Akamai Technologies",
    "geo": "Indonesia (remote)",
@@ -2272,6 +2324,19 @@
    "u": "https://himalayas.app/companies/babel-audio/jobs/indonesian-voice-actor-actress-pengisi-suara-berbahasa-indonesia-ai-traine?utm_source=api",
    "src": "Himalayas",
    "f": "2026-12-05"
+  },
+  {
+   "t": "Senior Affiliate Manager",
+   "c": "David Kennedy Recruitment",
+   "geo": "Indonesia (remote)",
+   "cat": "Sales & bisnis",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-05",
+   "sal": "",
+   "u": "https://himalayas.app/companies/david-kennedy-recruitment/jobs/senior-affiliate-manager?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
   },
   {
    "t": "Turn Your Lab Results into Extra Income - Remote, Freelance",
@@ -3462,19 +3527,6 @@
    "f": "2026-12-02"
   },
   {
-   "t": "Health Data Contributor - Expert",
-   "c": "Mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-02",
-   "sal": "USD 60/jam",
-   "u": "https://himalayas.app/companies/mercor/jobs/health-data-contributor-expert?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-02"
-  },
-  {
    "t": "Health Science Expert - Assessment Author - AI Trainer",
    "c": "Mercor",
    "geo": "Indonesia (remote)",
@@ -3720,6 +3772,19 @@
    "u": "https://remotejobs.org/remote-jobs/access-to-justice-expert-ai-trainer-mercor",
    "src": "RemoteJobs.org",
    "f": "2026-12-01"
+  },
+  {
+   "t": "Access to Justice Expert - Remote | Up to $170/hr",
+   "c": "Mercor",
+   "geo": "Indonesia (remote)",
+   "cat": "Operasional",
+   "type": "Kontrak/Freelance",
+   "beg": false,
+   "d": "2026-12-01",
+   "sal": "USD 170/jam",
+   "u": "https://himalayas.app/companies/mercor/jobs/access-to-justice-expert-remote-up-to-170-hr?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
   },
   {
    "t": "Accounting Expert - Financial Reporting",
@@ -4581,19 +4646,6 @@
    "f": "2026-12-01"
   },
   {
-   "t": "Bilingual Chemistry PhD - AI Safety",
-   "c": "Mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Lainnya",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 38–42/jam",
-   "u": "https://himalayas.app/companies/mercor/jobs/bilingual-chemistry-phd-ai-safety?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-01"
-  },
-  {
    "t": "Bilingual Evaluator - Internet Culture Expert",
    "c": "mercor",
    "geo": "Indonesia (remote)",
@@ -4629,19 +4681,6 @@
    "d": "2026-12-01",
    "sal": "USD 15–20/jam",
    "u": "https://himalayas.app/companies/mercor/jobs/bilingual-evaluator-llm-specialist?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-01"
-  },
-  {
-   "t": "Bilingual Science PhD - AI Trainer",
-   "c": "Mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 50–54/jam",
-   "u": "https://himalayas.app/companies/mercor/jobs/bilingual-science-phd-ai-trainer?utm_source=api",
    "src": "Himalayas",
    "f": "2026-12-01"
   },
@@ -4694,19 +4733,6 @@
    "d": "2026-12-01",
    "sal": "USD 60–75/jam",
    "u": "https://himalayas.app/companies/mercor/jobs/biology-phd-assessment-specialist-ai-trainer?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-01"
-  },
-  {
-   "t": "Biology PhD Expert - AI Trainer",
-   "c": "Mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 38–42/jam",
-   "u": "https://himalayas.app/companies/mercor/jobs/biology-phd-expert-ai-trainer?utm_source=api",
    "src": "Himalayas",
    "f": "2026-12-01"
   },
@@ -5400,20 +5426,6 @@
    "f": "2026-12-01"
   },
   {
-   "t": "Fitness Data Collector - AI Trainer",
-   "c": "Mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": true,
-   "why": "Ditandai entry level di lowongannya.",
-   "d": "2026-12-01",
-   "sal": "USD 60/jam",
-   "u": "https://himalayas.app/companies/mercor/jobs/fitness-data-collector-ai-trainer?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-01"
-  },
-  {
    "t": "FP&A Expert - Financial Forecaster",
    "c": "Mercor",
    "geo": "Indonesia (remote)",
@@ -5449,59 +5461,6 @@
    "d": "2026-12-01",
    "sal": "USD 20–160/jam",
    "u": "https://himalayas.app/companies/mercor/jobs/health-ai-conversation-evaluator?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-01"
-  },
-  {
-   "t": "Health Data Contributor - AI Trainer",
-   "c": "Mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": true,
-   "why": "Ditandai entry level di lowongannya.",
-   "d": "2026-12-01",
-   "sal": "USD 60/jam",
-   "u": "https://himalayas.app/companies/mercor/jobs/health-data-contributor-ai-trainer?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-01"
-  },
-  {
-   "t": "Health Data Contributor - Apple Watch",
-   "c": "Mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 60/jam",
-   "u": "https://himalayas.app/companies/mercor/jobs/health-data-contributor-apple-watch?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-01"
-  },
-  {
-   "t": "Health Data Contributor - iPhone User",
-   "c": "Mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 60/jam",
-   "u": "https://himalayas.app/companies/mercor/jobs/health-data-contributor-iphone-user?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-01"
-  },
-  {
-   "t": "Health Data Specialist - AI Trainer",
-   "c": "Mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 60/jam",
-   "u": "https://himalayas.app/companies/mercor/jobs/health-data-specialist-ai-trainer?utm_source=api",
    "src": "Himalayas",
    "f": "2026-12-01"
   },
@@ -5840,19 +5799,6 @@
    "d": "2026-12-01",
    "sal": "USD 100–130/jam",
    "u": "https://himalayas.app/companies/mercor/jobs/investment-banking-expert?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-12-01"
-  },
-  {
-   "t": "Investment Finance Expert - Valuation - AI Trainer",
-   "c": "Mercor",
-   "geo": "Indonesia (remote)",
-   "cat": "Proyek AI (freelance)",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-12-01",
-   "sal": "USD 100/jam",
-   "u": "https://himalayas.app/companies/mercor/jobs/investment-finance-expert-valuation-ai-trainer?utm_source=api",
    "src": "Himalayas",
    "f": "2026-12-01"
   },
@@ -6627,19 +6573,6 @@
    "f": "2026-11-22"
   },
   {
-   "t": "Research Analyst - Qual/Quant - AllSet",
-   "c": "Our Common Home",
-   "geo": "Indonesia (remote)",
-   "cat": "Operasional",
-   "type": "Kontrak/Freelance",
-   "beg": false,
-   "d": "2026-11-22",
-   "sal": "",
-   "u": "https://himalayas.app/companies/our-common-home/jobs/research-analyst-qual-quant-allset?utm_source=api",
-   "src": "Himalayas",
-   "f": "2026-11-22"
-  },
-  {
    "t": "UI Designer - AI Neobank App",
    "c": "Bjak",
    "geo": "Indonesia (remote)",
@@ -6679,6 +6612,19 @@
    "f": "2026-11-21"
   },
   {
+   "t": "SEA P2P Business Development Specialist",
+   "c": "Bybit",
+   "geo": "Indonesia (remote)",
+   "cat": "Sales & bisnis",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-11-21",
+   "sal": "",
+   "u": "https://himalayas.app/companies/bybit/jobs/sea-p2p-business-development-specialist?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
+  },
+  {
    "t": "Senior Affiliate Manager – Consumer AI",
    "c": "RMG Talent",
    "geo": "Indonesia (remote)",
@@ -6716,19 +6662,6 @@
    "u": "https://apply.workable.com/j/13D0095A3B",
    "src": "Karier resmi Pavago",
    "f": "2026-12-17"
-  },
-  {
-   "t": "SEA P2P Business Development Specialist",
-   "c": "Bybit",
-   "geo": "Asia Pasifik (APAC)",
-   "cat": "Sales & bisnis",
-   "type": "",
-   "beg": false,
-   "d": "2026-11-20",
-   "sal": "",
-   "u": "https://job-boards.eu.greenhouse.io/bybit/jobs/5030329101",
-   "src": "Karier resmi Bybit",
-   "f": "2026-11-20"
   },
   {
    "t": "Variable Compensation Analyst",
@@ -7318,20 +7251,6 @@
    "f": "2026-11-19"
   },
   {
-   "t": "Video Editor - TTMK (Eaze)",
-   "c": "Lokal App",
-   "geo": "Asia",
-   "cat": "Desain",
-   "type": "Kontrak/Freelance",
-   "beg": true,
-   "why": "Cukup pengalaman 1 tahun.",
-   "d": "2026-11-19",
-   "sal": "",
-   "u": "https://weworkremotely.com/remote-jobs/lokal-app-video-editor-ttmk-eaze?utm_source=rss&utm_medium=feed&utm_campaign=remote-sales-and-marketing-jobs",
-   "src": "We Work Remotely",
-   "f": "2026-11-19"
-  },
-  {
    "t": "Wholesale Manager (E-Commerce & Global Retail)",
    "c": "STERRY",
    "geo": "Indonesia (remote)",
@@ -7621,6 +7540,32 @@
    "f": "2026-11-02"
   },
   {
+   "t": "Global Audience Insight & Engagement Advisor",
+   "c": "Ipas",
+   "geo": "Indonesia (remote)",
+   "cat": "Lainnya",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-11-01",
+   "sal": "USD 65rb–72rb/tahun",
+   "u": "https://himalayas.app/companies/ipas/jobs/global-audience-insight-engagement-advisor?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
+  },
+  {
+   "t": "Healthcare Virtual Assistant (Mental Health Practice | Remote)",
+   "c": "Ataraxis Management",
+   "geo": "Indonesia (remote)",
+   "cat": "Admin & VA",
+   "type": "Full time",
+   "beg": false,
+   "d": "2026-11-01",
+   "sal": "",
+   "u": "https://himalayas.app/companies/ataraxis-management/jobs/healthcare-virtual-assistant-mental-health-practice-remote-6185878336?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
+  },
+  {
    "t": "Product Lead - AI Investing",
    "c": "Bjak",
    "geo": "Indonesia (remote)",
@@ -7840,6 +7785,34 @@
    "u": "https://himalayas.app/companies/bjak/jobs/product-owner-technical-ai-investing-5816509772?utm_source=api",
    "src": "Himalayas",
    "f": "2026-12-16"
+  },
+  {
+   "t": "Account Receivable Officer",
+   "c": "Archipelago International",
+   "geo": "Indonesia (remote)",
+   "cat": "Lainnya",
+   "type": "Full time",
+   "beg": true,
+   "why": "Ditandai entry level di lowongannya.",
+   "d": "2026-10-29",
+   "sal": "",
+   "u": "https://himalayas.app/companies/archipelago-international/jobs/account-receivable-officer?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
+  },
+  {
+   "t": "Hiring Partner (Recruiter)",
+   "c": "MatchaTalent",
+   "geo": "Indonesia (remote)",
+   "cat": "Operasional",
+   "type": "Full time",
+   "beg": true,
+   "why": "Ada pelatihan.",
+   "d": "2026-10-29",
+   "sal": "",
+   "u": "https://himalayas.app/companies/matchatalent/jobs/hiring-partner-recruiter?utm_source=api",
+   "src": "Himalayas",
+   "f": "2026-12-18"
   },
   {
    "t": "VIP Relationship Manager",
