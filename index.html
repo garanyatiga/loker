@@ -931,6 +931,15 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-
 .nf-c input:focus-visible+span{outline:2px solid #fff;outline-offset:2px}
 .nf-m{margin:0;font-size:14px;line-height:21px;font-weight:600}.nf-m:empty{display:none}
 .nf-n{margin:0;font-size:13px;line-height:20px;opacity:.8}
+.ajak{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;max-width:440px;margin-inline:auto;display:grid;gap:12px;padding:18px 20px;border-radius:16px;background:#5436c4;color:#fff;box-shadow:0 12px 32px rgb(0 0 0/.28);animation:ajak .3s var(--ease)}
+.ajak b{display:block;font:600 19px/25px var(--serif)}
+.ajak p{margin:4px 0 0;font-size:15px;line-height:22px;opacity:.9}
+.ajak-a{display:flex;flex-wrap:wrap;gap:8px}
+.ajak-a button{height:44px;padding:0 18px;border-radius:10px;font:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.ajak-y{border:0;background:#fff;color:#2a1b6b}.ajak-y:hover{background:#efeafd}
+.ajak-n{border:1px solid rgb(255 255 255/.4);background:none;color:#fff}.ajak-n:hover{background:rgb(255 255 255/.12)}
+@keyframes ajak{from{opacity:0;transform:translateY(12px)}}
+@media(prefers-reduced-motion:reduce){.ajak{animation:none}}
 .nf-ok{flex:1 1 100%;margin:4px 0 0;padding:14px 16px;border-radius:12px;background:rgb(255 255 255/.14);font-size:15px;line-height:23px}
 .safe{background:#17171c;color:#fff;padding:32px}
 .safe h2{color:#fff}
@@ -1112,6 +1121,7 @@ $('pang').addEventListener('click',e=>{const b=e.target.closest('[data-go]');if(
 // Penghitung pengunjung GoatCounter (tanpa cookie). Isi GC dengan kode akun, misalnya 'remotepertama'. Kosong = mati.
 // Form daftar notifikasi (Google Form milik garanyatiga). Kosong = form disembunyikan.
 // Isi dengan alamat formResponse dan nomor entry dari Google Form-nya.
+const AK='rp-notif';
 const NOTIF={url:'https://docs.google.com/forms/d/e/1FAIpQLSc_FVWtefjDKW7eoUO-6qrF7JF3krV6SkTgzKu1d9Pfe6ixZA/formResponse',kontak:'entry.818185919',kategori:'entry.1489312199'};
 if(NOTIF.url){
  const f=$('nf'),cs=$('nf-cs'),m=$('nf-m'),k=$('nf-k');
@@ -1130,7 +1140,28 @@ if(NOTIF.url){
    await fetch(NOTIF.url,{method:'POST',mode:'no-cors',body:d});
    f.outerHTML='<p class="nf-ok" role="status">Makasih, kamu udah terdaftar. Nanti saya kabari kalau ada lowongan baru buat '+esc(pick.join(', '))+'.</p>';
    if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'daftar-notif',title:'Daftar notifikasi',event:true});
+   try{localStorage.setItem(AK,'ok')}catch(er){}
   }catch(err){$('nf-b').disabled=false;m.textContent='Belum kekirim. Cek internetmu, terus coba lagi.'}
+ });
+ // Ajakan daftar notifikasi: muncul sekali per kunjungan, sesudah orang klik lamar. Tidak muncul lagi kalau sudah daftar.
+ const gcEv=p=>{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:p,title:p,event:true})};
+ let ajakDone=false;try{ajakDone=localStorage.getItem(AK)==='ok'||sessionStorage.getItem(AK)==='x'}catch(er){}
+ const ajak=cat=>{
+  const d=document.createElement('div');d.className='ajak';d.setAttribute('role','region');d.setAttribute('aria-label','Ajakan daftar notifikasi');d.setAttribute('aria-live','polite');
+  d.innerHTML=`<div><b>Semoga lancar lamarannya!</b><p>Mau dikabari kalau ada lowongan ${cat?esc(cat)+' ':''}baru? Gratis, cukup email atau WhatsApp.</p></div><div class="ajak-a"><button type="button" class="ajak-y">Kabari aku</button><button type="button" class="ajak-n">Nanti aja</button></div>`;
+  const tutup=()=>{d.remove();document.removeEventListener('keydown',esc1)};
+  const esc1=ev=>{if(ev.key==='Escape')tutup()};
+  document.addEventListener('keydown',esc1);
+  d.addEventListener('click',ev=>{
+   if(ev.target.closest('.ajak-y')){gcEv('ajakan-notif-ya');tutup();if(!document.getElementById('nf'))return;const b=[...cs.querySelectorAll('input')].find(i=>i.value===cat);if(b)b.checked=true;f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>k.focus({preventScroll:true}),600)}
+   else if(ev.target.closest('.ajak-n')){gcEv('ajakan-notif-nanti');tutup()}
+  });
+  document.body.appendChild(d);gcEv('ajakan-notif-muncul');
+ };
+ $('list').addEventListener('click',e=>{
+  if(e.defaultPrevented||ajakDone)return;const a=e.target.closest('a.job');if(!a||!document.getElementById('nf'))return;
+  ajakDone=true;try{sessionStorage.setItem(AK,'x')}catch(er){}
+  const t=a.querySelector('.tag');setTimeout(()=>ajak(t?t.textContent.trim():''),400);
  });
 }
 const GC='remotepertama';
