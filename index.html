@@ -909,10 +909,16 @@ footer{border-top:1px solid var(--line);padding:20px 0 32px;font-size:14px;line-
 .ajak{position:fixed;left:16px;right:16px;bottom:16px;z-index:20;max-width:440px;margin-inline:auto;display:grid;gap:12px;padding:18px 20px;border-radius:16px;background:#5436c4;color:#fff;box-shadow:0 12px 32px rgb(0 0 0/.28);animation:ajak .3s var(--ease)}
 .ajak b{display:block;font:600 19px/25px var(--serif)}
 .ajak p{margin:4px 0 0;font-size:15px;line-height:22px;opacity:.9}
-.ajak-a{display:flex;flex-wrap:wrap;gap:8px}
-.ajak-a button{height:44px;padding:0 18px;border-radius:10px;font:inherit;font-weight:600;font-size:15px;cursor:pointer}
-.ajak-y{border:0;background:#fff;color:#2a1b6b}.ajak-y:hover{background:#efeafd}
-.ajak-n{border:1px solid rgb(255 255 255/.4);background:none;color:#fff}.ajak-n:hover{background:rgb(255 255 255/.12)}
+.ajak{padding-right:44px}
+.ajak-x{position:absolute;top:8px;right:8px;width:36px;height:36px;border:0;border-radius:10px;background:none;color:#fff;font:400 24px/1 system-ui,sans-serif;cursor:pointer;opacity:.8}.ajak-x:hover{background:rgb(255 255 255/.12);opacity:1}
+.ajak-r{display:flex;gap:8px;flex-wrap:wrap}
+.ajak-r input{flex:1 1 180px;min-width:0;height:46px;padding:0 14px;border-radius:10px;border:1px solid rgb(255 255 255/.4);background:rgb(255 255 255/.12);color:#fff;font:inherit;font-size:16px}
+.ajak-r input::placeholder{color:rgb(255 255 255/.65)}
+.ajak-r input:focus-visible,.ajak button:focus-visible{outline:2px solid #fff;outline-offset:2px}
+.ajak-y,.ajak-n{height:46px;padding:0 18px;border-radius:10px;font:inherit;font-weight:600;font-size:15px;cursor:pointer}
+.ajak-y{border:0;background:#fff;color:#2a1b6b}.ajak-y:hover{background:#efeafd}.ajak-y[disabled]{opacity:.7;cursor:progress}
+.ajak-n{justify-self:start;height:36px;padding:0 4px;border:0;background:none;color:#fff;opacity:.8;font-size:14px;text-decoration:underline;text-underline-offset:3px}.ajak-n:hover{opacity:1}
+.ajak .ajak-m{margin:0;opacity:1;font-size:14px;line-height:20px;font-weight:600}.ajak .ajak-m:empty{display:none}
 @keyframes ajak{from{opacity:0;transform:translateY(12px)}}
 @media(prefers-reduced-motion:reduce){.ajak{animation:none}}
 .nf-ok{flex:1 1 100%;margin:4px 0 0;padding:14px 16px;border-radius:12px;background:rgb(255 255 255/.14);font-size:15px;line-height:23px}
@@ -1103,41 +1109,69 @@ if(NOTIF.url){
  cs.innerHTML=ORD.map(c=>`<label><input type="checkbox" value="${esc(c)}"><span>${esc(c)}</span></label>`).join('');
  $('cta-s').textContent='Daftar di sini, nanti dikabari kalau ada lowongan baru yang cocok. Atau ikuti cerita kerja remote saya di Threads.';
  f.hidden=false;
+ const gcEv=p=>{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:p,title:p,event:true})};
+ // Cek kontak: email atau nomor WA Indonesia. Kosong = tidak valid.
+ const cekK=v=>/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v)||/^(\+?62|0)8\d{7,12}$/.test(v.replace(/[\s.-]/g,''));
+ const kirim=async(v,pick)=>{const d=new URLSearchParams();d.append(NOTIF.kontak,v);pick.forEach(p=>d.append(NOTIF.kategori,p));await fetch(NOTIF.url,{method:'POST',mode:'no-cors',body:d})};
+ const sudah=pick=>{const nf=document.getElementById('nf');if(nf)nf.outerHTML='<p class="nf-ok" role="status">Makasih, kamu udah terdaftar. Nanti saya kabari kalau ada lowongan baru buat '+esc(pick.join(', '))+'.</p>';gcEv('daftar-notif');try{localStorage.setItem(AK,'ok')}catch(er){}};
  f.addEventListener('submit',async e=>{
   e.preventDefault();
-  const v=k.value.trim(),em=/^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(v),wa=/^(\+?62|0)8\d{7,12}$/.test(v.replace(/[\s.-]/g,''));
-  if(!em&&!wa){m.textContent='Tulis email atau nomor WhatsApp yang bener dulu ya.';k.focus();return}
+  const v=k.value.trim();
+  if(!cekK(v)){m.textContent='Tulis email atau nomor WhatsApp yang bener dulu ya.';k.focus();return}
   const pick=[...cs.querySelectorAll('input:checked')].map(i=>i.value);
   if(!pick.length){m.textContent='Pilih minimal satu jenis lowongan.';return}
-  const d=new URLSearchParams();d.append(NOTIF.kontak,v);pick.forEach(p=>d.append(NOTIF.kategori,p));
   $('nf-b').disabled=true;m.textContent='';
-  try{
-   await fetch(NOTIF.url,{method:'POST',mode:'no-cors',body:d});
-   f.outerHTML='<p class="nf-ok" role="status">Makasih, kamu udah terdaftar. Nanti saya kabari kalau ada lowongan baru buat '+esc(pick.join(', '))+'.</p>';
-   if(window.goatcounter&&goatcounter.count)goatcounter.count({path:'daftar-notif',title:'Daftar notifikasi',event:true});
-   try{localStorage.setItem(AK,'ok')}catch(er){}
-  }catch(err){$('nf-b').disabled=false;m.textContent='Belum kekirim. Cek internetmu, terus coba lagi.'}
+  try{await kirim(v,pick);sudah(pick)}
+  catch(err){$('nf-b').disabled=false;m.textContent='Belum kekirim. Cek internetmu, terus coba lagi.'}
  });
- // Ajakan daftar notifikasi: muncul sekali per kunjungan, sesudah orang klik lamar. Tidak muncul lagi kalau sudah daftar.
- const gcEv=p=>{if(window.goatcounter&&goatcounter.count)goatcounter.count({path:p,title:p,event:true})};
- let ajakDone=false;try{ajakDone=localStorage.getItem(AK)==='ok'||sessionStorage.getItem(AK)==='x'}catch(er){}
+ // Ajakan daftar notifikasi: sesudah orang klik lamar, kotak muncul waktu mereka balik ke tab ini
+ // (lowongan kebuka di tab baru). Isi email/WA langsung di kotak. Sekali per kunjungan, tidak muncul lagi kalau sudah daftar.
+ // sessionStorage rp-notif: 'p' = tunggu orang balik, 'x' = sudah tampil.
+ let st='';try{st=localStorage.getItem(AK)==='ok'?'x':(sessionStorage.getItem(AK)||'')}catch(er){}
+ let cat0='';try{cat0=sessionStorage.getItem(AK+'-cat')||''}catch(er){}
+ const setSt=v=>{st=v;try{sessionStorage.setItem(AK,v)}catch(er){}};
  const ajak=cat=>{
-  const d=document.createElement('div');d.className='ajak';d.setAttribute('role','region');d.setAttribute('aria-label','Ajakan daftar notifikasi');d.setAttribute('aria-live','polite');
-  d.innerHTML=`<div><b>Semoga lancar lamarannya!</b><p>Mau dikabari kalau ada lowongan ${cat?esc(cat)+' ':''}baru? Gratis, cukup email atau WhatsApp.</p></div><div class="ajak-a"><button type="button" class="ajak-y">Kabari aku</button><button type="button" class="ajak-n">Nanti aja</button></div>`;
-  const tutup=()=>{d.remove();document.removeEventListener('keydown',esc1)};
+  if(st==='x'||!document.getElementById('nf'))return;setSt('x');
+  const kat=ORD.includes(cat)?cat:'Lainnya';
+  const d=document.createElement('form');d.className='ajak';d.noValidate=true;d.setAttribute('aria-label','Daftar notifikasi lowongan');
+  d.innerHTML=`<button type="button" class="ajak-x" aria-label="Tutup">×</button><div><b>Semoga lancar lamarannya!</b><p>Mau dikabari tiap ada lowongan ${esc(kat)} baru? Gratis, cukup email atau WA.</p></div><div class="ajak-r"><input type="text" inputmode="email" autocomplete="email" placeholder="nama@gmail.com atau 0812…" maxlength="80" aria-label="Email atau nomor WhatsApp"><button type="submit" class="ajak-y">Kabari aku</button></div><p class="ajak-m" aria-live="polite"></p><button type="button" class="ajak-n">Nanti aja</button>`;
+  const ki=d.querySelector('input'),mm=d.querySelector('.ajak-m'),by=d.querySelector('.ajak-y');
+  const vv=window.visualViewport;
+  const geser=()=>{if(vv)d.style.bottom=Math.max(16,innerHeight-vv.height-vv.offsetTop+16)+'px'};
+  const tutup=()=>{d.remove();document.removeEventListener('keydown',esc1);if(vv){vv.removeEventListener('resize',geser);vv.removeEventListener('scroll',geser)}};
   const esc1=ev=>{if(ev.key==='Escape')tutup()};
   document.addEventListener('keydown',esc1);
+  if(vv){vv.addEventListener('resize',geser);vv.addEventListener('scroll',geser)}
   d.addEventListener('click',ev=>{
-   if(ev.target.closest('.ajak-y')){gcEv('ajakan-notif-ya');tutup();if(!document.getElementById('nf'))return;const b=[...cs.querySelectorAll('input')].find(i=>i.value===cat);if(b)b.checked=true;f.scrollIntoView({behavior:'smooth',block:'center'});setTimeout(()=>k.focus({preventScroll:true}),600)}
-   else if(ev.target.closest('.ajak-n')){gcEv('ajakan-notif-nanti');tutup()}
+   if(ev.target.closest('.ajak-n')){gcEv('ajakan-notif-nanti');tutup()}
+   else if(ev.target.closest('.ajak-x')){gcEv('ajakan-notif-tutup');tutup()}
+  });
+  d.addEventListener('submit',async ev=>{
+   ev.preventDefault();if(!d.dataset.ya){d.dataset.ya=1;gcEv('ajakan-notif-ya')}
+   const v=ki.value.trim();
+   if(!cekK(v)){mm.textContent='Tulis email atau nomor WhatsApp yang bener dulu ya.';ki.focus();return}
+   by.disabled=true;mm.textContent='';
+   try{
+    await kirim(v,[kat]);sudah([kat]);gcEv('ajakan-notif-daftar');
+    d.innerHTML=`<div><b>Makasih, kamu udah terdaftar!</b><p>Nanti saya kabari kalau ada lowongan ${esc(kat)} baru. Mau jenis lain juga? Atur di bagian bawah daftar lowongan.</p></div><button type="button" class="ajak-n">Tutup</button>`;
+    d.setAttribute('role','status');setTimeout(tutup,6000);
+   }catch(err){by.disabled=false;mm.textContent='Belum kekirim. Cek internetmu, terus coba lagi.'}
   });
   document.body.appendChild(d);gcEv('ajakan-notif-muncul');
  };
+ // Tampilkan kalau orang sudah balik ke tab ini. Kalau tab ini tidak pernah ditinggal (mis. buka di latar belakang), tampilkan sesudah 2 detik.
+ const coba=()=>{if(st==='p'&&document.visibilityState==='visible')setTimeout(()=>ajak(cat0),500)};
+ document.addEventListener('visibilitychange',coba);
+ addEventListener('pageshow',coba);
  $('list').addEventListener('click',e=>{
-  if(e.defaultPrevented||ajakDone)return;const a=e.target.closest('a.job');if(!a||!document.getElementById('nf'))return;
-  ajakDone=true;try{sessionStorage.setItem(AK,'x')}catch(er){}
-  const t=a.querySelector('.tag');setTimeout(()=>ajak(t?t.textContent.trim():''),400);
+  if(e.defaultPrevented||st)return;const a=e.target.closest('a.job');if(!a||!document.getElementById('nf'))return;
+  const t=a.querySelector('.tag');cat0=t?t.textContent.trim():'';
+  try{sessionStorage.setItem(AK+'-cat',cat0)}catch(er){}
+  setSt('p');
+  setTimeout(()=>{if(st==='p'&&document.visibilityState==='visible')ajak(cat0)},2000);
  });
+ // Halaman dimuat ulang sesudah orang balik (mis. tab lama ditutup browser): tetap tampilkan.
+ if(st==='p')setTimeout(()=>ajak(cat0),1200);
 }
 const GC='remotepertama';
 if(GC&&location.hostname.endsWith('github.io')){const g=document.createElement('script');g.async=true;g.src='https://gc.zgo.at/count.js';g.dataset.goatcounter=`https://${GC}.goatcounter.com/count`;document.head.appendChild(g)}
