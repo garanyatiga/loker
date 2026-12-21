@@ -85,7 +85,8 @@ main{padding-block:32px 16px}
 .mat summary:hover .sm-t b{color:var(--acc)}
 .sm-t{display:grid;gap:2px}
 .sm-t b{font-size:15px;line-height:22px;transition:color .15s var(--ease)}
-.sm-t span{font-size:13px;line-height:18px;color:var(--mute)}
+.sm-t>span{font-size:13px;line-height:18px;color:var(--mute)}
+.mat .c,.mat[open] .o{display:none}.mat[open] .c{display:inline}
 .mat .chev{width:20px;height:20px;color:var(--mute);transition:transform .2s var(--ease)}
 .mat[open] .chev{transform:rotate(180deg)}
 .mat[open]>:not(summary){margin-inline:16px}
@@ -177,7 +178,7 @@ footer a{color:var(--sub)}
   <p class="bf-k">Customer service</p>
   <h2>Balas 5 email pelanggan toko online</h2>
   <p class="bf-t">Nunjukin kamu bisa balas pelanggan dalam bahasa Inggris dengan sopan, jelas, dan beneran nyelesaiin masalahnya.</p>
-  <div class="bf-m"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>2–3 jam</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>Pemula</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg>Hasil: 5 email bahasa Inggris</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L4 16.8V20h3.2l5.3-5.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.4-.4-2.4Z"/></svg>Alat: Google Docs, Grammarly (gratis), ChatGPT, Claude, atau Gemini buat draft</span></div>
+  <div class="bf-m"><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>2–3 jam</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M5 21V4"/><path d="M5 4h11l-2 4 2 4H5"/></svg>Pemula</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14 3H7a2 2 0 0 0-2 2v14a2 2 0 0 0 2 2h10a2 2 0 0 0 2-2V8Z"/><path d="M14 3v5h5"/><path d="M9 13h6"/><path d="M9 17h4"/></svg>Hasil: 5 email bahasa Inggris</span><span><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.2L4 16.8V20h3.2l5.3-5.3a4 4 0 0 0 5.2-5.4l-2.6 2.6-2.4-.4-.4-2.4Z"/></svg>Alat: Google Docs, Grammarly (gratis), AI buat draft (ChatGPT, Claude, atau Gemini)</span></div>
  </div></div>
  <div class="bf-g">
   <div>
@@ -187,7 +188,7 @@ footer a{color:var(--sub)}
    </ul></section>
    <section class="blk"><h3>Bahannya</h3>
     <details class="mat">
-     <summary><span class="sm-t"><b>Lihat bahan</b><span>5 email masuk · Pagi Tea Co. (toko contoh) + aturan toko</span></span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+     <summary><span class="sm-t"><b><span class="c">Tutup</span><span class="o">Lihat</span> bahan</b><span>5 email masuk · Pagi Tea Co. (toko contoh) + aturan toko</span></span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
      <div class="mat-h"><div class="mat-a"><button type="button" class="btn" data-copy="cs-mat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin</button></div></div>
      <ol class="tk" id="cs-mat">
       <li><b>#1 · Hannah</b>Hi, I ordered the Jasmine Green Tea sampler 12 days ago (order PT-20418) and the tracking hasn't moved since it left Jakarta. Is it lost? I need it for my mom's birthday next week.</li>
@@ -239,7 +240,7 @@ footer a{color:var(--sub)}
    </ul></section>
    <section class="blk"><h3>Bahannya</h3>
     <details class="mat">
-     <summary><span class="sm-t"><b>Lihat bahan</b><span>15 baris pesanan · format CSV + catatan</span></span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+     <summary><span class="sm-t"><b><span class="c">Tutup</span><span class="o">Lihat</span> bahan</b><span>15 baris pesanan · format CSV + catatan</span></span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
      <div class="mat-h"><div class="mat-a"><button type="button" class="btn" data-copy="admin-mat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin</button><button type="button" class="btn" data-dl="admin-mat" data-name="pesanan-latihan.csv"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11"/><path d="m7 10 5 5 5-5"/><path d="M5 20h14"/></svg>Unduh CSV</button></div></div>
 <pre id="admin-mat">tanggal,nama_pelanggan,kota,produk,jumlah,harga_satuan,status
 12/01/2026,budi santoso,Bandung,Teh Melati,2,Rp45.000,Lunas
@@ -294,7 +295,7 @@ footer a{color:var(--sub)}
    </ul></section>
    <section class="blk"><h3>Bahannya</h3>
     <details class="mat">
-     <summary><span class="sm-t"><b>Lihat bahan</b><span>Brief klien · Pagi Tea Co. (toko contoh)</span></span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+     <summary><span class="sm-t"><b><span class="c">Tutup</span><span class="o">Lihat</span> bahan</b><span>Brief klien · Pagi Tea Co. (toko contoh)</span></span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
      <div class="mat-h"><div class="mat-a"><button type="button" class="btn" data-copy="desain-mat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin</button></div></div>
      <ol class="tk" id="desain-mat">
       <li><b>Merek</b>Pagi Tea Co., toko teh online yang jual ke luar negeri. Logo cukup tulisan "Pagi Tea Co." pakai huruf serif.</li>
@@ -340,7 +341,7 @@ footer a{color:var(--sub)}
    </ul></section>
    <section class="blk"><h3>Bahannya</h3>
     <details class="mat">
-     <summary><span class="sm-t"><b>Lihat bahan</b><span>FAQ · Saku Budget (aplikasi contoh) · ±200 kata</span></span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+     <summary><span class="sm-t"><b><span class="c">Tutup</span><span class="o">Lihat</span> bahan</b><span>FAQ · Saku Budget (aplikasi contoh) · ±200 kata</span></span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
      <div class="mat-h"><div class="mat-a"><button type="button" class="btn" data-copy="penerjemah-mat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin</button></div></div>
 <pre id="penerjemah-mat">How do I add a new expense?
 Tap the + button at the bottom of the screen, enter the amount, pick a category, and tap Save. You can add a note or a photo of the receipt if you want.
@@ -395,7 +396,7 @@ You can cancel anytime from your App Store or Google Play account. You'll keep P
    </ul></section>
    <section class="blk"><h3>Bahannya</h3>
     <details class="mat">
-     <summary><span class="sm-t"><b>Lihat bahan</b><span>Perintah, 4 jawaban, dan rubrik</span></span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
+     <summary><span class="sm-t"><b><span class="c">Tutup</span><span class="o">Lihat</span> bahan</b><span>Perintah, 4 jawaban, dan rubrik</span></span><svg class="i chev" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg></summary>
      <div class="mat-h"><div class="mat-a"><button type="button" class="btn" data-copy="ai-mat"><svg class="i" viewBox="0 0 24 24" aria-hidden="true"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15V6a2 2 0 0 1 2-2h9"/></svg>Salin</button></div></div>
      <ol class="tk" id="ai-mat">
       <li><b>Perintah ke AI</b>Explain to a 12-year-old why the sky is blue, in 3 sentences or fewer.</li>
