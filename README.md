@@ -4,7 +4,7 @@ Kumpulan lowongan kerja remote yang bisa dilamar dari Indonesia, fokus ke posisi
 
 ## Cara kerja
 
-- `scripts/update.mjs` mengambil lowongan dari Jobicy, Remote OK, RemoteJobs.org, Himalayas, Working Nomads, We Work Remotely, dan halaman karier resmi perusahaan (daftarnya di `scripts/companies.json`), lalu menyaring yang terbuka untuk Indonesia, APAC, Asia, atau seluruh dunia.
+- `scripts/update.mjs` mengambil lowongan dari Jobicy, Remote OK, RemoteJobs.org, Himalayas, Working Nomads, dan halaman karier resmi perusahaan (daftarnya di `scripts/companies.json`), lalu menyaring yang terbuka untuk Indonesia, APAC, Asia, atau seluruh dunia.
 - GitHub Actions menjalankannya tiap Senin pagi dan menyimpan hasilnya ke `data/jobs.json`.
 - `index.html` menampilkan isi `data/jobs.json` lewat GitHub Pages.
 
@@ -20,6 +20,6 @@ Tambahkan baris baru di `scripts/companies.json` sesuai sistem rekrutmennya (Gre
 
 ## Sumber data
 
-Data dari [Jobicy](https://jobicy.com), [Remote OK](https://remoteok.com), [RemoteJobs.org](https://remotejobs.org), [Himalayas](https://himalayas.app), [Working Nomads](https://www.workingnomads.com), [We Work Remotely](https://weworkremotely.com), dan halaman karier resmi perusahaan. Situs ini hanya mengumpulkan info, bukan perekrut.
+Data dari [Jobicy](https://jobicy.com), [Remote OK](https://remoteok.com), [RemoteJobs.org](https://remotejobs.org), [Himalayas](https://himalayas.app), [Working Nomads](https://www.workingnomads.com), dan halaman karier resmi perusahaan. Situs ini hanya mengumpulkan info, bukan perekrut.
 
 Catatan aturan sumber: Himalayas minta sumbernya disebut dan lowongannya tidak dikirim ulang ke situs lain atau Google Jobs, jadi halaman ini sengaja tidak memakai data terstruktur JobPosting.

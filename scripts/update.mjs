@@ -16,7 +16,7 @@ const RE_ASIA = /\basia\b/i;
 const RE_WORLD = /\b(anywhere|worldwide|world-wide|global|globally|any location|all countries|international)\b/i;
 const RE_ONLY_ELSEWHERE = /\b(us|usa|u\.s\.|united states|uk|canada|europe|eu|emea|latam|india|philippines)[\s-]*only\b|must (be|reside|live)[^.]{0,30}\b(us|usa|united states|uk|canada|europe|india|philippines)\b/i;
 
-const RE_IT = /engineer|developer|devops|software|architect|data scien|machine learning|\bml\b|infrastructure|back[\s-]?end|front[\s-]?end|full[\s-]?stack|\bqa\b|\bsre\b|kubernetes|programmer|\bios\b|android|blockchain dev|smart contract|security analyst|penetration|cyber|service desk|help ?desk analyst|vdi|netsuite|systems manager|\bsox\b|\biam\b|scientist|data center|it support|it associate|it specialist|technical account manager/i;
+const RE_IT = /engineer|developer|devops|software|architect|data scien|machine learning|\bml\b|infrastructure|back[\s-]?end|front[\s-]?end|full[\s-]?stack|\bqa\b|\bsre\b|kubernetes|programmer|\bios\b|android|blockchain dev|smart contract|security analyst|penetration|cyber|service desk|help ?desk analyst|vdi|netsuite|systems manager|\bsox\b|\biam\b|scientist|data center|it support|it associate|it specialist|technical account manager|\bcuda\b|\bgpu\b|\bkernel\b|compiler|\bllvm\b|firmware|embedded (systems?|software|linux)|\bfpga\b|verilog|\brtl\b|robotics/i;
 const RE_RISKY = /\b(trader|trading|forex|funded account|firm capital|commission[\s-]only|mlm|crypto signals)\b/i;
 const RE_EXEC = /\b(region head|regional head|vice president|vp|svp|evp|chief|head of|director|general manager|country manager|principal)\b/i;
 const RE_FOREIGN_LANG = /\b(japanese|korean|mandarin|chinese|cantonese|german|french|spanish|portuguese|italian|dutch|arabic|persian|farsi|kurdish|georgian|burmese|karen|telugu|hindi|tamil|vietnamese|thai|turkish|russian|polish|ukrainian|hebrew|greek|swedish|norwegian|danish|finnish|czech|romanian|hungarian|bengali|urdu|malay|tagalog|filipino|kyrgyz|kazakh|uzbek|swahili|amharic|hausa|yoruba|zulu|afrikaans|estonian|latvian|lithuanian|slovak|slovenian|croatian|serbian|bulgarian|albanian|armenian|azerbaijani|mongolian|nepali|sinhala|khmer|lao|punjabi|gujarati|marathi|kannada|malayalam)\b/i;
@@ -235,35 +235,6 @@ async function workingnomads() {
   }));
 }
 
-// We Work Remotely: RSS per kategori. Kolom <region> berisi "Asia Only", "Anywhere in the World", dst.
-async function getText(url) {
-  try {
-    const r = await fetch(url, { headers: { 'User-Agent': UA }, signal: AbortSignal.timeout(30000) });
-    return r.ok ? await r.text() : '';
-  } catch (e) { console.warn('  gagal', url, e.message); return ''; }
-}
-const xmlTag = (s, tag) => {
-  const m = s.match(new RegExp(`<${tag}>(?:<!\\[CDATA\\[)?([\\s\\S]*?)(?:\\]\\]>)?</${tag}>`));
-  return m ? m[1].replace(/&amp;/g, '&').replace(/&lt;/g, '<').replace(/&gt;/g, '>').replace(/&#39;|&apos;/g, "'").replace(/&quot;/g, '"').trim() : '';
-};
-async function wwr() {
-  const out = [], seen = new Set();
-  const cats = ['remote-customer-support-jobs', 'remote-sales-and-marketing-jobs', 'remote-design-jobs', 'remote-copywriting-jobs', 'remote-management-and-finance-jobs', 'all-other-remote-jobs'];
-  for (const c of cats) {
-    const xml = await getText(`https://weworkremotely.com/categories/${c}.rss`);
-    for (const it of xml.split('<item>').slice(1)) {
-      const link = xmlTag(it, 'link'); if (!link || seen.has(link)) continue; seen.add(link);
-      const full = xmlTag(it, 'title'); const i = full.indexOf(':');
-      out.push(make({
-        title: i > 0 ? full.slice(i + 1) : full, company: i > 0 ? full.slice(0, i) : '', geoText: xmlTag(it, 'region'),
-        type: xmlTag(it, 'type'), date: xmlTag(it, 'pubDate'), url: link, src: 'We Work Remotely', desc: xmlTag(it, 'description'),
-      }));
-    }
-    await sleep(1000);
-  }
-  return out;
-}
-
 // Sistem rekrutmen lain yang dipakai banyak perusahaan remote: Workable, SmartRecruiters, Recruitee.
 // Workable: coba endpoint widget dulu, lalu endpoint publik yang tertulis di help.workable.com.
 async function getJSONStatus(url) {
@@ -363,7 +334,7 @@ export function finalize(all) {
 
 async function main() {
   const file = new URL('../data/jobs.json', import.meta.url);
-  const sources = { Jobicy: jobicy, 'Remote OK': remoteok, 'RemoteJobs.org': remotejobsorg, Himalayas: himalayas, 'Working Nomads': workingnomads, 'We Work Remotely': wwr, 'Karier resmi perusahaan': companies };
+  const sources = { Jobicy: jobicy, 'Remote OK': remoteok, 'RemoteJobs.org': remotejobsorg, Himalayas: himalayas, 'Working Nomads': workingnomads, 'Karier resmi perusahaan': companies };
   const all = [], counts = {};
   for (const [name, fn] of Object.entries(sources)) {
     console.log('Mengambil', name);
